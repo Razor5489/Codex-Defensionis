@@ -1,0 +1,99 @@
+{
+  "incantesimi_inclusi": 24,
+  "incantesimi_esclusi": [
+    {
+      "name": "Expeliarmus",
+      "assignment": "auror"
+    },
+    {
+      "name": "Expulso",
+      "assignment": "auror"
+    },
+    {
+      "name": "Transitum umbralis",
+      "assignment": "club"
+    },
+    {
+      "name": "Repellopestem",
+      "assignment": "da valutare"
+    },
+    {
+      "name": "Stupeficium maxima",
+      "assignment": "da valutare"
+    },
+    {
+      "name": "Stupeficium repellens",
+      "assignment": "da valutare"
+    },
+    {
+      "name": "Incarcerous",
+      "assignment": "maghi oscuri"
+    },
+    {
+      "name": "Obliviate",
+      "assignment": "OOC"
+    },
+    {
+      "name": "Fulmen locus",
+      "assignment": "post"
+    },
+    {
+      "name": "Gemini ictus",
+      "assignment": "post"
+    },
+    {
+      "name": "Ictula",
+      "assignment": "post"
+    },
+    {
+      "name": "Obliviate confundens",
+      "assignment": "post"
+    },
+    {
+      "name": "Pietrificustotalus",
+      "assignment": "post"
+    },
+    {
+      "name": "Protego totalum",
+      "assignment": "post"
+    },
+    {
+      "name": "Ruptoris magnus",
+      "assignment": "post"
+    },
+    {
+      "name": "Sectillis",
+      "assignment": "post"
+    },
+    {
+      "name": "Vortignis",
+      "assignment": "post"
+    },
+    {
+      "name": "Vortignis maxima",
+      "assignment": "post"
+    },
+    {
+      "name": "Multictus",
+      "assignment": "posto"
+    },
+    {
+      "name": "Bombarda",
+      "assignment": ""
+    },
+    {
+      "name": "Finite",
+      "assignment": ""
+    }
+  ],
+  "pagine": 76,
+  "parole_manuscritto": 12384,
+  "regole": [
+    "Solo assegnazioni scolastiche da 1 a 7; 7/post limitato al settimo anno",
+    "Prima lezione settimanale teorica; seconda pratica",
+    "Nessuna capacità, durata o valore numerico aggiunto alle descrizioni",
+    "Classificazione e nomi del registro conservati; prosa delle note corretta senza ampliarne l’effetto",
+    "Anni senza nuove formule dedicati al consolidamento"
+  ],
+  "sha256_html": "4d1438fdeaddfcff398f8db872fe0be2c7194402af98e20fba4af3448a3091fa"
+}

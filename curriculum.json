@@ -1,0 +1,449 @@
+{
+  "materia": "Difesa contro le Arti Oscure",
+  "fonte": "https://docs.google.com/spreadsheets/d/1LVjBSyufq96RX27X95H4eVG2WhtGtV6dqzvlWpEXulo/edit",
+  "data": "2026-12-07",
+  "incantesimi": [
+    {
+      "name": "Protego",
+      "year": 1,
+      "effect": "Produce uno scudo protettivo",
+      "source_year": "1",
+      "source_effect": "uno scudo protettivo"
+    },
+    {
+      "name": "Rictusempra",
+      "year": 1,
+      "effect": "È uno schiantesimo",
+      "source_year": "1",
+      "source_effect": "schiantesimo"
+    },
+    {
+      "name": "Verdimilius",
+      "year": 1,
+      "effect": "Genera un fascio verde dalla bacchetta",
+      "source_year": "1",
+      "source_effect": "Genera un fascio verde dalla bacchetta"
+    },
+    {
+      "name": "Flipendo",
+      "year": 2,
+      "effect": "È uno schiantesimo",
+      "source_year": "2",
+      "source_effect": "schiantesimi"
+    },
+    {
+      "name": "Puncek",
+      "year": 2,
+      "effect": "Genera un pugno dalla bacchetta",
+      "source_year": "2",
+      "source_effect": "genere un pugno dalla bacchetta"
+    },
+    {
+      "name": "Riddikulus",
+      "year": 2,
+      "effect": "Trasforma l’avversario",
+      "source_year": "2",
+      "source_effect": "trasforma l'avversario"
+    },
+    {
+      "name": "Taranta allegra",
+      "year": 2,
+      "effect": "Fa ballare le persone",
+      "source_year": "2",
+      "source_effect": "fa ballare la gente"
+    },
+    {
+      "name": "Confringo",
+      "year": 3,
+      "effect": "Incendia le persone",
+      "source_year": "3",
+      "source_effect": "incendia la gente"
+    },
+    {
+      "name": "Fireball",
+      "year": 3,
+      "effect": "Genera una palla di fuoco",
+      "source_year": "3",
+      "source_effect": "genera una palla di fuoco"
+    },
+    {
+      "name": "Aculeus",
+      "year": 4,
+      "effect": "Produce un dardo velenoso",
+      "source_year": "4",
+      "source_effect": "Un dardo velenoso"
+    },
+    {
+      "name": "Confundo",
+      "year": 4,
+      "effect": "Confonde le persone",
+      "source_year": "4",
+      "source_effect": "confonde le persone"
+    },
+    {
+      "name": "Favilla",
+      "year": 4,
+      "effect": "Genera una fiamma dalla bacchetta",
+      "source_year": "4",
+      "source_effect": "genera una fiamma dalla bacchetta"
+    },
+    {
+      "name": "Fragmen",
+      "year": 4,
+      "effect": "Produce un colpo esplosivo leggero",
+      "source_year": "4",
+      "source_effect": "colpo esplosivo leggero"
+    },
+    {
+      "name": "Ruptoris minimus",
+      "year": 4,
+      "effect": "Genera un proiettile esplosivo",
+      "source_year": "4",
+      "source_effect": "genera un proiettile esplosivo"
+    },
+    {
+      "name": "Bombarda concactus",
+      "year": 5,
+      "effect": "È descritta come un potenziamento di Bombarda",
+      "source_year": "5",
+      "source_effect": "potenziamento bombarda"
+    },
+    {
+      "name": "Expeto patronum",
+      "year": 5,
+      "effect": "Genera il proprio patronus",
+      "source_year": "5",
+      "source_effect": "genera il tuo patronus"
+    },
+    {
+      "name": "Pyrobonus",
+      "year": 5,
+      "effect": "È un potenziamento di Fireball",
+      "source_year": "5",
+      "source_effect": "potenziamento fireball"
+    },
+    {
+      "name": "Aegis perennis",
+      "year": 6,
+      "effect": "È un potenziamento di Protego",
+      "source_year": "6",
+      "source_effect": "potenziamento protego"
+    },
+    {
+      "name": "Everte statum",
+      "year": 6,
+      "effect": "È uno schiantesimo",
+      "source_year": "6",
+      "source_effect": "schiantesimo"
+    },
+    {
+      "name": "Fiammagemina",
+      "year": 6,
+      "effect": "Genera due fiamme gemelle",
+      "source_year": "6",
+      "source_effect": "genera due fiamme gemelle"
+    },
+    {
+      "name": "Cuspis rupturae",
+      "year": 7,
+      "effect": "Crea una pioggia di schegge",
+      "source_year": "7",
+      "source_effect": "crea una pioggia di schegge"
+    },
+    {
+      "name": "Fractura",
+      "year": 7,
+      "effect": "È un potenziamento di Fragmen",
+      "source_year": "7",
+      "source_effect": "potenziamento di Fragmen"
+    },
+    {
+      "name": "Fragor geminus",
+      "year": 7,
+      "effect": "È un potenziamento di Fractura",
+      "source_year": "7",
+      "source_effect": "Potenziamento di fractura"
+    },
+    {
+      "name": "Ruptoris",
+      "year": 7,
+      "effect": "È un potenziamento di Ruptoris minimus",
+      "source_year": "7",
+      "source_effect": "potenziamento di rup minimus"
+    }
+  ],
+  "lezioni": [
+    {
+      "year": 1,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Protego",
+        "Rictusempra"
+      ]
+    },
+    {
+      "year": 1,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Protego",
+        "Rictusempra"
+      ]
+    },
+    {
+      "year": 1,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": [
+        "Verdimilius"
+      ]
+    },
+    {
+      "year": 1,
+      "week": 2,
+      "number": 4,
+      "type": "pratica",
+      "spells": [
+        "Verdimilius"
+      ]
+    },
+    {
+      "year": 2,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Flipendo",
+        "Puncek"
+      ]
+    },
+    {
+      "year": 2,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Flipendo",
+        "Puncek"
+      ]
+    },
+    {
+      "year": 2,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": [
+        "Riddikulus",
+        "Taranta allegra"
+      ]
+    },
+    {
+      "year": 2,
+      "week": 2,
+      "number": 4,
+      "type": "pratica",
+      "spells": [
+        "Riddikulus",
+        "Taranta allegra"
+      ]
+    },
+    {
+      "year": 3,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Confringo"
+      ]
+    },
+    {
+      "year": 3,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Confringo"
+      ]
+    },
+    {
+      "year": 3,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": [
+        "Fireball"
+      ]
+    },
+    {
+      "year": 3,
+      "week": 2,
+      "number": 4,
+      "type": "pratica",
+      "spells": [
+        "Fireball"
+      ]
+    },
+    {
+      "year": 4,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Aculeus",
+        "Confundo",
+        "Favilla"
+      ]
+    },
+    {
+      "year": 4,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Aculeus",
+        "Confundo",
+        "Favilla"
+      ]
+    },
+    {
+      "year": 4,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": [
+        "Fragmen",
+        "Ruptoris minimus"
+      ]
+    },
+    {
+      "year": 4,
+      "week": 2,
+      "number": 4,
+      "type": "pratica",
+      "spells": [
+        "Fragmen",
+        "Ruptoris minimus"
+      ]
+    },
+    {
+      "year": 5,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Bombarda concactus",
+        "Expeto patronum"
+      ]
+    },
+    {
+      "year": 5,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Bombarda concactus",
+        "Expeto patronum"
+      ]
+    },
+    {
+      "year": 5,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": [
+        "Pyrobonus"
+      ]
+    },
+    {
+      "year": 5,
+      "week": 2,
+      "number": 4,
+      "type": "pratica",
+      "spells": [
+        "Pyrobonus"
+      ]
+    },
+    {
+      "year": 6,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Aegis perennis",
+        "Everte statum"
+      ]
+    },
+    {
+      "year": 6,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Aegis perennis",
+        "Everte statum"
+      ]
+    },
+    {
+      "year": 6,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": [
+        "Fiammagemina"
+      ]
+    },
+    {
+      "year": 6,
+      "week": 2,
+      "number": 4,
+      "type": "pratica",
+      "spells": [
+        "Fiammagemina"
+      ]
+    },
+    {
+      "year": 7,
+      "week": 1,
+      "number": 1,
+      "type": "teoria",
+      "spells": [
+        "Cuspis rupturae",
+        "Fractura"
+      ]
+    },
+    {
+      "year": 7,
+      "week": 1,
+      "number": 2,
+      "type": "pratica",
+      "spells": [
+        "Cuspis rupturae",
+        "Fractura"
+      ]
+    },
+    {
+      "year": 7,
+      "week": 2,
+      "number": 3,
+      "type": "teoria",
+      "spells": [
+        "Fragor geminus",
+        "Ruptoris"
+      ]
+    },
+    {
+      "year": 7,
+      "week": 2,
+      "number": 4,
+      "type": "pratica",
+      "spells": [
+        "Fragor geminus",
+        "Ruptoris"
+      ]
+    }
+  ]
+}
