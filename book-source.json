@@ -10,7 +10,7 @@
     {
       "kind": "index",
       "title": "Indice",
-      "text": "Indice del volume\nPrefazione · Il lettore e la disciplina\n5\nFondamenti della disciplina\n6\nAnno I\n8\nAnno I · Lezione 1 · Teoria\n9\nProtego\n9\nRictusempra\n10\nAnno I · Lezione 2 · Apprendimento\n12\nAnno I · Lezione 3 · Teoria\n14\nVerdimilius\n14\nAnno I · Lezione 4 · Apprendimento\n16\nAnno II\n17\nAnno II · Lezione 1 · Teoria\n18\nFlipendo\n18\nPuncek\n19\nAnno II · Lezione 2 · Apprendimento\n21\nAnno II · Lezione 3 · Teoria\n23\nRiddikulus\n23\nTaranta allegra\n24\nAnno II · Lezione 4 · Apprendimento\n26\nAnno III\n28\nAnno III · Lezione 1 · Teoria\n29\nConfringo\n29",
+      "text": "Indice del volume\nPrefazione · Il lettore e la disciplina\n5\nFondamenti della disciplina\n6\nAnno I\n8\nAnno I · Semestre 1 · Teoria\n9\nProtego\n9\nRictusempra\n10\nAnno I · Semestre 2 · Apprendimento\n12\nAnno I · Semestre 3 · Teoria\n14\nVerdimilius\n14\nAnno I · Semestre 4 · Apprendimento\n16\nAnno II\n17\nAnno II · Semestre 1 · Teoria\n18\nFlipendo\n18\nPuncek\n19\nAnno II · Semestre 2 · Apprendimento\n21\nAnno II · Semestre 3 · Teoria\n23\nRiddikulus\n23\nTaranta allegra\n24\nAnno II · Semestre 4 · Apprendimento\n26\nAnno III\n28\nAnno III · Semestre 1 · Teoria\n29\nConfringo\n29",
       "runs": [
         [
           66,
@@ -59,7 +59,7 @@
           223,
           13,
           "r",
-          "Anno I · Lezione 1 · Teoria"
+          "Anno I · Semestre 1 · Teoria"
         ],
         [
           526,
@@ -101,7 +101,7 @@
           304,
           13,
           "r",
-          "Anno I · Lezione 2 · Apprendimento"
+          "Anno I · Semestre 2 · Apprendimento"
         ],
         [
           526,
@@ -115,7 +115,7 @@
           331,
           13,
           "r",
-          "Anno I · Lezione 3 · Teoria"
+          "Anno I · Semestre 3 · Teoria"
         ],
         [
           526,
@@ -143,7 +143,7 @@
           385,
           13,
           "r",
-          "Anno I · Lezione 4 · Apprendimento"
+          "Anno I · Semestre 4 · Apprendimento"
         ],
         [
           526,
@@ -171,7 +171,7 @@
           439,
           13,
           "r",
-          "Anno II · Lezione 1 · Teoria"
+          "Anno II · Semestre 1 · Teoria"
         ],
         [
           526,
@@ -213,7 +213,7 @@
           520,
           13,
           "r",
-          "Anno II · Lezione 2 · Apprendimento"
+          "Anno II · Semestre 2 · Apprendimento"
         ],
         [
           526,
@@ -227,7 +227,7 @@
           547,
           13,
           "r",
-          "Anno II · Lezione 3 · Teoria"
+          "Anno II · Semestre 3 · Teoria"
         ],
         [
           526,
@@ -269,7 +269,7 @@
           628,
           13,
           "r",
-          "Anno II · Lezione 4 · Apprendimento"
+          "Anno II · Semestre 4 · Apprendimento"
         ],
         [
           526,
@@ -297,7 +297,7 @@
           682,
           13,
           "r",
-          "Anno III · Lezione 1 · Teoria"
+          "Anno III · Semestre 1 · Teoria"
         ],
         [
           526,
@@ -326,14 +326,14 @@
     {
       "kind": "index",
       "title": "Indice",
-      "text": "Indice del volume\nAnno III · Lezione 2 · Apprendimento\n31\nAnno III · Lezione 3 · Teoria\n32\nFireball\n32\nAnno III · Lezione 4 · Apprendimento\n34\nAnno IV\n35\nAnno IV · Lezione 1 · Teoria\n36\nAculeus\n36\nAnno IV · Lezione 2 · Apprendimento\n38\nAnno IV · Lezione 3 · Teoria\n39\nRuptoris minimus\n39\nAnno IV · Lezione 4 · Apprendimento\n41\nAnno V\n42\nAnno V · Lezione 1 · Teoria\n43\nBombarda concactus\n43\nExpeto patronum\n44\nAnno V · Lezione 2 · Apprendimento\n46\nAnno V · Lezione 3 · Teoria\n48\nPyrobonus\n48\nAnno V · Lezione 4 · Apprendimento\n50\nAnno VI\n51\nAnno VI · Lezione 1 · Teoria\n52\nAegis perennis\n52",
+      "text": "Indice del volume\nAnno III · Semestre 2 · Apprendimento\n31\nAnno III · Semestre 3 · Teoria\n32\nFireball\n32\nAnno III · Semestre 4 · Apprendimento\n34\nAnno IV\n35\nAnno IV · Semestre 1 · Teoria\n36\nAculeus\n36\nAnno IV · Semestre 2 · Apprendimento\n38\nAnno IV · Semestre 3 · Teoria\n39\nRuptoris minimus\n39\nAnno IV · Semestre 4 · Apprendimento\n41\nAnno V\n42\nAnno V · Semestre 1 · Teoria\n43\nBombarda concactus\n43\nExpeto patronum\n44\nAnno V · Semestre 2 · Apprendimento\n46\nAnno V · Semestre 3 · Teoria\n48\nPyrobonus\n48\nAnno V · Semestre 4 · Apprendimento\n50\nAnno VI\n51\nAnno VI · Semestre 1 · Teoria\n52\nAegis perennis\n52",
       "runs": [
         [
           66,
           142,
           13,
           "r",
-          "Anno III · Lezione 2 · Apprendimento"
+          "Anno III · Semestre 2 · Apprendimento"
         ],
         [
           526,
@@ -347,7 +347,7 @@
           169,
           13,
           "r",
-          "Anno III · Lezione 3 · Teoria"
+          "Anno III · Semestre 3 · Teoria"
         ],
         [
           526,
@@ -375,7 +375,7 @@
           223,
           13,
           "r",
-          "Anno III · Lezione 4 · Apprendimento"
+          "Anno III · Semestre 4 · Apprendimento"
         ],
         [
           526,
@@ -403,7 +403,7 @@
           277,
           13,
           "r",
-          "Anno IV · Lezione 1 · Teoria"
+          "Anno IV · Semestre 1 · Teoria"
         ],
         [
           526,
@@ -431,7 +431,7 @@
           331,
           13,
           "r",
-          "Anno IV · Lezione 2 · Apprendimento"
+          "Anno IV · Semestre 2 · Apprendimento"
         ],
         [
           526,
@@ -445,7 +445,7 @@
           358,
           13,
           "r",
-          "Anno IV · Lezione 3 · Teoria"
+          "Anno IV · Semestre 3 · Teoria"
         ],
         [
           526,
@@ -473,7 +473,7 @@
           412,
           13,
           "r",
-          "Anno IV · Lezione 4 · Apprendimento"
+          "Anno IV · Semestre 4 · Apprendimento"
         ],
         [
           526,
@@ -501,7 +501,7 @@
           466,
           13,
           "r",
-          "Anno V · Lezione 1 · Teoria"
+          "Anno V · Semestre 1 · Teoria"
         ],
         [
           526,
@@ -543,7 +543,7 @@
           547,
           13,
           "r",
-          "Anno V · Lezione 2 · Apprendimento"
+          "Anno V · Semestre 2 · Apprendimento"
         ],
         [
           526,
@@ -557,7 +557,7 @@
           574,
           13,
           "r",
-          "Anno V · Lezione 3 · Teoria"
+          "Anno V · Semestre 3 · Teoria"
         ],
         [
           526,
@@ -585,7 +585,7 @@
           628,
           13,
           "r",
-          "Anno V · Lezione 4 · Apprendimento"
+          "Anno V · Semestre 4 · Apprendimento"
         ],
         [
           526,
@@ -613,7 +613,7 @@
           682,
           13,
           "r",
-          "Anno VI · Lezione 1 · Teoria"
+          "Anno VI · Semestre 1 · Teoria"
         ],
         [
           526,
@@ -642,7 +642,7 @@
     {
       "kind": "index",
       "title": "Indice",
-      "text": "Indice del volume\nEverte statum\n53\nAnno VI · Lezione 2 · Apprendimento\n55\nAnno VI · Lezione 3 · Teoria\n57\nFiammagemina\n57\nAnno VI · Lezione 4 · Apprendimento\n59\nAnno VII\n60\nAnno VII · Lezione 1 · Teoria\n61\nCuspis rupturae\n61\nFractura\n62\nAnno VII · Lezione 2 · Apprendimento\n64\nAnno VII · Lezione 3 · Teoria\n66\nFragor geminus\n66\nRuptoris\n67\nAnno VII · Lezione 4 · Apprendimento\n69\nConclusione · La conoscenza che resta\n71",
+      "text": "Indice del volume\nEverte statum\n53\nAnno VI · Semestre 2 · Apprendimento\n55\nAnno VI · Semestre 3 · Teoria\n57\nFiammagemina\n57\nAnno VI · Semestre 4 · Apprendimento\n59\nAnno VII\n60\nAnno VII · Semestre 1 · Teoria\n61\nCuspis rupturae\n61\nFractura\n62\nAnno VII · Semestre 2 · Apprendimento\n64\nAnno VII · Semestre 3 · Teoria\n66\nFragor geminus\n66\nRuptoris\n67\nAnno VII · Semestre 4 · Apprendimento\n69\nConclusione · La conoscenza che resta\n71",
       "runs": [
         [
           66,
@@ -663,7 +663,7 @@
           169,
           13,
           "r",
-          "Anno VI · Lezione 2 · Apprendimento"
+          "Anno VI · Semestre 2 · Apprendimento"
         ],
         [
           526,
@@ -677,7 +677,7 @@
           196,
           13,
           "r",
-          "Anno VI · Lezione 3 · Teoria"
+          "Anno VI · Semestre 3 · Teoria"
         ],
         [
           526,
@@ -705,7 +705,7 @@
           250,
           13,
           "r",
-          "Anno VI · Lezione 4 · Apprendimento"
+          "Anno VI · Semestre 4 · Apprendimento"
         ],
         [
           526,
@@ -733,7 +733,7 @@
           304,
           13,
           "r",
-          "Anno VII · Lezione 1 · Teoria"
+          "Anno VII · Semestre 1 · Teoria"
         ],
         [
           526,
@@ -775,7 +775,7 @@
           385,
           13,
           "r",
-          "Anno VII · Lezione 2 · Apprendimento"
+          "Anno VII · Semestre 2 · Apprendimento"
         ],
         [
           526,
@@ -789,7 +789,7 @@
           412,
           13,
           "r",
-          "Anno VII · Lezione 3 · Teoria"
+          "Anno VII · Semestre 3 · Teoria"
         ],
         [
           526,
@@ -831,7 +831,7 @@
           493,
           13,
           "r",
-          "Anno VII · Lezione 4 · Apprendimento"
+          "Anno VII · Semestre 4 · Apprendimento"
         ],
         [
           526,
@@ -1469,7 +1469,7 @@
           123,
           21,
           "b",
-          "Anno I · Lezione 1 · Teoria"
+          "Anno I · Semestre 1 · Teoria"
         ],
         [
           66,
@@ -1647,7 +1647,7 @@
           "scambio improvvisato di colpi. Una difesa non si valuta dalla sola sicurezza"
         ]
       ],
-      "text": "Anno I · Lezione 1 · Teoria\nProtezione, schianto e fascio\nIl primo anno comprende Protego, Rictusempra e Verdimilius. La prima\nsettimana mette a confronto scudo protettivo e schiantesimo; la seconda\naffronta il fascio verde dalla bacchetta. Le descrizioni sono volutamente\nmantenute distinte. Uno scudo si studia per la funzione protettiva, uno\nschiantesimo per la natura del colpo, un fascio per gli elementi dichiarati della\nsua manifestazione. La teoria insegna a non trattare tutti gli effetti come prove\nintercambiabili della capacità di usare la bacchetta.\nProtego\nL’effetto studiato\nProduce uno scudo protettivo.\nLa protezione come funzione\nProtego produce uno scudo protettivo. Il concetto di scudo descrive una\nfunzione difensiva, ma non stabilisce un'immunità universale. Lo studente deve\ndistinguere l'intenzione di proteggere dal giudizio su ciò che una singola\ndimostrazione permette di riconoscere. Dire che uno scudo è presente non\nequivale a conoscere ogni azione che potrebbe contrastare. La prima teoria\ndella difesa nasce da questa precisione: la formula viene studiata per il suo\neffetto dichiarato, mentre la valutazione di una protezione richiede sempre un\ncaso e condizioni riconoscibili.\nLa situazione da proteggere\nPrima di un esercizio il docente rende chiaro quale situazione debba essere\nosservata. L'allievo deve conoscere la propria posizione e comprendere che\ncosa gli venga chiesto di riconoscere, senza trasformare la prova in uno\nscambio improvvisato di colpi. Una difesa non si valuta dalla sola sicurezza",
+      "text": "Anno I · Semestre 1 · Teoria\nProtezione, schianto e fascio\nIl primo anno comprende Protego, Rictusempra e Verdimilius. La prima\nsettimana mette a confronto scudo protettivo e schiantesimo; la seconda\naffronta il fascio verde dalla bacchetta. Le descrizioni sono volutamente\nmantenute distinte. Uno scudo si studia per la funzione protettiva, uno\nschiantesimo per la natura del colpo, un fascio per gli elementi dichiarati della\nsua manifestazione. La teoria insegna a non trattare tutti gli effetti come prove\nintercambiabili della capacità di usare la bacchetta.\nProtego\nL’effetto studiato\nProduce uno scudo protettivo.\nLa protezione come funzione\nProtego produce uno scudo protettivo. Il concetto di scudo descrive una\nfunzione difensiva, ma non stabilisce un'immunità universale. Lo studente deve\ndistinguere l'intenzione di proteggere dal giudizio su ciò che una singola\ndimostrazione permette di riconoscere. Dire che uno scudo è presente non\nequivale a conoscere ogni azione che potrebbe contrastare. La prima teoria\ndella difesa nasce da questa precisione: la formula viene studiata per il suo\neffetto dichiarato, mentre la valutazione di una protezione richiede sempre un\ncaso e condizioni riconoscibili.\nLa situazione da proteggere\nPrima di un esercizio il docente rende chiaro quale situazione debba essere\nosservata. L'allievo deve conoscere la propria posizione e comprendere che\ncosa gli venga chiesto di riconoscere, senza trasformare la prova in uno\nscambio improvvisato di colpi. Una difesa non si valuta dalla sola sicurezza",
       "folio": "9"
     },
     {
@@ -1968,7 +1968,7 @@
       "folio": "11"
     },
     {
-      "title": "Anno I · Lezione 2 · Apprendimento",
+      "title": "Anno I · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -1976,7 +1976,7 @@
           123,
           21,
           "b",
-          "Anno I · Lezione 2 · Apprendimento"
+          "Anno I · Semestre 2 · Apprendimento"
         ],
         [
           66,
@@ -2161,11 +2161,11 @@
           "successivo. Il risultato della lezione deve restare leggibile anche a distanza di"
         ]
       ],
-      "text": "Anno I · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Protego, Rictusempra.\nIl docente presenta le formule una alla volta, richiamandone l’effetto e\nprecisando le condizioni della dimostrazione. Prima di ogni esecuzione\nl’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio\ndell’esercizio. La spiegazione precede la prova: se un elemento necessario non\nè chiaro, viene discusso prima di procedere. Le formule restano distinte, anche\nquando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non\nautorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Protego\nDistingui la manifestazione dello scudo dal risultato della prova difensiva\npredisposta. Motiva il giudizio sulla protezione con un riferimento al caso\nosservato, evitando di trasformarlo in una promessa d’immunità universale.\nLa prova di Rictusempra\nRiconosci lo schiantesimo nella dimostrazione e descrivi situazione iniziale,\nazione ed esito. Separa il colpo osservato dalle conseguenze successive e non\nsostituirgli effetti diversi suggeriti da conoscenze estranee alla lezione.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di",
+      "text": "Anno I · Semestre 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Protego, Rictusempra.\nIl docente presenta le formule una alla volta, richiamandone l’effetto e\nprecisando le condizioni della dimostrazione. Prima di ogni esecuzione\nl’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio\ndell’esercizio. La spiegazione precede la prova: se un elemento necessario non\nè chiaro, viene discusso prima di procedere. Le formule restano distinte, anche\nquando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non\nautorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Protego\nDistingui la manifestazione dello scudo dal risultato della prova difensiva\npredisposta. Motiva il giudizio sulla protezione con un riferimento al caso\nosservato, evitando di trasformarlo in una promessa d’immunità universale.\nLa prova di Rictusempra\nRiconosci lo schiantesimo nella dimostrazione e descrivi situazione iniziale,\nazione ed esito. Separa il colpo osservato dalle conseguenze successive e non\nsostituirgli effetti diversi suggeriti da conoscenze estranee alla lezione.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di",
       "folio": "12"
     },
     {
-      "title": "Anno I · Lezione 2 · Apprendimento",
+      "title": "Anno I · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -2195,7 +2195,7 @@
           123,
           21,
           "b",
-          "Anno I · Lezione 3 · Teoria"
+          "Anno I · Semestre 3 · Teoria"
         ],
         [
           66,
@@ -2373,7 +2373,7 @@
           "campo visivo. Il docente può assegnare punti di osservazione differenti per"
         ]
       ],
-      "text": "Anno I · Lezione 3 · Teoria\nIl primo giudizio sulla prova\nIl docente farà indicare prima della pratica che cosa debba essere riconosciuto.\nLa relazione successiva dovrà mostrare il rapporto fra la domanda e\nl'osservazione. Non si dedurranno immunità dallo scudo, facoltà diverse dallo\nschiantesimo o qualità nascoste dal colore del fascio. Il primo anno costruisce\ncosì una base rigorosa: descrivere il risultato senza ampliarlo e comprendere\nperché la dimostrazione richieda condizioni dichiarate. La sicurezza del\ngiudizio nasce da questo metodo, non dall'ampiezza delle affermazioni.\nVerdimilius\nL’effetto studiato\nGenera un fascio verde dalla bacchetta.\nIl fascio verde\nVerdimilius genera un fascio verde dalla bacchetta. Origine, aspetto e forma\ndel risultato sono gli elementi dichiarati della descrizione. Il colore permette di\nraccontare ciò che viene osservato, ma non autorizza da solo una\nclassificazione morale o l'attribuzione di capacità nascoste. Il primo anno deve\nimparare a distinguere una proprietà visibile da una spiegazione del suo\nsignificato. Lo studio non assegna alla formula poteri di rivelazione, guarigione\no trasformazione non indicati. Un fascio verde deve essere descritto come tale\nprima che l'immaginazione completi ciò che la dimostrazione non mostra.\nOrigine e percorso dell'osservazione\nLa relazione deve seguire il fascio a partire dalla bacchetta, per quanto\nl'osservatore riesca effettivamente a riconoscerlo. Non è corretto affermare di\naverne osservato l'intero percorso se una parte era nascosta o fuori dal proprio\ncampo visivo. Il docente può assegnare punti di osservazione differenti per",
+      "text": "Anno I · Semestre 3 · Teoria\nIl primo giudizio sulla prova\nIl docente farà indicare prima della pratica che cosa debba essere riconosciuto.\nLa relazione successiva dovrà mostrare il rapporto fra la domanda e\nl'osservazione. Non si dedurranno immunità dallo scudo, facoltà diverse dallo\nschiantesimo o qualità nascoste dal colore del fascio. Il primo anno costruisce\ncosì una base rigorosa: descrivere il risultato senza ampliarlo e comprendere\nperché la dimostrazione richieda condizioni dichiarate. La sicurezza del\ngiudizio nasce da questo metodo, non dall'ampiezza delle affermazioni.\nVerdimilius\nL’effetto studiato\nGenera un fascio verde dalla bacchetta.\nIl fascio verde\nVerdimilius genera un fascio verde dalla bacchetta. Origine, aspetto e forma\ndel risultato sono gli elementi dichiarati della descrizione. Il colore permette di\nraccontare ciò che viene osservato, ma non autorizza da solo una\nclassificazione morale o l'attribuzione di capacità nascoste. Il primo anno deve\nimparare a distinguere una proprietà visibile da una spiegazione del suo\nsignificato. Lo studio non assegna alla formula poteri di rivelazione, guarigione\no trasformazione non indicati. Un fascio verde deve essere descritto come tale\nprima che l'immaginazione completi ciò che la dimostrazione non mostra.\nOrigine e percorso dell'osservazione\nLa relazione deve seguire il fascio a partire dalla bacchetta, per quanto\nl'osservatore riesca effettivamente a riconoscerlo. Non è corretto affermare di\naverne osservato l'intero percorso se una parte era nascosta o fuori dal proprio\ncampo visivo. Il docente può assegnare punti di osservazione differenti per",
       "folio": "14"
     },
     {
@@ -2483,7 +2483,7 @@
       "folio": "15"
     },
     {
-      "title": "Anno I · Lezione 4 · Apprendimento",
+      "title": "Anno I · Semestre 4 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -2491,7 +2491,7 @@
           123,
           21,
           "b",
-          "Anno I · Lezione 4 · Apprendimento"
+          "Anno I · Semestre 4 · Apprendimento"
         ],
         [
           66,
@@ -2662,7 +2662,7 @@
           "presente."
         ]
       ],
-      "text": "Anno I · Lezione 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Verdimilius. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Verdimilius\nSegui il fascio verde in rapporto alla bacchetta e indica quali tratti siano\neffettivamente osservabili dalla tua posizione. Spiega perché il colore non\ndimostri, da solo, proprietà ulteriori o identità con altri fenomeni.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
+      "text": "Anno I · Semestre 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Verdimilius. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Verdimilius\nSegui il fascio verde in rapporto alla bacchetta e indica quali tratti siano\neffettivamente osservabili dalla tua posizione. Spiega perché il colore non\ndimostri, da solo, proprietà ulteriori o identità con altri fenomeni.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
       "folio": "16"
     },
     {
@@ -2687,7 +2687,7 @@
           123,
           21,
           "b",
-          "Anno II · Lezione 1 · Teoria"
+          "Anno II · Semestre 1 · Teoria"
         ],
         [
           66,
@@ -2865,7 +2865,7 @@
           "docente può chiedere prima una descrizione scritta della prova e confrontarla"
         ]
       ],
-      "text": "Anno II · Lezione 1 · Teoria\nColpo, trasformazione e movimento\nIl secondo anno studia Flipendo, Puncek, Riddikulus e Taranta allegra. La\nprima settimana affronta schiantesimo e pugno dalla bacchetta; la seconda\ntrasformazione dell'avversario e ballo delle persone. La varietà delle formule\nrichiede di distinguere la natura dell'azione dal comportamento osservato. Un\npugno magico non viene spiegato come un colpo fisico ordinario; una\ntrasformazione richiede precisazioni sul risultato; il ballo non prova un\ndominio generale del soggetto.\nFlipendo\nL’effetto studiato\nÈ uno schiantesimo.\nRiconoscere uno schiantesimo\nFlipendo è studiato fra gli schiantesimi. La continuità con il primo anno\npermette di approfondire il metodo senza presumere che tutte le formule della\nmedesima famiglia siano identiche. Il confronto riguarda anzitutto il tipo di\nazione descritto e il modo in cui l'allievo lo riconosce. Non si assegneranno\ndifferenze di intensità o capacità particolari soltanto per distinguere i nomi.\nUna classificazione è utile quando chiarisce una relazione; diventa fuorviante\nquando sostituisce le informazioni mancanti con caratteristiche inventate.\nDal gesto al risultato\nNel secondo anno lo studente deve saper spiegare perché una dimostrazione sia\nstata predisposta in un certo modo. Il bersaglio scelto, la zona libera e le\nposizioni degli osservatori non sono semplici formalità. Rendono possibile\nseguire lo schianto senza confonderne le conseguenze con altre azioni. Il\ndocente può chiedere prima una descrizione scritta della prova e confrontarla",
+      "text": "Anno II · Semestre 1 · Teoria\nColpo, trasformazione e movimento\nIl secondo anno studia Flipendo, Puncek, Riddikulus e Taranta allegra. La\nprima settimana affronta schiantesimo e pugno dalla bacchetta; la seconda\ntrasformazione dell'avversario e ballo delle persone. La varietà delle formule\nrichiede di distinguere la natura dell'azione dal comportamento osservato. Un\npugno magico non viene spiegato come un colpo fisico ordinario; una\ntrasformazione richiede precisazioni sul risultato; il ballo non prova un\ndominio generale del soggetto.\nFlipendo\nL’effetto studiato\nÈ uno schiantesimo.\nRiconoscere uno schiantesimo\nFlipendo è studiato fra gli schiantesimi. La continuità con il primo anno\npermette di approfondire il metodo senza presumere che tutte le formule della\nmedesima famiglia siano identiche. Il confronto riguarda anzitutto il tipo di\nazione descritto e il modo in cui l'allievo lo riconosce. Non si assegneranno\ndifferenze di intensità o capacità particolari soltanto per distinguere i nomi.\nUna classificazione è utile quando chiarisce una relazione; diventa fuorviante\nquando sostituisce le informazioni mancanti con caratteristiche inventate.\nDal gesto al risultato\nNel secondo anno lo studente deve saper spiegare perché una dimostrazione sia\nstata predisposta in un certo modo. Il bersaglio scelto, la zona libera e le\nposizioni degli osservatori non sono semplici formalità. Rendono possibile\nseguire lo schianto senza confonderne le conseguenze con altre azioni. Il\ndocente può chiedere prima una descrizione scritta della prova e confrontarla",
       "folio": "18"
     },
     {
@@ -3186,7 +3186,7 @@
       "folio": "20"
     },
     {
-      "title": "Anno II · Lezione 2 · Apprendimento",
+      "title": "Anno II · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -3194,7 +3194,7 @@
           123,
           21,
           "b",
-          "Anno II · Lezione 2 · Apprendimento"
+          "Anno II · Semestre 2 · Apprendimento"
         ],
         [
           66,
@@ -3379,11 +3379,11 @@
           "successivo. Il risultato della lezione deve restare leggibile anche a distanza di"
         ]
       ],
-      "text": "Anno II · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Flipendo, Puncek. Il\ndocente presenta le formule una alla volta, richiamandone l’effetto e precisando\nle condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone\nciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Flipendo\nPrepara una descrizione dell’obiettivo prima della dimostrazione dello\nschiantesimo. Confronta il risultato con quel progetto e discuti la relazione con\nRictusempra, senza assegnare differenze di intensità non definite.\nLa prova di Puncek\nRiconosci il pugno generato dalla bacchetta e distingui la manifestazione\nmagica da un colpo fisico portato con la mano. Indica dove l’analogia aiuti la\nspiegazione e dove non autorizzi ulteriori conclusioni.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di",
+      "text": "Anno II · Semestre 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Flipendo, Puncek. Il\ndocente presenta le formule una alla volta, richiamandone l’effetto e precisando\nle condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone\nciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Flipendo\nPrepara una descrizione dell’obiettivo prima della dimostrazione dello\nschiantesimo. Confronta il risultato con quel progetto e discuti la relazione con\nRictusempra, senza assegnare differenze di intensità non definite.\nLa prova di Puncek\nRiconosci il pugno generato dalla bacchetta e distingui la manifestazione\nmagica da un colpo fisico portato con la mano. Indica dove l’analogia aiuti la\nspiegazione e dove non autorizzi ulteriori conclusioni.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di",
       "folio": "21"
     },
     {
-      "title": "Anno II · Lezione 2 · Apprendimento",
+      "title": "Anno II · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -3413,7 +3413,7 @@
           123,
           21,
           "b",
-          "Anno II · Lezione 3 · Teoria"
+          "Anno II · Semestre 3 · Teoria"
         ],
         [
           66,
@@ -3591,7 +3591,7 @@
           "racconti o forme scelte arbitrariamente. La lezione teorica può comunque"
         ]
       ],
-      "text": "Anno II · Lezione 3 · Teoria\nIl compagno come soggetto\nQuando la dimostrazione coinvolge una persona, l'allievo deve conservare il\nrispetto del ruolo e della testimonianza del soggetto. Le reazioni volontarie, le\nindicazioni del docente e l'effetto studiato non devono essere confuse. La teoria\nprepara una relazione capace di riferire il cambiamento senza giudicare la\npersona. Nella pratica si seguirà l'obiettivo concordato e non si cercheranno\nconseguenze ulteriori per rendere l'esercizio più convincente. Il progresso\ndell'anno consiste nel riconoscere differenze più articolate e nel saperle\nspiegare.\nRiddikulus\nL’effetto studiato\nTrasforma l’avversario.\nLa trasformazione dell'avversario\nRiddikulus trasforma l'avversario. Il capitolo si attiene a questa descrizione e\nnon assegna una natura particolare al soggetto o una forma finale obbligatoria.\nLa trasformazione è il nucleo dell'effetto; la parola 'avversario' indica il ruolo\ndel bersaglio nella situazione studiata, non una qualità immutabile della\npersona. Il secondo anno deve imparare a distinguere il rapporto fra i\npartecipanti dall'azione magica che viene descritta. Un cambiamento della\nforma osservata non permette, da solo, di conoscere ogni altra condizione del\nsoggetto.\nUna descrizione che richiede precisazioni\nPer predisporre una pratica il docente deve rendere chiaro quale trasformazione\nvenga osservata nell'esercizio. Il libro non colma questa informazione con\nracconti o forme scelte arbitrariamente. La lezione teorica può comunque",
+      "text": "Anno II · Semestre 3 · Teoria\nIl compagno come soggetto\nQuando la dimostrazione coinvolge una persona, l'allievo deve conservare il\nrispetto del ruolo e della testimonianza del soggetto. Le reazioni volontarie, le\nindicazioni del docente e l'effetto studiato non devono essere confuse. La teoria\nprepara una relazione capace di riferire il cambiamento senza giudicare la\npersona. Nella pratica si seguirà l'obiettivo concordato e non si cercheranno\nconseguenze ulteriori per rendere l'esercizio più convincente. Il progresso\ndell'anno consiste nel riconoscere differenze più articolate e nel saperle\nspiegare.\nRiddikulus\nL’effetto studiato\nTrasforma l’avversario.\nLa trasformazione dell'avversario\nRiddikulus trasforma l'avversario. Il capitolo si attiene a questa descrizione e\nnon assegna una natura particolare al soggetto o una forma finale obbligatoria.\nLa trasformazione è il nucleo dell'effetto; la parola 'avversario' indica il ruolo\ndel bersaglio nella situazione studiata, non una qualità immutabile della\npersona. Il secondo anno deve imparare a distinguere il rapporto fra i\npartecipanti dall'azione magica che viene descritta. Un cambiamento della\nforma osservata non permette, da solo, di conoscere ogni altra condizione del\nsoggetto.\nUna descrizione che richiede precisazioni\nPer predisporre una pratica il docente deve rendere chiaro quale trasformazione\nvenga osservata nell'esercizio. Il libro non colma questa informazione con\nracconti o forme scelte arbitrariamente. La lezione teorica può comunque",
       "folio": "23"
     },
     {
@@ -3926,7 +3926,7 @@
       "folio": "25"
     },
     {
-      "title": "Anno II · Lezione 4 · Apprendimento",
+      "title": "Anno II · Semestre 4 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -3934,7 +3934,7 @@
           123,
           21,
           "b",
-          "Anno II · Lezione 4 · Apprendimento"
+          "Anno II · Semestre 4 · Apprendimento"
         ],
         [
           66,
@@ -4119,11 +4119,11 @@
           "imprecisa viene corretta prima di essere usata come riferimento per il lavoro"
         ]
       ],
-      "text": "Anno II · Lezione 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Riddikulus, Taranta\nallegra. Il docente presenta le formule una alla volta, richiamandone l’effetto e\nprecisando le condizioni della dimostrazione. Prima di ogni esecuzione\nl’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio\ndell’esercizio. La spiegazione precede la prova: se un elemento necessario non\nè chiaro, viene discusso prima di procedere. Le formule restano distinte, anche\nquando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non\nautorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Riddikulus\nPrima della prova riporta le precisazioni del docente sulla trasformazione\ndell’avversario che sarà osservata. Descrivi il cambiamento senza imporre una\nforma finale o una natura del soggetto non previste dall’insegnamento.\nLa prova di Taranta allegra\nConserva la descrizione iniziale della persona informata dell’esercizio e\nriferisci il comportamento di ballo osservato. Distingui le reazioni volontarie\ndalle condizioni note della prova e non dedurre un controllo generale dei\npensieri.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro",
+      "text": "Anno II · Semestre 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Riddikulus, Taranta\nallegra. Il docente presenta le formule una alla volta, richiamandone l’effetto e\nprecisando le condizioni della dimostrazione. Prima di ogni esecuzione\nl’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio\ndell’esercizio. La spiegazione precede la prova: se un elemento necessario non\nè chiaro, viene discusso prima di procedere. Le formule restano distinte, anche\nquando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non\nautorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Riddikulus\nPrima della prova riporta le precisazioni del docente sulla trasformazione\ndell’avversario che sarà osservata. Descrivi il cambiamento senza imporre una\nforma finale o una natura del soggetto non previste dall’insegnamento.\nLa prova di Taranta allegra\nConserva la descrizione iniziale della persona informata dell’esercizio e\nriferisci il comportamento di ballo osservato. Distingui le reazioni volontarie\ndalle condizioni note della prova e non dedurre un controllo generale dei\npensieri.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro",
       "folio": "26"
     },
     {
-      "title": "Anno II · Lezione 4 · Apprendimento",
+      "title": "Anno II · Semestre 4 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -4171,7 +4171,7 @@
           123,
           21,
           "b",
-          "Anno III · Lezione 1 · Teoria"
+          "Anno III · Semestre 1 · Teoria"
         ],
         [
           66,
@@ -4349,7 +4349,7 @@
           "lezione pratica prima di richiedere qualsiasi esecuzione. Gli allievi potranno"
         ]
       ],
-      "text": "Anno III · Lezione 1 · Teoria\nDue descrizioni legate al fuoco\nConfringo e Fireball sono assegnati al terzo anno. La prima settimana affronta\nl'incendio delle persone; la seconda la generazione della palla di fuoco. La\npresenza di un elemento comune non rende identiche le due formule. Il corso\nsviluppa la capacità di distinguere il bersaglio e il risultato, senza trasferire\nautomaticamente all'una le caratteristiche immaginate per l'altra. La teoria\nrichiede una descrizione autonoma di ciascun effetto prima del confronto.\nConfringo\nL’effetto studiato\nIncendia le persone.\nL'incendio del bersaglio\nConfringo incendia le persone. La descrizione del corso identifica questo\neffetto e non viene sostituita da altre interpretazioni del nome. Nel terzo anno\nlo studente deve imparare a trattare con precisione anche un'azione le cui\nconseguenze siano rilevanti. Riconoscere la formula non significa considerarla\nadatta a ogni situazione. La teoria distingue la conoscenza dell'effetto, la\ndecisione di impiegarlo e l'osservazione di una dimostrazione. Confondere\nquesti tre piani conduce a giudizi affrettati sia sull'incantesimo sia sulla\ncondotta dell'esecutore.\nRiconoscere l'effetto senza estenderlo\nIl fatto che il bersaglio venga incendiato non autorizza a ricavare una teoria\ngenerale di tutte le fiamme. La descrizione riguarda persone e un'azione\nspecifica. Durata, propagazione e modalità di conclusione non vengono\nstabilite arbitrariamente nel testo. Il docente renderà precise le condizioni della\nlezione pratica prima di richiedere qualsiasi esecuzione. Gli allievi potranno",
+      "text": "Anno III · Semestre 1 · Teoria\nDue descrizioni legate al fuoco\nConfringo e Fireball sono assegnati al terzo anno. La prima settimana affronta\nl'incendio delle persone; la seconda la generazione della palla di fuoco. La\npresenza di un elemento comune non rende identiche le due formule. Il corso\nsviluppa la capacità di distinguere il bersaglio e il risultato, senza trasferire\nautomaticamente all'una le caratteristiche immaginate per l'altra. La teoria\nrichiede una descrizione autonoma di ciascun effetto prima del confronto.\nConfringo\nL’effetto studiato\nIncendia le persone.\nL'incendio del bersaglio\nConfringo incendia le persone. La descrizione del corso identifica questo\neffetto e non viene sostituita da altre interpretazioni del nome. Nel terzo anno\nlo studente deve imparare a trattare con precisione anche un'azione le cui\nconseguenze siano rilevanti. Riconoscere la formula non significa considerarla\nadatta a ogni situazione. La teoria distingue la conoscenza dell'effetto, la\ndecisione di impiegarlo e l'osservazione di una dimostrazione. Confondere\nquesti tre piani conduce a giudizi affrettati sia sull'incantesimo sia sulla\ncondotta dell'esecutore.\nRiconoscere l'effetto senza estenderlo\nIl fatto che il bersaglio venga incendiato non autorizza a ricavare una teoria\ngenerale di tutte le fiamme. La descrizione riguarda persone e un'azione\nspecifica. Durata, propagazione e modalità di conclusione non vengono\nstabilite arbitrariamente nel testo. Il docente renderà precise le condizioni della\nlezione pratica prima di richiedere qualsiasi esecuzione. Gli allievi potranno",
       "folio": "29"
     },
     {
@@ -4452,7 +4452,7 @@
       "folio": "30"
     },
     {
-      "title": "Anno III · Lezione 2 · Apprendimento",
+      "title": "Anno III · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -4460,7 +4460,7 @@
           123,
           21,
           "b",
-          "Anno III · Lezione 2 · Apprendimento"
+          "Anno III · Semestre 2 · Apprendimento"
         ],
         [
           66,
@@ -4638,7 +4638,7 @@
           "presente."
         ]
       ],
-      "text": "Anno III · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Confringo. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Confringo\nEsponi l’effetto di incendiare le persone secondo la descrizione del corso. Nella\nprova guidata distingui l’effetto dichiarato dalle conseguenze effettivamente\nseguite e motiva il confronto con Fireball senza considerarle formule\nequivalenti.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
+      "text": "Anno III · Semestre 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Confringo. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Confringo\nEsponi l’effetto di incendiare le persone secondo la descrizione del corso. Nella\nprova guidata distingui l’effetto dichiarato dalle conseguenze effettivamente\nseguite e motiva il confronto con Fireball senza considerarle formule\nequivalenti.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
       "folio": "31"
     },
     {
@@ -4650,7 +4650,7 @@
           123,
           21,
           "b",
-          "Anno III · Lezione 3 · Teoria"
+          "Anno III · Semestre 3 · Teoria"
         ],
         [
           66,
@@ -4828,7 +4828,7 @@
           "permette di dedurre ogni suo comportamento; osservare un esito non sostituisce"
         ]
       ],
-      "text": "Anno III · Lezione 3 · Teoria\nLa conoscenza e il giudizio\nIl docente farà discutere perché la comprensione di un effetto non autorizzi a\nimprovvisarne l'uso sui compagni. L'allievo dovrà saper esporre le condizioni\nnecessarie per seguire una dimostrazione e indicare ciò che non viene definito\ndal capitolo. Le relazioni conserveranno separate la manifestazione, le\nconseguenze osservate e la valutazione dell'azione. Il terzo anno approfondisce\ncosì un principio essenziale della difesa: una maggiore conoscenza deve\nrendere più preciso il giudizio, senza trasformare l'apprendimento in una\nricerca di spettacolarità.\nFireball\nL’effetto studiato\nGenera una palla di fuoco.\nLa palla di fuoco\nFireball genera una palla di fuoco. La forma descritta distingue l'effetto da un\nsemplice riferimento indistinto alle fiamme. L'allievo deve saper spiegare che\ncosa identifica come risultato: una manifestazione con quella forma, senza\nattribuirle automaticamente una traiettoria, una capacità d'inseguimento o altre\nproprietà non dichiarate. Il nome aiuta a ricordare, ma non sostituisce la\ndescrizione. Il terzo anno richiede di leggere ciascuna formula nella propria\nspecificità, anche quando più incantesimi condividano il richiamo al fuoco.\nForma, posizione e azione\nLa relazione di una dimostrazione distinguerà dove si manifesta l'effetto, quale\nforma sia riconoscibile e quali eventi successivi siano stati realmente osservati.\nQuesti elementi non sono intercambiabili. Vedere una palla di fuoco non\npermette di dedurre ogni suo comportamento; osservare un esito non sostituisce",
+      "text": "Anno III · Semestre 3 · Teoria\nLa conoscenza e il giudizio\nIl docente farà discutere perché la comprensione di un effetto non autorizzi a\nimprovvisarne l'uso sui compagni. L'allievo dovrà saper esporre le condizioni\nnecessarie per seguire una dimostrazione e indicare ciò che non viene definito\ndal capitolo. Le relazioni conserveranno separate la manifestazione, le\nconseguenze osservate e la valutazione dell'azione. Il terzo anno approfondisce\ncosì un principio essenziale della difesa: una maggiore conoscenza deve\nrendere più preciso il giudizio, senza trasformare l'apprendimento in una\nricerca di spettacolarità.\nFireball\nL’effetto studiato\nGenera una palla di fuoco.\nLa palla di fuoco\nFireball genera una palla di fuoco. La forma descritta distingue l'effetto da un\nsemplice riferimento indistinto alle fiamme. L'allievo deve saper spiegare che\ncosa identifica come risultato: una manifestazione con quella forma, senza\nattribuirle automaticamente una traiettoria, una capacità d'inseguimento o altre\nproprietà non dichiarate. Il nome aiuta a ricordare, ma non sostituisce la\ndescrizione. Il terzo anno richiede di leggere ciascuna formula nella propria\nspecificità, anche quando più incantesimi condividano il richiamo al fuoco.\nForma, posizione e azione\nLa relazione di una dimostrazione distinguerà dove si manifesta l'effetto, quale\nforma sia riconoscibile e quali eventi successivi siano stati realmente osservati.\nQuesti elementi non sono intercambiabili. Vedere una palla di fuoco non\npermette di dedurre ogni suo comportamento; osservare un esito non sostituisce",
       "folio": "32"
     },
     {
@@ -4938,7 +4938,7 @@
       "folio": "33"
     },
     {
-      "title": "Anno III · Lezione 4 · Apprendimento",
+      "title": "Anno III · Semestre 4 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -4946,7 +4946,7 @@
           123,
           21,
           "b",
-          "Anno III · Lezione 4 · Apprendimento"
+          "Anno III · Semestre 4 · Apprendimento"
         ],
         [
           66,
@@ -5117,7 +5117,7 @@
           "presente."
         ]
       ],
-      "text": "Anno III · Lezione 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Fireball. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Fireball\nRiconosci la generazione della palla di fuoco, distinguendo forma, posizione e\nazioni osservate. Confronta questa descrizione con Confringo e non attribuire\ntraiettorie o capacità d’inseguimento non insegnate.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
+      "text": "Anno III · Semestre 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Fireball. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Fireball\nRiconosci la generazione della palla di fuoco, distinguendo forma, posizione e\nazioni osservate. Confronta questa descrizione con Confringo e non attribuire\ntraiettorie o capacità d’inseguimento non insegnate.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
       "folio": "34"
     },
     {
@@ -5140,7 +5140,7 @@
           123,
           21,
           "b",
-          "Anno IV · Lezione 1 · Teoria"
+          "Anno IV · Semestre 1 · Teoria"
         ],
         [
           66,
@@ -5318,7 +5318,7 @@
           "teorico si analizzano il bersaglio previsto, la natura dell'azione e le"
         ]
       ],
-      "text": "Anno IV · Lezione 1 · Teoria\nIl dardo velenoso\nIl quarto anno di Difesa contro le Arti Oscure comprende Aculeus e Ruptoris\nminimus. La prima settimana è dedicata ad Aculeus, descritto come dardo\nvelenoso. La teoria distingue la forma riconoscibile del dardo dalla qualità\ndichiarata del suo effetto. L’allievo deve saper spiegare quali informazioni\nappartengano alla definizione e quali siano osservabili nella dimostrazione.\nNon vengono introdotti sostanze, dosi o tempi non precisati. Il docente stabilirà\nle condizioni della seconda lezione, nella quale l’apprendimento della formula\nsarà guidato dalla spiegazione e dall’obiettivo dell’esercizio.\nAculeus\nL’effetto studiato\nProduce un dardo velenoso.\nLa natura del dardo velenoso\nAculeus produce un dardo velenoso. La descrizione comprende una forma di\nattacco e una qualità dichiarata del dardo; entrambe devono essere comprese\nsenza confonderle. Il solo aspetto di un dardo non consente a un osservatore di\ndedurre ogni conseguenza del veleno. Il quarto anno insegna quindi a\ndistinguere il riconoscimento visivo dalla conoscenza dell'effetto descritta nel\ncorso. La teoria non introduce sostanze, dosi o tempi d'azione: questi elementi\nnon sono definiti e non possono essere ricavati dal nome dell'incantesimo.\nConoscenza dell'effetto e dimostrazione\nUn insegnamento sul dardo velenoso non deve cercare la propria conferma\nnell'esposizione improvvisata dei compagni. Il docente stabilirà come rendere\nleggibile la formula e quali osservazioni siano adatte alla lezione. Nel lavoro\nteorico si analizzano il bersaglio previsto, la natura dell'azione e le",
+      "text": "Anno IV · Semestre 1 · Teoria\nIl dardo velenoso\nIl quarto anno di Difesa contro le Arti Oscure comprende Aculeus e Ruptoris\nminimus. La prima settimana è dedicata ad Aculeus, descritto come dardo\nvelenoso. La teoria distingue la forma riconoscibile del dardo dalla qualità\ndichiarata del suo effetto. L’allievo deve saper spiegare quali informazioni\nappartengano alla definizione e quali siano osservabili nella dimostrazione.\nNon vengono introdotti sostanze, dosi o tempi non precisati. Il docente stabilirà\nle condizioni della seconda lezione, nella quale l’apprendimento della formula\nsarà guidato dalla spiegazione e dall’obiettivo dell’esercizio.\nAculeus\nL’effetto studiato\nProduce un dardo velenoso.\nLa natura del dardo velenoso\nAculeus produce un dardo velenoso. La descrizione comprende una forma di\nattacco e una qualità dichiarata del dardo; entrambe devono essere comprese\nsenza confonderle. Il solo aspetto di un dardo non consente a un osservatore di\ndedurre ogni conseguenza del veleno. Il quarto anno insegna quindi a\ndistinguere il riconoscimento visivo dalla conoscenza dell'effetto descritta nel\ncorso. La teoria non introduce sostanze, dosi o tempi d'azione: questi elementi\nnon sono definiti e non possono essere ricavati dal nome dell'incantesimo.\nConoscenza dell'effetto e dimostrazione\nUn insegnamento sul dardo velenoso non deve cercare la propria conferma\nnell'esposizione improvvisata dei compagni. Il docente stabilirà come rendere\nleggibile la formula e quali osservazioni siano adatte alla lezione. Nel lavoro\nteorico si analizzano il bersaglio previsto, la natura dell'azione e le",
       "folio": "36"
     },
     {
@@ -5428,7 +5428,7 @@
       "folio": "37"
     },
     {
-      "title": "Anno IV · Lezione 2 · Apprendimento",
+      "title": "Anno IV · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -5436,7 +5436,7 @@
           123,
           21,
           "b",
-          "Anno IV · Lezione 2 · Apprendimento"
+          "Anno IV · Semestre 2 · Apprendimento"
         ],
         [
           66,
@@ -5614,7 +5614,7 @@
           "presente."
         ]
       ],
-      "text": "Anno IV · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Aculeus. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Aculeus\nDistingui la forma del dardo dalla qualità velenosa dichiarata. Riporta le\ncondizioni della dimostrazione stabilite dal docente senza introdurre sostanze,\ndosi o tempi. Spiega quali elementi appartengano all’osservazione e quali alla\ndefinizione studiata.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
+      "text": "Anno IV · Semestre 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Aculeus. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Aculeus\nDistingui la forma del dardo dalla qualità velenosa dichiarata. Riporta le\ncondizioni della dimostrazione stabilite dal docente senza introdurre sostanze,\ndosi o tempi. Spiega quali elementi appartengano all’osservazione e quali alla\ndefinizione studiata.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
       "folio": "38"
     },
     {
@@ -5626,7 +5626,7 @@
           123,
           21,
           "b",
-          "Anno IV · Lezione 3 · Teoria"
+          "Anno IV · Semestre 3 · Teoria"
         ],
         [
           66,
@@ -5804,7 +5804,7 @@
           "la relazione deve dichiararlo. Il racconto di un compagno può integrare"
         ]
       ],
-      "text": "Anno IV · Lezione 3 · Teoria\nIl proiettile esplosivo\nLa seconda settimana affronta Ruptoris minimus, che genera un proiettile\nesplosivo. Il lavoro teorico distingue la generazione dell’effetto dagli eventi\nsuccessivi e insegna a riferire quali tratti dell’azione siano stati seguiti\ndirettamente. La pratica della quarta lezione riprende queste distinzioni e le\nconfronta con una dimostrazione predisposta dal docente. Gli allievi\nconserveranno separate osservazione, testimonianza dei compagni e\nvalutazione del risultato. Il percorso dell’anno mantiene così due argomenti\ndistinti, senza ripetere l’acquisizione delle formule assegnate al corso di\nIncantesimi.\nRuptoris minimus\nL’effetto studiato\nGenera un proiettile esplosivo.\nIl proiettile esplosivo\nRuptoris minimus genera un proiettile esplosivo. La descrizione mette al centro\nla forma di proiettile e la qualità esplosiva. Per comprenderla occorre\nmantenere distinti la generazione dell'effetto e l'esito eventualmente osservato\nnella dimostrazione. Il nome non fornisce da solo una distanza, una velocità o\nun'estensione dell'esplosione. Il quarto anno affronta quindi un problema di\nprecisione narrativa: raccontare l'intera azione senza attribuire alla formula ciò\nche viene soltanto suggerito dalle parole o dall'aspettativa degli spettatori.\nLa continuità dell'osservazione\nUn proiettile richiede di seguire un'azione nello spazio secondo quanto\npredisposto dal docente. Se un tratto non è osservabile dalla propria posizione,\nla relazione deve dichiararlo. Il racconto di un compagno può integrare",
+      "text": "Anno IV · Semestre 3 · Teoria\nIl proiettile esplosivo\nLa seconda settimana affronta Ruptoris minimus, che genera un proiettile\nesplosivo. Il lavoro teorico distingue la generazione dell’effetto dagli eventi\nsuccessivi e insegna a riferire quali tratti dell’azione siano stati seguiti\ndirettamente. La pratica della quarta lezione riprende queste distinzioni e le\nconfronta con una dimostrazione predisposta dal docente. Gli allievi\nconserveranno separate osservazione, testimonianza dei compagni e\nvalutazione del risultato. Il percorso dell’anno mantiene così due argomenti\ndistinti, senza ripetere l’acquisizione delle formule assegnate al corso di\nIncantesimi.\nRuptoris minimus\nL’effetto studiato\nGenera un proiettile esplosivo.\nIl proiettile esplosivo\nRuptoris minimus genera un proiettile esplosivo. La descrizione mette al centro\nla forma di proiettile e la qualità esplosiva. Per comprenderla occorre\nmantenere distinti la generazione dell'effetto e l'esito eventualmente osservato\nnella dimostrazione. Il nome non fornisce da solo una distanza, una velocità o\nun'estensione dell'esplosione. Il quarto anno affronta quindi un problema di\nprecisione narrativa: raccontare l'intera azione senza attribuire alla formula ciò\nche viene soltanto suggerito dalle parole o dall'aspettativa degli spettatori.\nLa continuità dell'osservazione\nUn proiettile richiede di seguire un'azione nello spazio secondo quanto\npredisposto dal docente. Se un tratto non è osservabile dalla propria posizione,\nla relazione deve dichiararlo. Il racconto di un compagno può integrare",
       "folio": "39"
     },
     {
@@ -5914,7 +5914,7 @@
       "folio": "40"
     },
     {
-      "title": "Anno IV · Lezione 4 · Apprendimento",
+      "title": "Anno IV · Semestre 4 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -5922,7 +5922,7 @@
           123,
           21,
           "b",
-          "Anno IV · Lezione 4 · Apprendimento"
+          "Anno IV · Semestre 4 · Apprendimento"
         ],
         [
           66,
@@ -6093,7 +6093,7 @@
           "presente."
         ]
       ],
-      "text": "Anno IV · Lezione 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Ruptoris minimus. Il\ndocente presenta le formule una alla volta, richiamandone l’effetto e precisando\nle condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone\nciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Ruptoris minimus\nDistingui la generazione del proiettile esplosivo dagli eventi successivi che\nriesci a seguire. Confronta il resoconto con quelli dei compagni e dichiara quali\ntratti dell’azione non fossero osservabili dalla tua posizione.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
+      "text": "Anno IV · Semestre 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Ruptoris minimus. Il\ndocente presenta le formule una alla volta, richiamandone l’effetto e precisando\nle condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone\nciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Ruptoris minimus\nDistingui la generazione del proiettile esplosivo dagli eventi successivi che\nriesci a seguire. Confronta il resoconto con quelli dei compagni e dichiara quali\ntratti dell’azione non fossero osservabili dalla tua posizione.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
       "folio": "41"
     },
     {
@@ -6117,7 +6117,7 @@
           123,
           21,
           "b",
-          "Anno V · Lezione 1 · Teoria"
+          "Anno V · Semestre 1 · Teoria"
         ],
         [
           66,
@@ -6295,7 +6295,7 @@
           "non vengono precisati, non è corretto considerare qualunque manifestazione"
         ]
       ],
-      "text": "Anno V · Lezione 1 · Teoria\nLe varianti e il patronus\nIl quinto anno comprende Bombarda concactus, Expeto patronum e Pyrobonus.\nLa prima settimana affronta la variante potenziata e la generazione del proprio\npatronus; la seconda approfondisce il potenziamento di Fireball. La teoria\nconserva le informazioni disponibili senza completarle con tradizioni esterne.\nDove la definizione richieda ulteriori precisazioni per la pratica, esse saranno\nfornite dal docente. L'allievo deve riconoscere questa necessità e preparare\ndomande pertinenti.\nBombarda concactus\nL’effetto studiato\nÈ descritta come un potenziamento di Bombarda.\nLa conoscenza di una variante potenziata\nBombarda concactus è descritta come una formula potenziata. L'informazione\nstabilisce una relazione di avanzamento, ma non definisce da sola tutti i\nparticolari dell'effetto. La teoria del quinto anno deve riconoscere apertamente\nquesta differenza. Il nome non sarà usato per importare nel corso una\nspiegazione appresa altrove o per insegnare formule prive di assegnazione\nscolastica. Il capitolo affronta il significato del potenziamento come rapporto\nda comprendere attraverso le indicazioni del docente, mantenendo distinti ciò\nche è assegnato allo studio e ciò che richiede precisazioni.\nDomande per una spiegazione completa\nPrima della pratica l'allievo deve conoscere quale risultato sarà mostrato, quale\nbersaglio verrà impiegato e quale confronto renderà leggibile la variante. Sono\ndomande didattiche, non nuove caratteristiche della formula. Se tali elementi\nnon vengono precisati, non è corretto considerare qualunque manifestazione",
+      "text": "Anno V · Semestre 1 · Teoria\nLe varianti e il patronus\nIl quinto anno comprende Bombarda concactus, Expeto patronum e Pyrobonus.\nLa prima settimana affronta la variante potenziata e la generazione del proprio\npatronus; la seconda approfondisce il potenziamento di Fireball. La teoria\nconserva le informazioni disponibili senza completarle con tradizioni esterne.\nDove la definizione richieda ulteriori precisazioni per la pratica, esse saranno\nfornite dal docente. L'allievo deve riconoscere questa necessità e preparare\ndomande pertinenti.\nBombarda concactus\nL’effetto studiato\nÈ descritta come un potenziamento di Bombarda.\nLa conoscenza di una variante potenziata\nBombarda concactus è descritta come una formula potenziata. L'informazione\nstabilisce una relazione di avanzamento, ma non definisce da sola tutti i\nparticolari dell'effetto. La teoria del quinto anno deve riconoscere apertamente\nquesta differenza. Il nome non sarà usato per importare nel corso una\nspiegazione appresa altrove o per insegnare formule prive di assegnazione\nscolastica. Il capitolo affronta il significato del potenziamento come rapporto\nda comprendere attraverso le indicazioni del docente, mantenendo distinti ciò\nche è assegnato allo studio e ciò che richiede precisazioni.\nDomande per una spiegazione completa\nPrima della pratica l'allievo deve conoscere quale risultato sarà mostrato, quale\nbersaglio verrà impiegato e quale confronto renderà leggibile la variante. Sono\ndomande didattiche, non nuove caratteristiche della formula. Se tali elementi\nnon vengono precisati, non è corretto considerare qualunque manifestazione",
       "folio": "43"
     },
     {
@@ -6630,7 +6630,7 @@
       "folio": "45"
     },
     {
-      "title": "Anno V · Lezione 2 · Apprendimento",
+      "title": "Anno V · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -6638,7 +6638,7 @@
           123,
           21,
           "b",
-          "Anno V · Lezione 2 · Apprendimento"
+          "Anno V · Semestre 2 · Apprendimento"
         ],
         [
           66,
@@ -6823,11 +6823,11 @@
           "imprecisa viene corretta prima di essere usata come riferimento per il lavoro"
         ]
       ],
-      "text": "Anno V · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Bombarda concactus,\nExpeto patronum. Il docente presenta le formule una alla volta, richiamandone\nl’effetto e precisando le condizioni della dimostrazione. Prima di ogni\nesecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il\nbersaglio dell’esercizio. La spiegazione precede la prova: se un elemento\nnecessario non è chiaro, viene discusso prima di procedere. Le formule restano\ndistinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra\ngli effetti non autorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Bombarda concactus\nAnnota le precisazioni con cui il docente definisce il risultato e il confronto\ndella variante potenziata. La prova deve riferirsi a queste indicazioni; non\nricavare dal nome una spiegazione aggiuntiva o nuove formule da insegnare.\nLa prova di Expeto patronum\nDescrivi la manifestazione del proprio patronus secondo le indicazioni\nricevute. Distingui l’esecutore, l’effetto e l’interpretazione degli osservatori,\nevitando di ricavare dalla prova giudizi sulla personalità o proprietà non\ndefinite.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro",
+      "text": "Anno V · Semestre 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Bombarda concactus,\nExpeto patronum. Il docente presenta le formule una alla volta, richiamandone\nl’effetto e precisando le condizioni della dimostrazione. Prima di ogni\nesecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il\nbersaglio dell’esercizio. La spiegazione precede la prova: se un elemento\nnecessario non è chiaro, viene discusso prima di procedere. Le formule restano\ndistinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra\ngli effetti non autorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Bombarda concactus\nAnnota le precisazioni con cui il docente definisce il risultato e il confronto\ndella variante potenziata. La prova deve riferirsi a queste indicazioni; non\nricavare dal nome una spiegazione aggiuntiva o nuove formule da insegnare.\nLa prova di Expeto patronum\nDescrivi la manifestazione del proprio patronus secondo le indicazioni\nricevute. Distingui l’esecutore, l’effetto e l’interpretazione degli osservatori,\nevitando di ricavare dalla prova giudizi sulla personalità o proprietà non\ndefinite.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro",
       "folio": "46"
     },
     {
-      "title": "Anno V · Lezione 2 · Apprendimento",
+      "title": "Anno V · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -6864,7 +6864,7 @@
           123,
           21,
           "b",
-          "Anno V · Lezione 3 · Teoria"
+          "Anno V · Semestre 3 · Teoria"
         ],
         [
           66,
@@ -7042,7 +7042,7 @@
           "deve dichiararlo invece di attribuire ogni differenza alla sola formula. Il"
         ]
       ],
-      "text": "Anno V · Lezione 3 · Teoria\nLa relazione di avanzamento\nIl confronto fra formule diventa un argomento esplicito del corso. Un\npotenziamento indica una relazione, ma non stabilisce ogni misura o\nconseguenza. Un effetto personale non permette di dedurre una teoria della\npersonalità del soggetto. Il docente richiederà elaborati che distinguano\ndefinizione, precisazioni ricevute e osservazioni. La pratica verificherà la\ncorrispondenza della prova con l'insegnamento effettivamente svolto. Il quinto\nanno sviluppa così una conoscenza capace di approfondire senza inventare e di\nriconoscere il valore di una domanda ancora aperta.\nPyrobonus\nL’effetto studiato\nÈ un potenziamento di Fireball.\nLa continuità con Fireball\nPyrobonus è un potenziamento di Fireball. La conoscenza della palla di fuoco\ncostituisce quindi il riferimento teorico, ma il rapporto di potenziamento non\nassegna una misura esatta a tutte le differenze possibili. Il quinto anno deve\nrendere esplicito il confronto: quale effetto di base conosciamo e quale\ninformazione nuova riguarda la variante? Lo studente deve rispondere senza\ninventare ulteriori forme, traiettorie o comportamenti. Il nome di una variante\nnon basta a spiegare una dimostrazione, così come una dimostrazione più\nappariscente non basta a descriverne ogni proprietà.\nIl confronto deve avere un riferimento\nPer discutere un potenziamento occorre sapere quali condizioni siano\nconfrontabili. Se cambiano il bersaglio o la disposizione dell'ambiente, l'allievo\ndeve dichiararlo invece di attribuire ogni differenza alla sola formula. Il",
+      "text": "Anno V · Semestre 3 · Teoria\nLa relazione di avanzamento\nIl confronto fra formule diventa un argomento esplicito del corso. Un\npotenziamento indica una relazione, ma non stabilisce ogni misura o\nconseguenza. Un effetto personale non permette di dedurre una teoria della\npersonalità del soggetto. Il docente richiederà elaborati che distinguano\ndefinizione, precisazioni ricevute e osservazioni. La pratica verificherà la\ncorrispondenza della prova con l'insegnamento effettivamente svolto. Il quinto\nanno sviluppa così una conoscenza capace di approfondire senza inventare e di\nriconoscere il valore di una domanda ancora aperta.\nPyrobonus\nL’effetto studiato\nÈ un potenziamento di Fireball.\nLa continuità con Fireball\nPyrobonus è un potenziamento di Fireball. La conoscenza della palla di fuoco\ncostituisce quindi il riferimento teorico, ma il rapporto di potenziamento non\nassegna una misura esatta a tutte le differenze possibili. Il quinto anno deve\nrendere esplicito il confronto: quale effetto di base conosciamo e quale\ninformazione nuova riguarda la variante? Lo studente deve rispondere senza\ninventare ulteriori forme, traiettorie o comportamenti. Il nome di una variante\nnon basta a spiegare una dimostrazione, così come una dimostrazione più\nappariscente non basta a descriverne ogni proprietà.\nIl confronto deve avere un riferimento\nPer discutere un potenziamento occorre sapere quali condizioni siano\nconfrontabili. Se cambiano il bersaglio o la disposizione dell'ambiente, l'allievo\ndeve dichiararlo invece di attribuire ogni differenza alla sola formula. Il",
       "folio": "48"
     },
     {
@@ -7159,7 +7159,7 @@
       "folio": "49"
     },
     {
-      "title": "Anno V · Lezione 4 · Apprendimento",
+      "title": "Anno V · Semestre 4 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -7167,7 +7167,7 @@
           123,
           21,
           "b",
-          "Anno V · Lezione 4 · Apprendimento"
+          "Anno V · Semestre 4 · Apprendimento"
         ],
         [
           66,
@@ -7338,7 +7338,7 @@
           "presente."
         ]
       ],
-      "text": "Anno V · Lezione 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Pyrobonus. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Pyrobonus\nRiprendi la palla di fuoco di Fireball come riferimento. Nella dimostrazione\ndella variante dichiara le condizioni confrontabili e separa il rapporto di\npotenziamento dalle differenze effettivamente mostrate.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
+      "text": "Anno V · Semestre 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Pyrobonus. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Pyrobonus\nRiprendi la palla di fuoco di Fireball come riferimento. Nella dimostrazione\ndella variante dichiara le condizioni confrontabili e separa il rapporto di\npotenziamento dalle differenze effettivamente mostrate.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
       "folio": "50"
     },
     {
@@ -7362,7 +7362,7 @@
           123,
           21,
           "b",
-          "Anno VI · Lezione 1 · Teoria"
+          "Anno VI · Semestre 1 · Teoria"
         ],
         [
           66,
@@ -7540,7 +7540,7 @@
           "inventano durata permanente o capacità assolute dal nome Aegis perennis. Il"
         ]
       ],
-      "text": "Anno VI · Lezione 1 · Teoria\nProtezione avanzata e manifestazione duplice\nIl sesto anno studia Aegis perennis, Everte statum e Fiammagemina. La prima\nsettimana affronta il potenziamento dello scudo e lo schiantesimo; la seconda le\ndue fiamme gemelle. La teoria richiede di riprendere i fondamenti senza\nconsiderarli superati. Una protezione avanzata resta da giudicare in un\ncontesto; una categoria nota non spiega automaticamente ogni nuova formula;\nuna manifestazione duplice non autorizza capacità indipendenti non dichiarate.\nAegis perennis\nL’effetto studiato\nÈ un potenziamento di Protego.\nL'avanzamento della protezione\nAegis perennis è un potenziamento di Protego. Il riferimento rimane lo scudo\nprotettivo e la funzione difensiva che gli allievi hanno studiato fin dal primo\nanno. Il potenziamento non va interpretato come una promessa di\ninvulnerabilità. Il sesto anno deve approfondire proprio il rapporto fra una\nprotezione migliorata e la necessità di giudicarne l'efficacia in condizioni\ndeterminate. Lo studente riprenderà la distinzione fra manifestazione dello\nscudo, svolgimento della prova e risultato, mostrando di saperla applicare\nanche quando il nome della variante suggerisca una maggiore affidabilità.\nLa continuità del giudizio difensivo\nLa conoscenza avanzata non elimina il bisogno di verificare che cosa venga\neffettivamente protetto nell'esercizio. Il docente definirà il confronto e le\ncondizioni della dimostrazione. L'allievo deve saper spiegare quali aspetti\ndipendano dalla descrizione ricevuta e quali siano stati osservati. Non si\ninventano durata permanente o capacità assolute dal nome Aegis perennis. Il",
+      "text": "Anno VI · Semestre 1 · Teoria\nProtezione avanzata e manifestazione duplice\nIl sesto anno studia Aegis perennis, Everte statum e Fiammagemina. La prima\nsettimana affronta il potenziamento dello scudo e lo schiantesimo; la seconda le\ndue fiamme gemelle. La teoria richiede di riprendere i fondamenti senza\nconsiderarli superati. Una protezione avanzata resta da giudicare in un\ncontesto; una categoria nota non spiega automaticamente ogni nuova formula;\nuna manifestazione duplice non autorizza capacità indipendenti non dichiarate.\nAegis perennis\nL’effetto studiato\nÈ un potenziamento di Protego.\nL'avanzamento della protezione\nAegis perennis è un potenziamento di Protego. Il riferimento rimane lo scudo\nprotettivo e la funzione difensiva che gli allievi hanno studiato fin dal primo\nanno. Il potenziamento non va interpretato come una promessa di\ninvulnerabilità. Il sesto anno deve approfondire proprio il rapporto fra una\nprotezione migliorata e la necessità di giudicarne l'efficacia in condizioni\ndeterminate. Lo studente riprenderà la distinzione fra manifestazione dello\nscudo, svolgimento della prova e risultato, mostrando di saperla applicare\nanche quando il nome della variante suggerisca una maggiore affidabilità.\nLa continuità del giudizio difensivo\nLa conoscenza avanzata non elimina il bisogno di verificare che cosa venga\neffettivamente protetto nell'esercizio. Il docente definirà il confronto e le\ncondizioni della dimostrazione. L'allievo deve saper spiegare quali aspetti\ndipendano dalla descrizione ricevuta e quali siano stati osservati. Non si\ninventano durata permanente o capacità assolute dal nome Aegis perennis. Il",
       "folio": "52"
     },
     {
@@ -7854,7 +7854,7 @@
       "folio": "54"
     },
     {
-      "title": "Anno VI · Lezione 2 · Apprendimento",
+      "title": "Anno VI · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -7862,7 +7862,7 @@
           123,
           21,
           "b",
-          "Anno VI · Lezione 2 · Apprendimento"
+          "Anno VI · Semestre 2 · Apprendimento"
         ],
         [
           66,
@@ -8047,11 +8047,11 @@
           "successivo. Il risultato della lezione deve restare leggibile anche a distanza di"
         ]
       ],
-      "text": "Anno VI · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Aegis perennis, Everte\nstatum. Il docente presenta le formule una alla volta, richiamandone l’effetto e\nprecisando le condizioni della dimostrazione. Prima di ogni esecuzione\nl’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio\ndell’esercizio. La spiegazione precede la prova: se un elemento necessario non\nè chiaro, viene discusso prima di procedere. Le formule restano distinte, anche\nquando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non\nautorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Aegis perennis\nConfronta il potenziamento con lo scudo protettivo di Protego secondo le\ncondizioni predisposte. Motiva il giudizio difensivo e non ricavare durata\npermanente o capacità assolute dal nome della formula.\nLa prova di Everte statum\nPrepara una spiegazione autonoma dello schiantesimo e confronta la qualità del\ntuo resoconto con quella delle relazioni precedenti. Mantieni distinto l’anno di\napprendimento da una gerarchia di potenza non definita.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di",
+      "text": "Anno VI · Semestre 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Aegis perennis, Everte\nstatum. Il docente presenta le formule una alla volta, richiamandone l’effetto e\nprecisando le condizioni della dimostrazione. Prima di ogni esecuzione\nl’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio\ndell’esercizio. La spiegazione precede la prova: se un elemento necessario non\nè chiaro, viene discusso prima di procedere. Le formule restano distinte, anche\nquando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non\nautorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Aegis perennis\nConfronta il potenziamento con lo scudo protettivo di Protego secondo le\ncondizioni predisposte. Motiva il giudizio difensivo e non ricavare durata\npermanente o capacità assolute dal nome della formula.\nLa prova di Everte statum\nPrepara una spiegazione autonoma dello schiantesimo e confronta la qualità del\ntuo resoconto con quella delle relazioni precedenti. Mantieni distinto l’anno di\napprendimento da una gerarchia di potenza non definita.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di",
       "folio": "55"
     },
     {
-      "title": "Anno VI · Lezione 2 · Apprendimento",
+      "title": "Anno VI · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -8081,7 +8081,7 @@
           123,
           21,
           "b",
-          "Anno VI · Lezione 3 · Teoria"
+          "Anno VI · Semestre 3 · Teoria"
         ],
         [
           66,
@@ -8238,7 +8238,7 @@
           "articolata."
         ]
       ],
-      "text": "Anno VI · Lezione 3 · Teoria\nL'autonomia del resoconto\nGli allievi dovranno preparare spiegazioni leggibili da altri studenti. Il docente\nvaluterà la coerenza fra l'obiettivo iniziale e il racconto della prova, chiedendo\ndi distinguere osservazioni dirette e testimonianze. La pratica di\nFiammagemina permetterà inoltre di discutere i limiti dell'attenzione quando\nl'effetto comprende più elementi. L'anno approfondisce la capacità di\nconservare un insieme senza fingere di averne seguito ogni dettaglio,\nmantenendo una fiducia nelle conclusioni proporzionata alla conoscenza\neffettiva.\nFiammagemina\nL’effetto studiato\nGenera due fiamme gemelle.\nLa pluralità delle fiamme\nFiammagemina genera due fiamme gemelle. La descrizione richiede di prestare\nattenzione al numero e alla relazione fra le due manifestazioni, senza dedurne\nuna moltiplicazione indefinita. Il termine 'gemelle' non spiega automaticamente\nogni dettaglio del loro comportamento. La teoria insegna a distinguere ciò che\nviene dichiarato — due fiamme — da ciò che dovrà essere osservato nella\ndimostrazione. Non si attribuiscono direzioni indipendenti, inseguimento o\neffetti combinati soltanto perché la manifestazione è duplice. Lo studio\navanzato richiede maggiore precisione proprio quando l'immagine è più\narticolata.",
+      "text": "Anno VI · Semestre 3 · Teoria\nL'autonomia del resoconto\nGli allievi dovranno preparare spiegazioni leggibili da altri studenti. Il docente\nvaluterà la coerenza fra l'obiettivo iniziale e il racconto della prova, chiedendo\ndi distinguere osservazioni dirette e testimonianze. La pratica di\nFiammagemina permetterà inoltre di discutere i limiti dell'attenzione quando\nl'effetto comprende più elementi. L'anno approfondisce la capacità di\nconservare un insieme senza fingere di averne seguito ogni dettaglio,\nmantenendo una fiducia nelle conclusioni proporzionata alla conoscenza\neffettiva.\nFiammagemina\nL’effetto studiato\nGenera due fiamme gemelle.\nLa pluralità delle fiamme\nFiammagemina genera due fiamme gemelle. La descrizione richiede di prestare\nattenzione al numero e alla relazione fra le due manifestazioni, senza dedurne\nuna moltiplicazione indefinita. Il termine 'gemelle' non spiega automaticamente\nogni dettaglio del loro comportamento. La teoria insegna a distinguere ciò che\nviene dichiarato — due fiamme — da ciò che dovrà essere osservato nella\ndimostrazione. Non si attribuiscono direzioni indipendenti, inseguimento o\neffetti combinati soltanto perché la manifestazione è duplice. Lo studio\navanzato richiede maggiore precisione proprio quando l'immagine è più\narticolata.",
       "folio": "57"
     },
     {
@@ -8383,7 +8383,7 @@
       "folio": "58"
     },
     {
-      "title": "Anno VI · Lezione 4 · Apprendimento",
+      "title": "Anno VI · Semestre 4 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -8391,7 +8391,7 @@
           123,
           21,
           "b",
-          "Anno VI · Lezione 4 · Apprendimento"
+          "Anno VI · Semestre 4 · Apprendimento"
         ],
         [
           66,
@@ -8562,7 +8562,7 @@
           "presente."
         ]
       ],
-      "text": "Anno VI · Lezione 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Fiammagemina. Il\ndocente presenta le formule una alla volta, richiamandone l’effetto e precisando\nle condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone\nciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Fiammagemina\nDescrivi le due fiamme gemelle senza fingere di aver seguito entrambe in ogni\nmomento. Confronta osservazioni distribuite fra i compagni e distingui gli\nelementi dell’effetto dall’atto con cui la formula viene eseguita.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
+      "text": "Anno VI · Semestre 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Fiammagemina. Il\ndocente presenta le formule una alla volta, richiamandone l’effetto e precisando\nle condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone\nciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Fiammagemina\nDescrivi le due fiamme gemelle senza fingere di aver seguito entrambe in ogni\nmomento. Confronta osservazioni distribuite fra i compagni e distingui gli\nelementi dell’effetto dall’atto con cui la formula viene eseguita.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
       "folio": "59"
     },
     {
@@ -8587,7 +8587,7 @@
           123,
           21,
           "b",
-          "Anno VII · Lezione 1 · Teoria"
+          "Anno VII · Semestre 1 · Teoria"
         ],
         [
           66,
@@ -8765,7 +8765,7 @@
           "significa aver contato o seguito ciascuna scheggia. Il docente definirà il"
         ]
       ],
-      "text": "Anno VII · Lezione 1 · Teoria\nGli insiemi e le famiglie di formule\nIl settimo anno comprende Cuspis rupturae, Fractura, Fragor geminus e\nRuptoris. La prima settimana affronta la pioggia di schegge e il potenziamento\ndi Fragmen; la seconda il potenziamento di Fractura e quello di Ruptoris\nminimus. Il programma unisce due problemi avanzati: descrivere un effetto\ncomposto e ricostruire una relazione fra formule. Nessuno dei due viene risolto\naccumulando impressioni sulla potenza.\nCuspis rupturae\nL’effetto studiato\nCrea una pioggia di schegge.\nLa pioggia di schegge\nCuspis rupturae crea una pioggia di schegge. Il risultato è descritto come un\ninsieme, non come una singola manifestazione isolata. La teoria del settimo\nanno deve quindi affrontare la differenza fra riconoscere l'effetto complessivo e\nseguire ciascuno dei suoi elementi. Non si attribuiscono un numero fisso di\nschegge, una materia particolare o una capacità d'inseguimento non indicate.\nLa descrizione conserva la propria specificità senza essere completata con\nimmagini estranee all'insegnamento. Lo studente dovrà saper spiegare perché\nun effetto plurale richieda una preparazione dell'osservazione altrettanto\narticolata.\nL'insieme e il dettaglio\nIn una manifestazione composta l'osservatore può cogliere il fenomeno\ngenerale senza distinguere ogni singola parte. La relazione deve mantenere\nquesta differenza. Dire che si è riconosciuta una pioggia di schegge non\nsignifica aver contato o seguito ciascuna scheggia. Il docente definirà il",
+      "text": "Anno VII · Semestre 1 · Teoria\nGli insiemi e le famiglie di formule\nIl settimo anno comprende Cuspis rupturae, Fractura, Fragor geminus e\nRuptoris. La prima settimana affronta la pioggia di schegge e il potenziamento\ndi Fragmen; la seconda il potenziamento di Fractura e quello di Ruptoris\nminimus. Il programma unisce due problemi avanzati: descrivere un effetto\ncomposto e ricostruire una relazione fra formule. Nessuno dei due viene risolto\naccumulando impressioni sulla potenza.\nCuspis rupturae\nL’effetto studiato\nCrea una pioggia di schegge.\nLa pioggia di schegge\nCuspis rupturae crea una pioggia di schegge. Il risultato è descritto come un\ninsieme, non come una singola manifestazione isolata. La teoria del settimo\nanno deve quindi affrontare la differenza fra riconoscere l'effetto complessivo e\nseguire ciascuno dei suoi elementi. Non si attribuiscono un numero fisso di\nschegge, una materia particolare o una capacità d'inseguimento non indicate.\nLa descrizione conserva la propria specificità senza essere completata con\nimmagini estranee all'insegnamento. Lo studente dovrà saper spiegare perché\nun effetto plurale richieda una preparazione dell'osservazione altrettanto\narticolata.\nL'insieme e il dettaglio\nIn una manifestazione composta l'osservatore può cogliere il fenomeno\ngenerale senza distinguere ogni singola parte. La relazione deve mantenere\nquesta differenza. Dire che si è riconosciuta una pioggia di schegge non\nsignifica aver contato o seguito ciascuna scheggia. Il docente definirà il",
       "folio": "61"
     },
     {
@@ -9100,7 +9100,7 @@
       "folio": "63"
     },
     {
-      "title": "Anno VII · Lezione 2 · Apprendimento",
+      "title": "Anno VII · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -9108,7 +9108,7 @@
           123,
           21,
           "b",
-          "Anno VII · Lezione 2 · Apprendimento"
+          "Anno VII · Semestre 2 · Apprendimento"
         ],
         [
           66,
@@ -9293,11 +9293,11 @@
           "imprecisa viene corretta prima di essere usata come riferimento per il lavoro"
         ]
       ],
-      "text": "Anno VII · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Cuspis rupturae,\nFractura. Il docente presenta le formule una alla volta, richiamandone l’effetto\ne precisando le condizioni della dimostrazione. Prima di ogni esecuzione\nl’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio\ndell’esercizio. La spiegazione precede la prova: se un elemento necessario non\nè chiaro, viene discusso prima di procedere. Le formule restano distinte, anche\nquando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non\nautorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Cuspis rupturae\nRiconosci la pioggia di schegge come insieme e indica quali dettagli siano stati\neffettivamente osservati. Non trasformare il riconoscimento del fenomeno\ncomplessivo nell’affermazione di aver contato o seguito ogni elemento.\nLa prova di Fractura\nRicostruisci il rapporto con Fragmen e riferisci le precisazioni della variante.\nNel confronto dichiarato distingui la definizione di potenziamento dalle\nosservazioni del caso, conservando un riferimento utilizzabile per lo studio\nsuccessivo.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro",
+      "text": "Anno VII · Semestre 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Cuspis rupturae,\nFractura. Il docente presenta le formule una alla volta, richiamandone l’effetto\ne precisando le condizioni della dimostrazione. Prima di ogni esecuzione\nl’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio\ndell’esercizio. La spiegazione precede la prova: se un elemento necessario non\nè chiaro, viene discusso prima di procedere. Le formule restano distinte, anche\nquando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non\nautorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Cuspis rupturae\nRiconosci la pioggia di schegge come insieme e indica quali dettagli siano stati\neffettivamente osservati. Non trasformare il riconoscimento del fenomeno\ncomplessivo nell’affermazione di aver contato o seguito ogni elemento.\nLa prova di Fractura\nRicostruisci il rapporto con Fragmen e riferisci le precisazioni della variante.\nNel confronto dichiarato distingui la definizione di potenziamento dalle\nosservazioni del caso, conservando un riferimento utilizzabile per lo studio\nsuccessivo.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro",
       "folio": "64"
     },
     {
-      "title": "Anno VII · Lezione 2 · Apprendimento",
+      "title": "Anno VII · Semestre 2 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -9334,7 +9334,7 @@
           123,
           21,
           "b",
-          "Anno VII · Lezione 3 · Teoria"
+          "Anno VII · Semestre 3 · Teoria"
         ],
         [
           66,
@@ -9512,7 +9512,7 @@
           "dichiarato della nuova e quali precisazioni fornisce il docente? Questo ordine"
         ]
       ],
-      "text": "Anno VII · Lezione 3 · Teoria\nLa conclusione del percorso\nL'allievo dovrà saper distinguere il fenomeno d'insieme dai dettagli osservati e\nuna relazione dichiarata dalle proprietà ancora da precisare. Il docente\nrichiederà una sintesi estesa e una pratica guidata coerente con essa. La\nrelazione finale dovrà poter essere discussa da un lettore che non abbia assistito\nalla prova. Il traguardo consiste in un giudizio affidabile: riconoscere ciò che si\nsa, motivare le conclusioni e conservare il limite delle proprie osservazioni\nanche davanti agli effetti più complessi.\nFragor geminus\nL’effetto studiato\nÈ un potenziamento di Fractura.\nUna seconda relazione di potenziamento\nFragor geminus è un potenziamento di Fractura. Il suo studio si colloca quindi\nin una sequenza che richiede memoria delle descrizioni precedenti. L'allievo\ndeve saper ricostruire il rapporto con Fractura senza saltare direttamente a\nun'immagine suggerita dal nome. In particolare, la denominazione non basta a\nstabilire che ogni manifestazione debba essere doppia o che possieda\ncomportamenti non dichiarati. La teoria del settimo anno insegna a distinguere\nil significato di una relazione assegnata dal significato che si potrebbe attribuire\nliberamente alle parole della formula.\nConfrontare senza sommare supposizioni\nQuando una variante potenzia una formula già a sua volta avanzata, aumenta la\ntentazione di moltiplicare ipotesi. Il metodo scolastico procede invece per\nriferimenti: che cosa sappiamo della formula precedente, che cosa viene\ndichiarato della nuova e quali precisazioni fornisce il docente? Questo ordine",
+      "text": "Anno VII · Semestre 3 · Teoria\nLa conclusione del percorso\nL'allievo dovrà saper distinguere il fenomeno d'insieme dai dettagli osservati e\nuna relazione dichiarata dalle proprietà ancora da precisare. Il docente\nrichiederà una sintesi estesa e una pratica guidata coerente con essa. La\nrelazione finale dovrà poter essere discussa da un lettore che non abbia assistito\nalla prova. Il traguardo consiste in un giudizio affidabile: riconoscere ciò che si\nsa, motivare le conclusioni e conservare il limite delle proprie osservazioni\nanche davanti agli effetti più complessi.\nFragor geminus\nL’effetto studiato\nÈ un potenziamento di Fractura.\nUna seconda relazione di potenziamento\nFragor geminus è un potenziamento di Fractura. Il suo studio si colloca quindi\nin una sequenza che richiede memoria delle descrizioni precedenti. L'allievo\ndeve saper ricostruire il rapporto con Fractura senza saltare direttamente a\nun'immagine suggerita dal nome. In particolare, la denominazione non basta a\nstabilire che ogni manifestazione debba essere doppia o che possieda\ncomportamenti non dichiarati. La teoria del settimo anno insegna a distinguere\nil significato di una relazione assegnata dal significato che si potrebbe attribuire\nliberamente alle parole della formula.\nConfrontare senza sommare supposizioni\nQuando una variante potenzia una formula già a sua volta avanzata, aumenta la\ntentazione di moltiplicare ipotesi. Il metodo scolastico procede invece per\nriferimenti: che cosa sappiamo della formula precedente, che cosa viene\ndichiarato della nuova e quali precisazioni fornisce il docente? Questo ordine",
       "folio": "66"
     },
     {
@@ -9847,7 +9847,7 @@
       "folio": "68"
     },
     {
-      "title": "Anno VII · Lezione 4 · Apprendimento",
+      "title": "Anno VII · Semestre 4 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -9855,7 +9855,7 @@
           123,
           21,
           "b",
-          "Anno VII · Lezione 4 · Apprendimento"
+          "Anno VII · Semestre 4 · Apprendimento"
         ],
         [
           66,
@@ -10040,11 +10040,11 @@
           "imprecisa viene corretta prima di essere usata come riferimento per il lavoro"
         ]
       ],
-      "text": "Anno VII · Lezione 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Fragor geminus,\nRuptoris. Il docente presenta le formule una alla volta, richiamandone l’effetto\ne precisando le condizioni della dimostrazione. Prima di ogni esecuzione\nl’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio\ndell’esercizio. La spiegazione precede la prova: se un elemento necessario non\nè chiaro, viene discusso prima di procedere. Le formule restano distinte, anche\nquando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non\nautorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Fragor geminus\nEsponi il rapporto con Fractura senza sommare proprietà immaginate lungo la\nsequenza. Non dedurre una manifestazione doppia dal solo nome: riporta ciò\nche il docente ha precisato e ciò che la prova ha mostrato.\nLa prova di Ruptoris\nRiprendi il proiettile esplosivo di Ruptoris minimus come riferimento del\npotenziamento. Confronta le condizioni dichiarate e conserva nella relazione la\ndifferenza fra osservazione diretta, testimonianza dei compagni e giudizio\nfinale.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro",
+      "text": "Anno VII · Semestre 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Fragor geminus,\nRuptoris. Il docente presenta le formule una alla volta, richiamandone l’effetto\ne precisando le condizioni della dimostrazione. Prima di ogni esecuzione\nl’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio\ndell’esercizio. La spiegazione precede la prova: se un elemento necessario non\nè chiaro, viene discusso prima di procedere. Le formule restano distinte, anche\nquando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non\nautorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Fragor geminus\nEsponi il rapporto con Fractura senza sommare proprietà immaginate lungo la\nsequenza. Non dedurre una manifestazione doppia dal solo nome: riporta ciò\nche il docente ha precisato e ciò che la prova ha mostrato.\nLa prova di Ruptoris\nRiprendi il proiettile esplosivo di Ruptoris minimus come riferimento del\npotenziamento. Confronta le condizioni dichiarate e conserva nella relazione la\ndifferenza fra osservazione diretta, testimonianza dei compagni e giudizio\nfinale.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro",
       "folio": "69"
     },
     {
-      "title": "Anno VII · Lezione 4 · Apprendimento",
+      "title": "Anno VII · Semestre 4 · Apprendimento",
       "kind": "theory",
       "runs": [
         [
@@ -10221,7 +10221,7 @@
       "page": 8
     },
     {
-      "title": "Anno I · Lezione 1 · Teoria",
+      "title": "Anno I · Semestre 1 · Teoria",
       "page": 9
     },
     {
@@ -10233,11 +10233,11 @@
       "page": 10
     },
     {
-      "title": "Anno I · Lezione 2 · Apprendimento",
+      "title": "Anno I · Semestre 2 · Apprendimento",
       "page": 12
     },
     {
-      "title": "Anno I · Lezione 3 · Teoria",
+      "title": "Anno I · Semestre 3 · Teoria",
       "page": 14
     },
     {
@@ -10245,7 +10245,7 @@
       "page": 14
     },
     {
-      "title": "Anno I · Lezione 4 · Apprendimento",
+      "title": "Anno I · Semestre 4 · Apprendimento",
       "page": 16
     },
     {
@@ -10253,7 +10253,7 @@
       "page": 17
     },
     {
-      "title": "Anno II · Lezione 1 · Teoria",
+      "title": "Anno II · Semestre 1 · Teoria",
       "page": 18
     },
     {
@@ -10265,11 +10265,11 @@
       "page": 19
     },
     {
-      "title": "Anno II · Lezione 2 · Apprendimento",
+      "title": "Anno II · Semestre 2 · Apprendimento",
       "page": 21
     },
     {
-      "title": "Anno II · Lezione 3 · Teoria",
+      "title": "Anno II · Semestre 3 · Teoria",
       "page": 23
     },
     {
@@ -10281,7 +10281,7 @@
       "page": 24
     },
     {
-      "title": "Anno II · Lezione 4 · Apprendimento",
+      "title": "Anno II · Semestre 4 · Apprendimento",
       "page": 26
     },
     {
@@ -10289,7 +10289,7 @@
       "page": 28
     },
     {
-      "title": "Anno III · Lezione 1 · Teoria",
+      "title": "Anno III · Semestre 1 · Teoria",
       "page": 29
     },
     {
@@ -10297,11 +10297,11 @@
       "page": 29
     },
     {
-      "title": "Anno III · Lezione 2 · Apprendimento",
+      "title": "Anno III · Semestre 2 · Apprendimento",
       "page": 31
     },
     {
-      "title": "Anno III · Lezione 3 · Teoria",
+      "title": "Anno III · Semestre 3 · Teoria",
       "page": 32
     },
     {
@@ -10309,7 +10309,7 @@
       "page": 32
     },
     {
-      "title": "Anno III · Lezione 4 · Apprendimento",
+      "title": "Anno III · Semestre 4 · Apprendimento",
       "page": 34
     },
     {
@@ -10317,7 +10317,7 @@
       "page": 35
     },
     {
-      "title": "Anno IV · Lezione 1 · Teoria",
+      "title": "Anno IV · Semestre 1 · Teoria",
       "page": 36
     },
     {
@@ -10325,11 +10325,11 @@
       "page": 36
     },
     {
-      "title": "Anno IV · Lezione 2 · Apprendimento",
+      "title": "Anno IV · Semestre 2 · Apprendimento",
       "page": 38
     },
     {
-      "title": "Anno IV · Lezione 3 · Teoria",
+      "title": "Anno IV · Semestre 3 · Teoria",
       "page": 39
     },
     {
@@ -10337,7 +10337,7 @@
       "page": 39
     },
     {
-      "title": "Anno IV · Lezione 4 · Apprendimento",
+      "title": "Anno IV · Semestre 4 · Apprendimento",
       "page": 41
     },
     {
@@ -10345,7 +10345,7 @@
       "page": 42
     },
     {
-      "title": "Anno V · Lezione 1 · Teoria",
+      "title": "Anno V · Semestre 1 · Teoria",
       "page": 43
     },
     {
@@ -10357,11 +10357,11 @@
       "page": 44
     },
     {
-      "title": "Anno V · Lezione 2 · Apprendimento",
+      "title": "Anno V · Semestre 2 · Apprendimento",
       "page": 46
     },
     {
-      "title": "Anno V · Lezione 3 · Teoria",
+      "title": "Anno V · Semestre 3 · Teoria",
       "page": 48
     },
     {
@@ -10369,7 +10369,7 @@
       "page": 48
     },
     {
-      "title": "Anno V · Lezione 4 · Apprendimento",
+      "title": "Anno V · Semestre 4 · Apprendimento",
       "page": 50
     },
     {
@@ -10377,7 +10377,7 @@
       "page": 51
     },
     {
-      "title": "Anno VI · Lezione 1 · Teoria",
+      "title": "Anno VI · Semestre 1 · Teoria",
       "page": 52
     },
     {
@@ -10389,11 +10389,11 @@
       "page": 53
     },
     {
-      "title": "Anno VI · Lezione 2 · Apprendimento",
+      "title": "Anno VI · Semestre 2 · Apprendimento",
       "page": 55
     },
     {
-      "title": "Anno VI · Lezione 3 · Teoria",
+      "title": "Anno VI · Semestre 3 · Teoria",
       "page": 57
     },
     {
@@ -10401,7 +10401,7 @@
       "page": 57
     },
     {
-      "title": "Anno VI · Lezione 4 · Apprendimento",
+      "title": "Anno VI · Semestre 4 · Apprendimento",
       "page": 59
     },
     {
@@ -10409,7 +10409,7 @@
       "page": 60
     },
     {
-      "title": "Anno VII · Lezione 1 · Teoria",
+      "title": "Anno VII · Semestre 1 · Teoria",
       "page": 61
     },
     {
@@ -10421,11 +10421,11 @@
       "page": 62
     },
     {
-      "title": "Anno VII · Lezione 2 · Apprendimento",
+      "title": "Anno VII · Semestre 2 · Apprendimento",
       "page": 64
     },
     {
-      "title": "Anno VII · Lezione 3 · Teoria",
+      "title": "Anno VII · Semestre 3 · Teoria",
       "page": 66
     },
     {
@@ -10437,7 +10437,7 @@
       "page": 67
     },
     {
-      "title": "Anno VII · Lezione 4 · Apprendimento",
+      "title": "Anno VII · Semestre 4 · Apprendimento",
       "page": 69
     },
     {
