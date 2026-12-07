@@ -1,0 +1,41 @@
+{
+  "volume": "Codex Defensionis",
+  "tavole": 7,
+  "pagine_precedenti": 71,
+  "pagine_illustrate": 78,
+  "pagine_originali_integralmente_conservate": true,
+  "note_erbologia_verbatim": null,
+  "numerazione_stampata_originale_conservata": true,
+  "capitoli_e_segnalibri_ricalcolati": true,
+  "tavole_originali_in_stile_1890": true,
+  "assets": [
+    {
+      "anno": 1,
+      "didascalia": "Lo scudo protettivo"
+    },
+    {
+      "anno": 2,
+      "didascalia": "Il pugno magico"
+    },
+    {
+      "anno": 3,
+      "didascalia": "La palla di fuoco"
+    },
+    {
+      "anno": 4,
+      "didascalia": "Il dardo magico"
+    },
+    {
+      "anno": 5,
+      "didascalia": "Lo studio delle formule avanzate"
+    },
+    {
+      "anno": 6,
+      "didascalia": "Le due fiamme"
+    },
+    {
+      "anno": 7,
+      "didascalia": "La manifestazione dei frammenti"
+    }
+  ]
+}
