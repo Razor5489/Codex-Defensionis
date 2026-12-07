@@ -74,27 +74,6 @@
       "source_effect": "Un dardo velenoso"
     },
     {
-      "name": "Confundo",
-      "year": 4,
-      "effect": "Confonde le persone",
-      "source_year": "4",
-      "source_effect": "confonde le persone"
-    },
-    {
-      "name": "Favilla",
-      "year": 4,
-      "effect": "Genera una fiamma dalla bacchetta",
-      "source_year": "4",
-      "source_effect": "genera una fiamma dalla bacchetta"
-    },
-    {
-      "name": "Fragmen",
-      "year": 4,
-      "effect": "Produce un colpo esplosivo leggero",
-      "source_year": "4",
-      "source_effect": "colpo esplosivo leggero"
-    },
-    {
       "name": "Ruptoris minimus",
       "year": 4,
       "effect": "Genera un proiettile esplosivo",
@@ -293,9 +272,7 @@
       "number": 1,
       "type": "teoria",
       "spells": [
-        "Aculeus",
-        "Confundo",
-        "Favilla"
+        "Aculeus"
       ]
     },
     {
@@ -304,9 +281,7 @@
       "number": 2,
       "type": "pratica",
       "spells": [
-        "Aculeus",
-        "Confundo",
-        "Favilla"
+        "Aculeus"
       ]
     },
     {
@@ -315,7 +290,6 @@
       "number": 3,
       "type": "teoria",
       "spells": [
-        "Fragmen",
         "Ruptoris minimus"
       ]
     },
@@ -325,7 +299,6 @@
       "number": 4,
       "type": "pratica",
       "spells": [
-        "Fragmen",
         "Ruptoris minimus"
       ]
     },

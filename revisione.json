@@ -1,5 +1,5 @@
 {
-  "incantesimi_inclusi": 24,
+  "incantesimi_inclusi": 21,
   "incantesimi_esclusi": [
     {
       "name": "Expeliarmus",
@@ -86,8 +86,8 @@
       "assignment": ""
     }
   ],
-  "pagine": 76,
-  "parole_manuscritto": 12384,
+  "pagine": 71,
+  "parole_manuscritto": 11481,
   "regole": [
     "Solo assegnazioni scolastiche da 1 a 7; 7/post limitato al settimo anno",
     "Prima lezione settimanale teorica; seconda pratica",
@@ -95,5 +95,5 @@
     "Classificazione e nomi del registro conservati; prosa delle note corretta senza ampliarne l’effetto",
     "Anni senza nuove formule dedicati al consolidamento"
   ],
-  "sha256_html": "4d1438fdeaddfcff398f8db872fe0be2c7194402af98e20fba4af3448a3091fa"
+  "sha256_html": "3284819a1ce9d94d6f2c23b4a0ac38c51661055ca6beb92f649e075a0b7eb687"
 }

@@ -435,9 +435,9 @@ Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la 
 ## Anno IV · Lezione 1 · Teoria
 
 
-### La varietà degli effetti
+### Il dardo velenoso
 
-Il quarto anno comprende Aculeus, Confundo, Favilla, Fragmen e Ruptoris minimus. La prima settimana affronta dardo velenoso, confusione delle persone e fiamma dalla bacchetta; la seconda colpo esplosivo leggero e proiettile esplosivo. Il programma richiede di passare fra criteri diversi di osservazione: una qualità dichiarata del dardo, una condizione del soggetto, una manifestazione e due descrizioni di effetti esplosivi. Una sola formula di giudizio non basta a spiegare tutti questi casi.
+Il quarto anno di Difesa contro le Arti Oscure comprende Aculeus e Ruptoris minimus. La prima settimana è dedicata ad Aculeus, descritto come dardo velenoso. La teoria distingue la forma riconoscibile del dardo dalla qualità dichiarata del suo effetto. L’allievo deve saper spiegare quali informazioni appartengano alla definizione e quali siano osservabili nella dimostrazione. Non vengono introdotti sostanze, dosi o tempi non precisati. Il docente stabilirà le condizioni della seconda lezione, nella quale l’apprendimento della formula sarà guidato dalla spiegazione e dall’obiettivo dell’esercizio.
 
 
 ## Aculeus
@@ -463,73 +463,17 @@ Un insegnamento sul dardo velenoso non deve cercare la propria conferma nell'esp
 Una relazione affidabile non dichiara di conoscere un veleno soltanto perché conosce il nome della formula. L'allievo deve spiegare l'effetto dichiarato e mantenere separate le proprietà non specificate. Se durante la discussione vengono proposte durate o conseguenze precise, occorre indicare da quale insegnamento derivino; in assenza di tale riferimento non entrano nella trattazione. Il compito conclusivo consiste nel confrontare una descrizione rigorosa con una descrizione ricca di supposizioni, riconoscendo perché la prima sia più utile allo studio. La conoscenza difensiva si fonda sull'affidabilità di ciò che si sa, non sull'ampiezza delle proprie congetture.
 
 
-## Confundo
-
-
-### L’effetto studiato
-
-Confonde le persone.
-
-
-### La confusione della persona
-
-Confundo confonde le persone. La descrizione riguarda una condizione del soggetto che non può essere letta con la stessa immediatezza di un cambiamento di colore. Un'esitazione, una risposta inattesa o un errore non dimostrano isolatamente l'azione della formula. La teoria del quarto anno approfondisce quindi il rapporto fra effetto dichiarato e indizi osservabili. Non si attribuiscono a Confundo capacità di cancellare ricordi, imporre comandi o modificare ogni convinzione del bersaglio. Confondere resta il centro della spiegazione e deve conservare il proprio significato specifico.
-
-
-### Comportamento e interpretazione
-
-Per organizzare una dimostrazione il docente deve rendere noto il compito del soggetto e quali osservazioni verranno raccolte. Una persona può sbagliare per molte ragioni; un confronto privo di riferimento iniziale rende difficile attribuire una differenza all'esercizio. Gli allievi distingueranno quindi la descrizione di un comportamento dal giudizio sulla condizione del compagno. Le parole scelte sono importanti: 'ha risposto diversamente' è un'osservazione più delimitata di una pretesa spiegazione completa di ciò che pensa. Il confronto successivo non deve diventare un'occasione per deridere il soggetto.
-
-
-### La relazione di un effetto poco visibile
-
-Il quaderno registrerà le condizioni concordate, gli eventi osservati e le indicazioni fornite dal docente. La relazione manterrà distinta l'esperienza riferita dal soggetto da ciò che gli altri hanno potuto vedere. Il fatto di aver seguito una singola prova non permette di stabilire una durata universale o una gravità identica in ogni caso. L'apprendimento della formula sarà accompagnato da questa disciplina del ragionamento. Chi comprende Confundo deve saper spiegare anche perché il comportamento umano non possa essere ridotto a un segno unico e infallibile dell'incantesimo.
-
-
-## Favilla
-
-
-### L’effetto studiato
-
-Genera una fiamma dalla bacchetta.
-
-
-### La fiamma dalla bacchetta
-
-Favilla genera una fiamma dalla bacchetta. La descrizione identifica il fenomeno e la sua origine, senza definirlo come una palla di fuoco o come l'incendio di una persona. Il confronto con le formule precedenti deve rispettare queste differenze. L'allievo può riconoscere un elemento comune, la fiamma, conservando però il modo specifico in cui ciascun effetto è descritto. La teoria del quarto anno insegna a non cancellare la precisione delle singole formule dentro una categoria troppo generica.
-
-
-### Seguire una manifestazione
-
-Nella dimostrazione il docente farà osservare il punto di origine e la presenza della fiamma, precisando lo svolgimento dell'esercizio. Il libro non attribuisce dimensioni, durata o capacità particolari non definite. L'allievo deve distinguere ciò che riguarda l'incantesimo da ciò che deriva dall'ambiente: la posizione dei materiali, la disponibilità dello spazio e l'attenzione dei compagni sono condizioni della prova. Una buona preparazione non è una lista rituale di gesti, ma una spiegazione del motivo per cui l'effetto possa essere osservato con chiarezza.
-
-
-### La specificità nell'uso delle parole
-
-Il docente può proporre tre descrizioni: fiamma dalla bacchetta, palla di fuoco, persona incendiata. L'allievo dovrà riconoscere quale descrizione appartenga a Favilla e motivare la scelta senza affidarsi alla sola somiglianza. Questo esercizio rende visibile il valore della classificazione. Nella pratica successiva il resoconto deve mantenere la medesima precisione: origine, manifestazione ed eventi effettivamente osservati. Non si ricaveranno proprietà aggiuntive dal fatto che la fiamma ricordi un'altra formula. La comprensione consiste nel saper usare una distinzione anche quando le immagini esteriori potrebbero indurre a confonderla.
-
-
 ## Anno IV · Lezione 2 · Apprendimento
 
 
 ### Dalla spiegazione alla dimostrazione
 
-La seconda lezione della settimana riprende la teoria di Aculeus, Confundo, Favilla. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
+La seconda lezione della settimana riprende la teoria di Aculeus. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
 
 
 ### La prova di Aculeus
 
 Distingui la forma del dardo dalla qualità velenosa dichiarata. Riporta le condizioni della dimostrazione stabilite dal docente senza introdurre sostanze, dosi o tempi. Spiega quali elementi appartengano all’osservazione e quali alla definizione studiata.
-
-
-### La prova di Confundo
-
-Segui il compito concordato per la persona coinvolta nella dimostrazione e descrivi i comportamenti osservati. Mantieni distinta l’esperienza riferita dal soggetto ed evita di trattare un singolo errore come prova completa della sua condizione.
-
-
-### La prova di Favilla
-
-Segui l’origine della fiamma dalla bacchetta. Spiega in che cosa questa descrizione differisca da una palla di fuoco e dall’incendio della persona, conservando la specificità della formula anche nel confronto.
 
 
 ### Il confronto conclusivo
@@ -540,32 +484,9 @@ Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la 
 ## Anno IV · Lezione 3 · Teoria
 
 
-### Scegliere il criterio pertinente
+### Il proiettile esplosivo
 
-Il docente chiederà di motivare quale confronto sia utile in ciascuna prova. La confusione non si valuta come un colore; una fiamma non definisce automaticamente una traiettoria; il termine 'leggero' non elimina la natura esplosiva del colpo. Gli allievi dovranno riferire quali elementi appartengano alla descrizione e quali siano osservati nella dimostrazione. La pratica seguirà questa preparazione, con obiettivi distinti per ciascuna formula. Il traguardo dell'anno è la capacità di cambiare domanda senza perdere il rigore del metodo.
-
-
-## Fragmen
-
-
-### L’effetto studiato
-
-Produce un colpo esplosivo leggero.
-
-
-### Il colpo esplosivo leggero
-
-Fragmen produce un colpo esplosivo leggero. L'aggettivo 'leggero' appartiene alla descrizione relativa dell'effetto e non equivale a un'assenza di conseguenze. La teoria deve conservare sia la natura esplosiva sia la qualificazione, senza trasformare quest'ultima in una misura universale. Lo studente impara così a leggere una descrizione composta: non è sufficiente riconoscere soltanto il colpo o soltanto l'esplosione. La formula viene studiata nella sua interezza, con un bersaglio dimostrativo e condizioni definite dal docente.
-
-
-### La scena dell'esplosione
-
-Un fenomeno esplosivo non si comprende considerando soltanto il punto che attira maggiormente l'attenzione. La disposizione dell'ambiente e di ciò che circonda la dimostrazione è parte della preparazione. Questo non autorizza a inventare un'estensione fissa dell'effetto: richiede semplicemente di rendere esplicita la zona in cui si svolge la prova. Gli osservatori riferiranno ciò che hanno riconosciuto senza completare l'evento con particolari non visti. Il rumore, da solo, non costituisce una descrizione completa del colpo esplosivo e non misura ogni conseguenza.
-
-
-### La leggerezza come termine da spiegare
-
-Se il docente chiede perché il colpo venga definito leggero, l'allievo deve riferirsi alla descrizione del corso e alle condizioni del confronto eventualmente mostrato. Non può dedurne che qualunque uso sia innocuo o che tutti i bersagli reagiscano allo stesso modo. La relazione della pratica indicherà l'obiettivo iniziale e il risultato riconosciuto, distinguendo le osservazioni dalle valutazioni comparative. Questo rigore prepara lo studio successivo dei potenziamenti, nei quali il rapporto fra formule dovrà essere spiegato senza affidarsi soltanto a parole come 'maggiore' o 'più forte'.
+La seconda settimana affronta Ruptoris minimus, che genera un proiettile esplosivo. Il lavoro teorico distingue la generazione dell’effetto dagli eventi successivi e insegna a riferire quali tratti dell’azione siano stati seguiti direttamente. La pratica della quarta lezione riprende queste distinzioni e le confronta con una dimostrazione predisposta dal docente. Gli allievi conserveranno separate osservazione, testimonianza dei compagni e valutazione del risultato. Il percorso dell’anno mantiene così due argomenti distinti, senza ripetere l’acquisizione delle formule assegnate al corso di Incantesimi.
 
 
 ## Ruptoris minimus
@@ -596,12 +517,7 @@ Fragmen è descritto come colpo esplosivo leggero; Ruptoris minimus come generaz
 
 ### Dalla spiegazione alla dimostrazione
 
-La seconda lezione della settimana riprende la teoria di Fragmen, Ruptoris minimus. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
-
-
-### La prova di Fragmen
-
-Riconosci il colpo esplosivo leggero nella prova predisposta. Spiega perché la qualificazione non equivalga all’assenza di conseguenze e perché un rumore isolato non costituisca una descrizione completa dell’effetto.
+La seconda lezione della settimana riprende la teoria di Ruptoris minimus. Il docente presenta le formule una alla volta, richiamandone l’effetto e precisando le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La spiegazione precede la prova: se un elemento necessario non è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a trattarle come esecuzioni intercambiabili.
 
 
 ### La prova di Ruptoris minimus
@@ -907,7 +823,7 @@ Il settimo anno richiede di rinunciare alla pretesa di raccontare tutto quando l
 
 ### Il rapporto con Fragmen
 
-Fractura è un potenziamento di Fragmen. Il riferimento teorico è quindi il colpo esplosivo leggero già studiato, mentre la nuova informazione riguarda il rapporto di potenziamento. Non si presume che ogni caratteristica cambi nella stessa misura, né si inventa una descrizione più precisa soltanto per dare al capitolo un'apparenza di completezza. L'allievo deve riprendere la spiegazione della formula precedente e distinguere quel nucleo dalla conoscenza della variante. Questa continuità permette di costruire un apprendimento cumulativo, nel quale ogni nuova formula conserva un rapporto leggibile con quelle già apprese.
+Fractura è un potenziamento di Fragmen. Il riferimento teorico è quindi il colpo esplosivo leggero studiato nel quarto anno di Incantesimi, mentre la nuova informazione riguarda il rapporto di potenziamento. Non si presume che ogni caratteristica cambi nella stessa misura, né si inventa una descrizione più precisa soltanto per dare al capitolo un'apparenza di completezza. L'allievo deve riprendere la spiegazione della formula precedente e distinguere quel nucleo dalla conoscenza della variante. Questa continuità permette di costruire un apprendimento cumulativo, nel quale ogni nuova formula conserva un rapporto leggibile con quelle già apprese.
 
 
 ### La preparazione del confronto

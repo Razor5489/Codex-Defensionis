@@ -326,7 +326,7 @@
     {
       "kind": "index",
       "title": "Indice",
-      "text": "Indice del volume\nAnno III · Lezione 2 · Apprendimento\n31\nAnno III · Lezione 3 · Teoria\n32\nFireball\n32\nAnno III · Lezione 4 · Apprendimento\n34\nAnno IV\n35\nAnno IV · Lezione 1 · Teoria\n36\nAculeus\n36\nConfundo\n37\nFavilla\n38\nAnno IV · Lezione 2 · Apprendimento\n40\nAnno IV · Lezione 3 · Teoria\n42\nFragmen\n42\nRuptoris minimus\n43\nAnno IV · Lezione 4 · Apprendimento\n45\nAnno V\n47\nAnno V · Lezione 1 · Teoria\n48\nBombarda concactus\n48\nExpeto patronum\n49\nAnno V · Lezione 2 · Apprendimento\n51\nAnno V · Lezione 3 · Teoria\n53\nPyrobonus\n53\nAnno V · Lezione 4 · Apprendimento\n55",
+      "text": "Indice del volume\nAnno III · Lezione 2 · Apprendimento\n31\nAnno III · Lezione 3 · Teoria\n32\nFireball\n32\nAnno III · Lezione 4 · Apprendimento\n34\nAnno IV\n35\nAnno IV · Lezione 1 · Teoria\n36\nAculeus\n36\nAnno IV · Lezione 2 · Apprendimento\n38\nAnno IV · Lezione 3 · Teoria\n39\nRuptoris minimus\n39\nAnno IV · Lezione 4 · Apprendimento\n41\nAnno V\n42\nAnno V · Lezione 1 · Teoria\n43\nBombarda concactus\n43\nExpeto patronum\n44\nAnno V · Lezione 2 · Apprendimento\n46\nAnno V · Lezione 3 · Teoria\n48\nPyrobonus\n48\nAnno V · Lezione 4 · Apprendimento\n50\nAnno VI\n51\nAnno VI · Lezione 1 · Teoria\n52\nAegis perennis\n52",
       "runs": [
         [
           66,
@@ -431,63 +431,63 @@
           331,
           13,
           "r",
-          "Confundo"
+          "Anno IV · Lezione 2 · Apprendimento"
         ],
         [
           526,
           331,
           12,
           "e",
-          "37"
-        ],
-        [
-          66,
-          358,
-          13,
-          "r",
-          "Favilla"
-        ],
-        [
-          526,
-          358,
-          12,
-          "e",
           "38"
         ],
         [
           66,
-          385,
-          13,
-          "r",
-          "Anno IV · Lezione 2 · Apprendimento"
-        ],
-        [
-          526,
-          385,
-          12,
-          "e",
-          "40"
-        ],
-        [
-          66,
-          412,
+          358,
           13,
           "r",
           "Anno IV · Lezione 3 · Teoria"
         ],
         [
           526,
+          358,
+          12,
+          "e",
+          "39"
+        ],
+        [
+          66,
+          385,
+          13,
+          "r",
+          "Ruptoris minimus"
+        ],
+        [
+          526,
+          385,
+          12,
+          "e",
+          "39"
+        ],
+        [
+          66,
+          412,
+          13,
+          "r",
+          "Anno IV · Lezione 4 · Apprendimento"
+        ],
+        [
+          526,
           412,
           12,
           "e",
-          "42"
+          "41"
         ],
         [
           66,
           439,
           13,
           "r",
-          "Fragmen"
+          "Anno V"
         ],
         [
           526,
@@ -501,7 +501,7 @@
           466,
           13,
           "r",
-          "Ruptoris minimus"
+          "Anno V · Lezione 1 · Teoria"
         ],
         [
           526,
@@ -515,126 +515,126 @@
           493,
           13,
           "r",
-          "Anno IV · Lezione 4 · Apprendimento"
+          "Bombarda concactus"
         ],
         [
           526,
           493,
           12,
           "e",
-          "45"
+          "43"
         ],
         [
           66,
           520,
-          13,
-          "r",
-          "Anno V"
-        ],
-        [
-          526,
-          520,
-          12,
-          "e",
-          "47"
-        ],
-        [
-          66,
-          547,
-          13,
-          "r",
-          "Anno V · Lezione 1 · Teoria"
-        ],
-        [
-          526,
-          547,
-          12,
-          "e",
-          "48"
-        ],
-        [
-          66,
-          574,
-          13,
-          "r",
-          "Bombarda concactus"
-        ],
-        [
-          526,
-          574,
-          12,
-          "e",
-          "48"
-        ],
-        [
-          66,
-          601,
           13,
           "r",
           "Expeto patronum"
         ],
         [
           526,
-          601,
+          520,
           12,
           "e",
-          "49"
+          "44"
         ],
         [
           66,
-          628,
+          547,
           13,
           "r",
           "Anno V · Lezione 2 · Apprendimento"
         ],
         [
           526,
-          628,
+          547,
           12,
           "e",
-          "51"
+          "46"
         ],
         [
           66,
-          655,
+          574,
           13,
           "r",
           "Anno V · Lezione 3 · Teoria"
         ],
         [
           526,
-          655,
+          574,
           12,
           "e",
-          "53"
+          "48"
         ],
         [
           66,
-          682,
+          601,
           13,
           "r",
           "Pyrobonus"
         ],
         [
           526,
-          682,
+          601,
           12,
           "e",
-          "53"
+          "48"
         ],
         [
           66,
-          709,
+          628,
           13,
           "r",
           "Anno V · Lezione 4 · Apprendimento"
         ],
         [
           526,
+          628,
+          12,
+          "e",
+          "50"
+        ],
+        [
+          66,
+          655,
+          13,
+          "r",
+          "Anno VI"
+        ],
+        [
+          526,
+          655,
+          12,
+          "e",
+          "51"
+        ],
+        [
+          66,
+          682,
+          13,
+          "r",
+          "Anno VI · Lezione 1 · Teoria"
+        ],
+        [
+          526,
+          682,
+          12,
+          "e",
+          "52"
+        ],
+        [
+          66,
+          709,
+          13,
+          "r",
+          "Aegis perennis"
+        ],
+        [
+          526,
           709,
           12,
           "e",
-          "55"
+          "52"
         ]
       ],
       "folio": "3"
@@ -642,157 +642,157 @@
     {
       "kind": "index",
       "title": "Indice",
-      "text": "Indice del volume\nAnno VI\n56\nAnno VI · Lezione 1 · Teoria\n57\nAegis perennis\n57\nEverte statum\n58\nAnno VI · Lezione 2 · Apprendimento\n60\nAnno VI · Lezione 3 · Teoria\n62\nFiammagemina\n62\nAnno VI · Lezione 4 · Apprendimento\n64\nAnno VII\n65\nAnno VII · Lezione 1 · Teoria\n66\nCuspis rupturae\n66\nFractura\n67\nAnno VII · Lezione 2 · Apprendimento\n69\nAnno VII · Lezione 3 · Teoria\n71\nFragor geminus\n71\nRuptoris\n72\nAnno VII · Lezione 4 · Apprendimento\n74\nConclusione · La conoscenza che resta\n76",
+      "text": "Indice del volume\nEverte statum\n53\nAnno VI · Lezione 2 · Apprendimento\n55\nAnno VI · Lezione 3 · Teoria\n57\nFiammagemina\n57\nAnno VI · Lezione 4 · Apprendimento\n59\nAnno VII\n60\nAnno VII · Lezione 1 · Teoria\n61\nCuspis rupturae\n61\nFractura\n62\nAnno VII · Lezione 2 · Apprendimento\n64\nAnno VII · Lezione 3 · Teoria\n66\nFragor geminus\n66\nRuptoris\n67\nAnno VII · Lezione 4 · Apprendimento\n69\nConclusione · La conoscenza che resta\n71",
       "runs": [
         [
           66,
           142,
           13,
           "r",
-          "Anno VI"
+          "Everte statum"
         ],
         [
           526,
           142,
           12,
           "e",
-          "56"
+          "53"
         ],
         [
           66,
           169,
-          13,
-          "r",
-          "Anno VI · Lezione 1 · Teoria"
-        ],
-        [
-          526,
-          169,
-          12,
-          "e",
-          "57"
-        ],
-        [
-          66,
-          196,
-          13,
-          "r",
-          "Aegis perennis"
-        ],
-        [
-          526,
-          196,
-          12,
-          "e",
-          "57"
-        ],
-        [
-          66,
-          223,
-          13,
-          "r",
-          "Everte statum"
-        ],
-        [
-          526,
-          223,
-          12,
-          "e",
-          "58"
-        ],
-        [
-          66,
-          250,
           13,
           "r",
           "Anno VI · Lezione 2 · Apprendimento"
         ],
         [
           526,
-          250,
+          169,
           12,
           "e",
-          "60"
+          "55"
         ],
         [
           66,
-          277,
+          196,
           13,
           "r",
           "Anno VI · Lezione 3 · Teoria"
         ],
         [
           526,
-          277,
+          196,
           12,
           "e",
-          "62"
+          "57"
         ],
         [
           66,
-          304,
+          223,
           13,
           "r",
           "Fiammagemina"
         ],
         [
           526,
-          304,
+          223,
           12,
           "e",
-          "62"
+          "57"
         ],
         [
           66,
-          331,
+          250,
           13,
           "r",
           "Anno VI · Lezione 4 · Apprendimento"
         ],
         [
           526,
-          331,
+          250,
           12,
           "e",
-          "64"
+          "59"
         ],
         [
           66,
-          358,
+          277,
           13,
           "r",
           "Anno VII"
         ],
         [
           526,
-          358,
+          277,
           12,
           "e",
-          "65"
+          "60"
         ],
         [
           66,
-          385,
+          304,
           13,
           "r",
           "Anno VII · Lezione 1 · Teoria"
         ],
         [
           526,
-          385,
+          304,
           12,
           "e",
-          "66"
+          "61"
         ],
         [
           66,
-          412,
+          331,
           13,
           "r",
           "Cuspis rupturae"
         ],
         [
           526,
+          331,
+          12,
+          "e",
+          "61"
+        ],
+        [
+          66,
+          358,
+          13,
+          "r",
+          "Fractura"
+        ],
+        [
+          526,
+          358,
+          12,
+          "e",
+          "62"
+        ],
+        [
+          66,
+          385,
+          13,
+          "r",
+          "Anno VII · Lezione 2 · Apprendimento"
+        ],
+        [
+          526,
+          385,
+          12,
+          "e",
+          "64"
+        ],
+        [
+          66,
+          412,
+          13,
+          "r",
+          "Anno VII · Lezione 3 · Teoria"
+        ],
+        [
+          526,
           412,
           12,
           "e",
@@ -803,98 +803,56 @@
           439,
           13,
           "r",
-          "Fractura"
+          "Fragor geminus"
         ],
         [
           526,
           439,
           12,
           "e",
-          "67"
+          "66"
         ],
         [
           66,
           466,
-          13,
-          "r",
-          "Anno VII · Lezione 2 · Apprendimento"
-        ],
-        [
-          526,
-          466,
-          12,
-          "e",
-          "69"
-        ],
-        [
-          66,
-          493,
-          13,
-          "r",
-          "Anno VII · Lezione 3 · Teoria"
-        ],
-        [
-          526,
-          493,
-          12,
-          "e",
-          "71"
-        ],
-        [
-          66,
-          520,
-          13,
-          "r",
-          "Fragor geminus"
-        ],
-        [
-          526,
-          520,
-          12,
-          "e",
-          "71"
-        ],
-        [
-          66,
-          547,
           13,
           "r",
           "Ruptoris"
         ],
         [
           526,
-          547,
+          466,
           12,
           "e",
-          "72"
+          "67"
         ],
         [
           66,
-          574,
+          493,
           13,
           "r",
           "Anno VII · Lezione 4 · Apprendimento"
         ],
         [
           526,
-          574,
+          493,
           12,
           "e",
-          "74"
+          "69"
         ],
         [
           66,
-          601,
+          520,
           13,
           "r",
           "Conclusione · La conoscenza che resta"
         ],
         [
           526,
-          601,
+          520,
           12,
           "e",
-          "76"
+          "71"
         ]
       ],
       "folio": "4"
@@ -5168,12 +5126,9 @@
       "year": 4,
       "names": [
         "Aculeus",
-        "Confundo",
-        "Favilla",
-        "Fragmen",
         "Ruptoris minimus"
       ],
-      "text": "Anno IV\nAculeus\nConfundo\nFavilla\nFragmen\nRuptoris minimus",
+      "text": "Anno IV\nAculeus\nRuptoris minimus",
       "folio": "35"
     },
     {
@@ -5192,714 +5147,285 @@
           160,
           15.8,
           "b",
-          "La varietà degli effetti"
+          "Il dardo velenoso"
         ],
         [
           66,
           185,
           14.5,
           "r",
-          "Il quarto anno comprende Aculeus, Confundo, Favilla, Fragmen e Ruptoris"
+          "Il quarto anno di Difesa contro le Arti Oscure comprende Aculeus e Ruptoris"
         ],
         [
           66,
           205,
           14.5,
           "r",
-          "minimus. La prima settimana affronta dardo velenoso, confusione delle persone"
+          "minimus. La prima settimana è dedicata ad Aculeus, descritto come dardo"
         ],
         [
           66,
           225,
           14.5,
           "r",
-          "e fiamma dalla bacchetta; la seconda colpo esplosivo leggero e proiettile"
+          "velenoso. La teoria distingue la forma riconoscibile del dardo dalla qualità"
         ],
         [
           66,
           245,
           14.5,
           "r",
-          "esplosivo. Il programma richiede di passare fra criteri diversi di osservazione:"
+          "dichiarata del suo effetto. L’allievo deve saper spiegare quali informazioni"
         ],
         [
           66,
           265,
           14.5,
           "r",
-          "una qualità dichiarata del dardo, una condizione del soggetto, una"
+          "appartengano alla definizione e quali siano osservabili nella dimostrazione."
         ],
         [
           66,
           285,
           14.5,
           "r",
-          "manifestazione e due descrizioni di effetti esplosivi. Una sola formula di"
+          "Non vengono introdotti sostanze, dosi o tempi non precisati. Il docente stabilirà"
         ],
         [
           66,
           305,
           14.5,
           "r",
-          "giudizio non basta a spiegare tutti questi casi."
+          "le condizioni della seconda lezione, nella quale l’apprendimento della formula"
         ],
         [
           66,
-          350,
+          325,
+          14.5,
+          "r",
+          "sarà guidato dalla spiegazione e dall’obiettivo dell’esercizio."
+        ],
+        [
+          66,
+          370,
           21,
           "b",
           "Aculeus"
         ],
         [
           66,
-          387,
+          407,
           15.8,
           "b",
           "L’effetto studiato"
         ],
         [
           66,
-          412,
+          432,
           14.5,
           "r",
           "Produce un dardo velenoso."
         ],
         [
           66,
-          444,
+          464,
           15.8,
           "b",
           "La natura del dardo velenoso"
         ],
         [
           66,
-          469,
+          489,
           14.5,
           "r",
           "Aculeus produce un dardo velenoso. La descrizione comprende una forma di"
         ],
         [
           66,
-          489,
+          509,
           14.5,
           "r",
           "attacco e una qualità dichiarata del dardo; entrambe devono essere comprese"
         ],
         [
           66,
-          509,
+          529,
           14.5,
           "r",
           "senza confonderle. Il solo aspetto di un dardo non consente a un osservatore di"
         ],
         [
           66,
-          529,
+          549,
           14.5,
           "r",
           "dedurre ogni conseguenza del veleno. Il quarto anno insegna quindi a"
         ],
         [
           66,
-          549,
+          569,
           14.5,
           "r",
           "distinguere il riconoscimento visivo dalla conoscenza dell'effetto descritta nel"
         ],
         [
           66,
-          569,
+          589,
           14.5,
           "r",
           "corso. La teoria non introduce sostanze, dosi o tempi d'azione: questi elementi"
         ],
         [
           66,
-          589,
+          609,
           14.5,
           "r",
           "non sono definiti e non possono essere ricavati dal nome dell'incantesimo."
         ],
         [
           66,
-          621,
+          641,
           15.8,
           "b",
           "Conoscenza dell'effetto e dimostrazione"
         ],
         [
           66,
-          646,
+          666,
           14.5,
           "r",
           "Un insegnamento sul dardo velenoso non deve cercare la propria conferma"
         ],
         [
           66,
-          666,
+          686,
           14.5,
           "r",
           "nell'esposizione improvvisata dei compagni. Il docente stabilirà come rendere"
         ],
         [
           66,
-          686,
+          706,
           14.5,
           "r",
           "leggibile la formula e quali osservazioni siano adatte alla lezione. Nel lavoro"
         ],
         [
           66,
-          706,
-          14.5,
-          "r",
-          "teorico si analizzano il bersaglio previsto, la natura dell'azione e le"
-        ],
-        [
-          66,
           726,
           14.5,
           "r",
-          "informazioni necessarie per comprenderne il risultato. Si distingue inoltre la"
+          "teorico si analizzano il bersaglio previsto, la natura dell'azione e le"
         ]
       ],
-      "text": "Anno IV · Lezione 1 · Teoria\nLa varietà degli effetti\nIl quarto anno comprende Aculeus, Confundo, Favilla, Fragmen e Ruptoris\nminimus. La prima settimana affronta dardo velenoso, confusione delle persone\ne fiamma dalla bacchetta; la seconda colpo esplosivo leggero e proiettile\nesplosivo. Il programma richiede di passare fra criteri diversi di osservazione:\nuna qualità dichiarata del dardo, una condizione del soggetto, una\nmanifestazione e due descrizioni di effetti esplosivi. Una sola formula di\ngiudizio non basta a spiegare tutti questi casi.\nAculeus\nL’effetto studiato\nProduce un dardo velenoso.\nLa natura del dardo velenoso\nAculeus produce un dardo velenoso. La descrizione comprende una forma di\nattacco e una qualità dichiarata del dardo; entrambe devono essere comprese\nsenza confonderle. Il solo aspetto di un dardo non consente a un osservatore di\ndedurre ogni conseguenza del veleno. Il quarto anno insegna quindi a\ndistinguere il riconoscimento visivo dalla conoscenza dell'effetto descritta nel\ncorso. La teoria non introduce sostanze, dosi o tempi d'azione: questi elementi\nnon sono definiti e non possono essere ricavati dal nome dell'incantesimo.\nConoscenza dell'effetto e dimostrazione\nUn insegnamento sul dardo velenoso non deve cercare la propria conferma\nnell'esposizione improvvisata dei compagni. Il docente stabilirà come rendere\nleggibile la formula e quali osservazioni siano adatte alla lezione. Nel lavoro\nteorico si analizzano il bersaglio previsto, la natura dell'azione e le\ninformazioni necessarie per comprenderne il risultato. Si distingue inoltre la",
+      "text": "Anno IV · Lezione 1 · Teoria\nIl dardo velenoso\nIl quarto anno di Difesa contro le Arti Oscure comprende Aculeus e Ruptoris\nminimus. La prima settimana è dedicata ad Aculeus, descritto come dardo\nvelenoso. La teoria distingue la forma riconoscibile del dardo dalla qualità\ndichiarata del suo effetto. L’allievo deve saper spiegare quali informazioni\nappartengano alla definizione e quali siano osservabili nella dimostrazione.\nNon vengono introdotti sostanze, dosi o tempi non precisati. Il docente stabilirà\nle condizioni della seconda lezione, nella quale l’apprendimento della formula\nsarà guidato dalla spiegazione e dall’obiettivo dell’esercizio.\nAculeus\nL’effetto studiato\nProduce un dardo velenoso.\nLa natura del dardo velenoso\nAculeus produce un dardo velenoso. La descrizione comprende una forma di\nattacco e una qualità dichiarata del dardo; entrambe devono essere comprese\nsenza confonderle. Il solo aspetto di un dardo non consente a un osservatore di\ndedurre ogni conseguenza del veleno. Il quarto anno insegna quindi a\ndistinguere il riconoscimento visivo dalla conoscenza dell'effetto descritta nel\ncorso. La teoria non introduce sostanze, dosi o tempi d'azione: questi elementi\nnon sono definiti e non possono essere ricavati dal nome dell'incantesimo.\nConoscenza dell'effetto e dimostrazione\nUn insegnamento sul dardo velenoso non deve cercare la propria conferma\nnell'esposizione improvvisata dei compagni. Il docente stabilirà come rendere\nleggibile la formula e quali osservazioni siano adatte alla lezione. Nel lavoro\nteorico si analizzano il bersaglio previsto, la natura dell'azione e le",
       "folio": "36"
     },
     {
-      "title": "Confundo",
+      "title": "Aculeus",
       "kind": "theory",
       "runs": [
         [
           66,
           123,
+          14.5,
+          "r",
+          "informazioni necessarie per comprenderne il risultato. Si distingue inoltre la"
+        ],
+        [
+          66,
+          143,
           14.5,
           "r",
           "qualità attribuita al dardo dalla verifica di conseguenze sul soggetto: non tutte"
         ],
         [
           66,
-          143,
+          163,
           14.5,
           "r",
           "le affermazioni richiedono o consentono lo stesso tipo di dimostrazione"
         ],
         [
           66,
-          163,
+          183,
           14.5,
           "r",
           "scolastica."
         ],
         [
           66,
-          195,
+          215,
           15.8,
           "b",
           "La prudenza del linguaggio"
         ],
         [
           66,
-          220,
+          240,
           14.5,
           "r",
           "Una relazione affidabile non dichiara di conoscere un veleno soltanto perché"
         ],
         [
           66,
-          240,
+          260,
           14.5,
           "r",
           "conosce il nome della formula. L'allievo deve spiegare l'effetto dichiarato e"
         ],
         [
           66,
-          260,
+          280,
           14.5,
           "r",
           "mantenere separate le proprietà non specificate. Se durante la discussione"
         ],
         [
           66,
-          280,
+          300,
           14.5,
           "r",
           "vengono proposte durate o conseguenze precise, occorre indicare da quale"
         ],
         [
           66,
-          300,
+          320,
           14.5,
           "r",
           "insegnamento derivino; in assenza di tale riferimento non entrano nella"
         ],
         [
           66,
-          320,
+          340,
           14.5,
           "r",
           "trattazione. Il compito conclusivo consiste nel confrontare una descrizione"
         ],
         [
           66,
-          340,
+          360,
           14.5,
           "r",
           "rigorosa con una descrizione ricca di supposizioni, riconoscendo perché la"
         ],
         [
           66,
-          360,
+          380,
           14.5,
           "r",
           "prima sia più utile allo studio. La conoscenza difensiva si fonda sull'affidabilità"
         ],
         [
           66,
-          380,
+          400,
           14.5,
           "r",
           "di ciò che si sa, non sull'ampiezza delle proprie congetture."
-        ],
-        [
-          66,
-          425,
-          21,
-          "b",
-          "Confundo"
-        ],
-        [
-          66,
-          462,
-          15.8,
-          "b",
-          "L’effetto studiato"
-        ],
-        [
-          66,
-          487,
-          14.5,
-          "r",
-          "Confonde le persone."
-        ],
-        [
-          66,
-          519,
-          15.8,
-          "b",
-          "La confusione della persona"
-        ],
-        [
-          66,
-          544,
-          14.5,
-          "r",
-          "Confundo confonde le persone. La descrizione riguarda una condizione del"
-        ],
-        [
-          66,
-          564,
-          14.5,
-          "r",
-          "soggetto che non può essere letta con la stessa immediatezza di un"
-        ],
-        [
-          66,
-          584,
-          14.5,
-          "r",
-          "cambiamento di colore. Un'esitazione, una risposta inattesa o un errore non"
-        ],
-        [
-          66,
-          604,
-          14.5,
-          "r",
-          "dimostrano isolatamente l'azione della formula. La teoria del quarto anno"
-        ],
-        [
-          66,
-          624,
-          14.5,
-          "r",
-          "approfondisce quindi il rapporto fra effetto dichiarato e indizi osservabili. Non"
-        ],
-        [
-          66,
-          644,
-          14.5,
-          "r",
-          "si attribuiscono a Confundo capacità di cancellare ricordi, imporre comandi o"
-        ],
-        [
-          66,
-          664,
-          14.5,
-          "r",
-          "modificare ogni convinzione del bersaglio. Confondere resta il centro della"
-        ],
-        [
-          66,
-          684,
-          14.5,
-          "r",
-          "spiegazione e deve conservare il proprio significato specifico."
         ]
       ],
-      "text": "qualità attribuita al dardo dalla verifica di conseguenze sul soggetto: non tutte\nle affermazioni richiedono o consentono lo stesso tipo di dimostrazione\nscolastica.\nLa prudenza del linguaggio\nUna relazione affidabile non dichiara di conoscere un veleno soltanto perché\nconosce il nome della formula. L'allievo deve spiegare l'effetto dichiarato e\nmantenere separate le proprietà non specificate. Se durante la discussione\nvengono proposte durate o conseguenze precise, occorre indicare da quale\ninsegnamento derivino; in assenza di tale riferimento non entrano nella\ntrattazione. Il compito conclusivo consiste nel confrontare una descrizione\nrigorosa con una descrizione ricca di supposizioni, riconoscendo perché la\nprima sia più utile allo studio. La conoscenza difensiva si fonda sull'affidabilità\ndi ciò che si sa, non sull'ampiezza delle proprie congetture.\nConfundo\nL’effetto studiato\nConfonde le persone.\nLa confusione della persona\nConfundo confonde le persone. La descrizione riguarda una condizione del\nsoggetto che non può essere letta con la stessa immediatezza di un\ncambiamento di colore. Un'esitazione, una risposta inattesa o un errore non\ndimostrano isolatamente l'azione della formula. La teoria del quarto anno\napprofondisce quindi il rapporto fra effetto dichiarato e indizi osservabili. Non\nsi attribuiscono a Confundo capacità di cancellare ricordi, imporre comandi o\nmodificare ogni convinzione del bersaglio. Confondere resta il centro della\nspiegazione e deve conservare il proprio significato specifico.",
+      "text": "informazioni necessarie per comprenderne il risultato. Si distingue inoltre la\nqualità attribuita al dardo dalla verifica di conseguenze sul soggetto: non tutte\nle affermazioni richiedono o consentono lo stesso tipo di dimostrazione\nscolastica.\nLa prudenza del linguaggio\nUna relazione affidabile non dichiara di conoscere un veleno soltanto perché\nconosce il nome della formula. L'allievo deve spiegare l'effetto dichiarato e\nmantenere separate le proprietà non specificate. Se durante la discussione\nvengono proposte durate o conseguenze precise, occorre indicare da quale\ninsegnamento derivino; in assenza di tale riferimento non entrano nella\ntrattazione. Il compito conclusivo consiste nel confrontare una descrizione\nrigorosa con una descrizione ricca di supposizioni, riconoscendo perché la\nprima sia più utile allo studio. La conoscenza difensiva si fonda sull'affidabilità\ndi ciò che si sa, non sull'ampiezza delle proprie congetture.",
       "folio": "37"
-    },
-    {
-      "title": "Favilla",
-      "kind": "theory",
-      "runs": [
-        [
-          66,
-          123,
-          15.8,
-          "b",
-          "Comportamento e interpretazione"
-        ],
-        [
-          66,
-          148,
-          14.5,
-          "r",
-          "Per organizzare una dimostrazione il docente deve rendere noto il compito del"
-        ],
-        [
-          66,
-          168,
-          14.5,
-          "r",
-          "soggetto e quali osservazioni verranno raccolte. Una persona può sbagliare per"
-        ],
-        [
-          66,
-          188,
-          14.5,
-          "r",
-          "molte ragioni; un confronto privo di riferimento iniziale rende difficile"
-        ],
-        [
-          66,
-          208,
-          14.5,
-          "r",
-          "attribuire una differenza all'esercizio. Gli allievi distingueranno quindi la"
-        ],
-        [
-          66,
-          228,
-          14.5,
-          "r",
-          "descrizione di un comportamento dal giudizio sulla condizione del compagno."
-        ],
-        [
-          66,
-          248,
-          14.5,
-          "r",
-          "Le parole scelte sono importanti: 'ha risposto diversamente' è un'osservazione"
-        ],
-        [
-          66,
-          268,
-          14.5,
-          "r",
-          "più delimitata di una pretesa spiegazione completa di ciò che pensa. Il"
-        ],
-        [
-          66,
-          288,
-          14.5,
-          "r",
-          "confronto successivo non deve diventare un'occasione per deridere il soggetto."
-        ],
-        [
-          66,
-          320,
-          15.8,
-          "b",
-          "La relazione di un effetto poco visibile"
-        ],
-        [
-          66,
-          345,
-          14.5,
-          "r",
-          "Il quaderno registrerà le condizioni concordate, gli eventi osservati e le"
-        ],
-        [
-          66,
-          365,
-          14.5,
-          "r",
-          "indicazioni fornite dal docente. La relazione manterrà distinta l'esperienza"
-        ],
-        [
-          66,
-          385,
-          14.5,
-          "r",
-          "riferita dal soggetto da ciò che gli altri hanno potuto vedere. Il fatto di aver"
-        ],
-        [
-          66,
-          405,
-          14.5,
-          "r",
-          "seguito una singola prova non permette di stabilire una durata universale o una"
-        ],
-        [
-          66,
-          425,
-          14.5,
-          "r",
-          "gravità identica in ogni caso. L'apprendimento della formula sarà"
-        ],
-        [
-          66,
-          445,
-          14.5,
-          "r",
-          "accompagnato da questa disciplina del ragionamento. Chi comprende"
-        ],
-        [
-          66,
-          465,
-          14.5,
-          "r",
-          "Confundo deve saper spiegare anche perché il comportamento umano non"
-        ],
-        [
-          66,
-          485,
-          14.5,
-          "r",
-          "possa essere ridotto a un segno unico e infallibile dell'incantesimo."
-        ],
-        [
-          66,
-          530,
-          21,
-          "b",
-          "Favilla"
-        ],
-        [
-          66,
-          567,
-          15.8,
-          "b",
-          "L’effetto studiato"
-        ],
-        [
-          66,
-          592,
-          14.5,
-          "r",
-          "Genera una fiamma dalla bacchetta."
-        ],
-        [
-          66,
-          624,
-          15.8,
-          "b",
-          "La fiamma dalla bacchetta"
-        ],
-        [
-          66,
-          649,
-          14.5,
-          "r",
-          "Favilla genera una fiamma dalla bacchetta. La descrizione identifica il"
-        ],
-        [
-          66,
-          669,
-          14.5,
-          "r",
-          "fenomeno e la sua origine, senza definirlo come una palla di fuoco o come"
-        ],
-        [
-          66,
-          689,
-          14.5,
-          "r",
-          "l'incendio di una persona. Il confronto con le formule precedenti deve rispettare"
-        ],
-        [
-          66,
-          709,
-          14.5,
-          "r",
-          "queste differenze. L'allievo può riconoscere un elemento comune, la fiamma,"
-        ],
-        [
-          66,
-          729,
-          14.5,
-          "r",
-          "conservando però il modo specifico in cui ciascun effetto è descritto. La teoria"
-        ]
-      ],
-      "text": "Comportamento e interpretazione\nPer organizzare una dimostrazione il docente deve rendere noto il compito del\nsoggetto e quali osservazioni verranno raccolte. Una persona può sbagliare per\nmolte ragioni; un confronto privo di riferimento iniziale rende difficile\nattribuire una differenza all'esercizio. Gli allievi distingueranno quindi la\ndescrizione di un comportamento dal giudizio sulla condizione del compagno.\nLe parole scelte sono importanti: 'ha risposto diversamente' è un'osservazione\npiù delimitata di una pretesa spiegazione completa di ciò che pensa. Il\nconfronto successivo non deve diventare un'occasione per deridere il soggetto.\nLa relazione di un effetto poco visibile\nIl quaderno registrerà le condizioni concordate, gli eventi osservati e le\nindicazioni fornite dal docente. La relazione manterrà distinta l'esperienza\nriferita dal soggetto da ciò che gli altri hanno potuto vedere. Il fatto di aver\nseguito una singola prova non permette di stabilire una durata universale o una\ngravità identica in ogni caso. L'apprendimento della formula sarà\naccompagnato da questa disciplina del ragionamento. Chi comprende\nConfundo deve saper spiegare anche perché il comportamento umano non\npossa essere ridotto a un segno unico e infallibile dell'incantesimo.\nFavilla\nL’effetto studiato\nGenera una fiamma dalla bacchetta.\nLa fiamma dalla bacchetta\nFavilla genera una fiamma dalla bacchetta. La descrizione identifica il\nfenomeno e la sua origine, senza definirlo come una palla di fuoco o come\nl'incendio di una persona. Il confronto con le formule precedenti deve rispettare\nqueste differenze. L'allievo può riconoscere un elemento comune, la fiamma,\nconservando però il modo specifico in cui ciascun effetto è descritto. La teoria",
-      "folio": "38"
-    },
-    {
-      "title": "Favilla",
-      "kind": "theory",
-      "runs": [
-        [
-          66,
-          123,
-          14.5,
-          "r",
-          "del quarto anno insegna a non cancellare la precisione delle singole formule"
-        ],
-        [
-          66,
-          143,
-          14.5,
-          "r",
-          "dentro una categoria troppo generica."
-        ],
-        [
-          66,
-          175,
-          15.8,
-          "b",
-          "Seguire una manifestazione"
-        ],
-        [
-          66,
-          200,
-          14.5,
-          "r",
-          "Nella dimostrazione il docente farà osservare il punto di origine e la presenza"
-        ],
-        [
-          66,
-          220,
-          14.5,
-          "r",
-          "della fiamma, precisando lo svolgimento dell'esercizio. Il libro non attribuisce"
-        ],
-        [
-          66,
-          240,
-          14.5,
-          "r",
-          "dimensioni, durata o capacità particolari non definite. L'allievo deve"
-        ],
-        [
-          66,
-          260,
-          14.5,
-          "r",
-          "distinguere ciò che riguarda l'incantesimo da ciò che deriva dall'ambiente: la"
-        ],
-        [
-          66,
-          280,
-          14.5,
-          "r",
-          "posizione dei materiali, la disponibilità dello spazio e l'attenzione dei compagni"
-        ],
-        [
-          66,
-          300,
-          14.5,
-          "r",
-          "sono condizioni della prova. Una buona preparazione non è una lista rituale di"
-        ],
-        [
-          66,
-          320,
-          14.5,
-          "r",
-          "gesti, ma una spiegazione del motivo per cui l'effetto possa essere osservato"
-        ],
-        [
-          66,
-          340,
-          14.5,
-          "r",
-          "con chiarezza."
-        ],
-        [
-          66,
-          372,
-          15.8,
-          "b",
-          "La specificità nell'uso delle parole"
-        ],
-        [
-          66,
-          397,
-          14.5,
-          "r",
-          "Il docente può proporre tre descrizioni: fiamma dalla bacchetta, palla di fuoco,"
-        ],
-        [
-          66,
-          417,
-          14.5,
-          "r",
-          "persona incendiata. L'allievo dovrà riconoscere quale descrizione appartenga a"
-        ],
-        [
-          66,
-          437,
-          14.5,
-          "r",
-          "Favilla e motivare la scelta senza affidarsi alla sola somiglianza. Questo"
-        ],
-        [
-          66,
-          457,
-          14.5,
-          "r",
-          "esercizio rende visibile il valore della classificazione. Nella pratica successiva"
-        ],
-        [
-          66,
-          477,
-          14.5,
-          "r",
-          "il resoconto deve mantenere la medesima precisione: origine, manifestazione"
-        ],
-        [
-          66,
-          497,
-          14.5,
-          "r",
-          "ed eventi effettivamente osservati. Non si ricaveranno proprietà aggiuntive dal"
-        ],
-        [
-          66,
-          517,
-          14.5,
-          "r",
-          "fatto che la fiamma ricordi un'altra formula. La comprensione consiste nel"
-        ],
-        [
-          66,
-          537,
-          14.5,
-          "r",
-          "saper usare una distinzione anche quando le immagini esteriori potrebbero"
-        ],
-        [
-          66,
-          557,
-          14.5,
-          "r",
-          "indurre a confonderla."
-        ]
-      ],
-      "text": "del quarto anno insegna a non cancellare la precisione delle singole formule\ndentro una categoria troppo generica.\nSeguire una manifestazione\nNella dimostrazione il docente farà osservare il punto di origine e la presenza\ndella fiamma, precisando lo svolgimento dell'esercizio. Il libro non attribuisce\ndimensioni, durata o capacità particolari non definite. L'allievo deve\ndistinguere ciò che riguarda l'incantesimo da ciò che deriva dall'ambiente: la\nposizione dei materiali, la disponibilità dello spazio e l'attenzione dei compagni\nsono condizioni della prova. Una buona preparazione non è una lista rituale di\ngesti, ma una spiegazione del motivo per cui l'effetto possa essere osservato\ncon chiarezza.\nLa specificità nell'uso delle parole\nIl docente può proporre tre descrizioni: fiamma dalla bacchetta, palla di fuoco,\npersona incendiata. L'allievo dovrà riconoscere quale descrizione appartenga a\nFavilla e motivare la scelta senza affidarsi alla sola somiglianza. Questo\nesercizio rende visibile il valore della classificazione. Nella pratica successiva\nil resoconto deve mantenere la medesima precisione: origine, manifestazione\ned eventi effettivamente osservati. Non si ricaveranno proprietà aggiuntive dal\nfatto che la fiamma ricordi un'altra formula. La comprensione consiste nel\nsaper usare una distinzione anche quando le immagini esteriori potrebbero\nindurre a confonderla.",
-      "folio": "39"
     },
     {
       "title": "Anno IV · Lezione 2 · Apprendimento",
@@ -5924,56 +5450,56 @@
           185,
           14.5,
           "r",
-          "La seconda lezione della settimana riprende la teoria di Aculeus, Confundo,"
+          "La seconda lezione della settimana riprende la teoria di Aculeus. Il docente"
         ],
         [
           66,
           205,
           14.5,
           "r",
-          "Favilla. Il docente presenta le formule una alla volta, richiamandone l’effetto e"
+          "presenta le formule una alla volta, richiamandone l’effetto e precisando le"
         ],
         [
           66,
           225,
           14.5,
           "r",
-          "precisando le condizioni della dimostrazione. Prima di ogni esecuzione"
+          "condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò"
         ],
         [
           66,
           245,
           14.5,
           "r",
-          "l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio"
+          "che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La"
         ],
         [
           66,
           265,
           14.5,
           "r",
-          "dell’esercizio. La spiegazione precede la prova: se un elemento necessario non"
+          "spiegazione precede la prova: se un elemento necessario non è chiaro, viene"
         ],
         [
           66,
           285,
           14.5,
           "r",
-          "è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche"
+          "discusso prima di procedere. Le formule restano distinte, anche quando sono"
         ],
         [
           66,
           305,
           14.5,
           "r",
-          "quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non"
+          "studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a"
         ],
         [
           66,
           325,
           14.5,
           "r",
-          "autorizza a trattarle come esecuzioni intercambiabili."
+          "trattarle come esecuzioni intercambiabili."
         ],
         [
           66,
@@ -6015,155 +5541,84 @@
           474,
           15.8,
           "b",
-          "La prova di Confundo"
+          "Il confronto conclusivo"
         ],
         [
           66,
           499,
           14.5,
           "r",
-          "Segui il compito concordato per la persona coinvolta nella dimostrazione e"
+          "Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la"
         ],
         [
           66,
           519,
           14.5,
           "r",
-          "descrivi i comportamenti osservati. Mantieni distinta l’esperienza riferita dal"
+          "discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito"
         ],
         [
           66,
           539,
           14.5,
           "r",
-          "soggetto ed evita di trattare un singolo errore come prova completa della sua"
+          "direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore"
         ],
         [
           66,
           559,
           14.5,
           "r",
-          "condizione."
-        ],
-        [
-          66,
-          591,
-          15.8,
-          "b",
-          "La prova di Favilla"
-        ],
-        [
-          66,
-          616,
-          14.5,
-          "r",
-          "Segui l’origine della fiamma dalla bacchetta. Spiega in che cosa questa"
-        ],
-        [
-          66,
-          636,
-          14.5,
-          "r",
-          "descrizione differisca da una palla di fuoco e dall’incendio della persona,"
-        ],
-        [
-          66,
-          656,
-          14.5,
-          "r",
-          "conservando la specificità della formula anche nel confronto."
-        ]
-      ],
-      "text": "Anno IV · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Aculeus, Confundo,\nFavilla. Il docente presenta le formule una alla volta, richiamandone l’effetto e\nprecisando le condizioni della dimostrazione. Prima di ogni esecuzione\nl’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio\ndell’esercizio. La spiegazione precede la prova: se un elemento necessario non\nè chiaro, viene discusso prima di procedere. Le formule restano distinte, anche\nquando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non\nautorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Aculeus\nDistingui la forma del dardo dalla qualità velenosa dichiarata. Riporta le\ncondizioni della dimostrazione stabilite dal docente senza introdurre sostanze,\ndosi o tempi. Spiega quali elementi appartengano all’osservazione e quali alla\ndefinizione studiata.\nLa prova di Confundo\nSegui il compito concordato per la persona coinvolta nella dimostrazione e\ndescrivi i comportamenti osservati. Mantieni distinta l’esperienza riferita dal\nsoggetto ed evita di trattare un singolo errore come prova completa della sua\ncondizione.\nLa prova di Favilla\nSegui l’origine della fiamma dalla bacchetta. Spiega in che cosa questa\ndescrizione differisca da una palla di fuoco e dall’incendio della persona,\nconservando la specificità della formula anche nel confronto.",
-      "folio": "40"
-    },
-    {
-      "title": "Anno IV · Lezione 2 · Apprendimento",
-      "kind": "theory",
-      "runs": [
-        [
-          66,
-          123,
-          15.8,
-          "b",
-          "Il confronto conclusivo"
-        ],
-        [
-          66,
-          148,
-          14.5,
-          "r",
-          "Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la"
-        ],
-        [
-          66,
-          168,
-          14.5,
-          "r",
-          "discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito"
-        ],
-        [
-          66,
-          188,
-          14.5,
-          "r",
-          "direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore"
-        ],
-        [
-          66,
-          208,
-          14.5,
-          "r",
           "riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli"
         ],
         [
           66,
-          228,
+          579,
           14.5,
           "r",
           "abbia permesso di comprendere meglio. Il docente verifica insieme la"
         ],
         [
           66,
-          248,
+          599,
           14.5,
           "r",
           "conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione"
         ],
         [
           66,
-          268,
+          619,
           14.5,
           "r",
           "imprecisa viene corretta prima di essere usata come riferimento per il lavoro"
         ],
         [
           66,
-          288,
+          639,
           14.5,
           "r",
           "successivo. Il risultato della lezione deve restare leggibile anche a distanza di"
         ],
         [
           66,
-          308,
+          659,
           14.5,
           "r",
           "tempo, quando l’impressione immediata della dimostrazione sarà meno"
         ],
         [
           66,
-          328,
+          679,
           14.5,
           "r",
           "presente."
         ]
       ],
-      "text": "Il confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
-      "folio": "41"
+      "text": "Anno IV · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Aculeus. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Aculeus\nDistingui la forma del dardo dalla qualità velenosa dichiarata. Riporta le\ncondizioni della dimostrazione stabilite dal docente senza introdurre sostanze,\ndosi o tempi. Spiega quali elementi appartengano all’osservazione e quali alla\ndefinizione studiata.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
+      "folio": "38"
     },
     {
-      "title": "Fragmen",
+      "title": "Ruptoris minimus",
       "kind": "theory",
       "runs": [
         [
@@ -6178,489 +5633,285 @@
           160,
           15.8,
           "b",
-          "Scegliere il criterio pertinente"
+          "Il proiettile esplosivo"
         ],
         [
           66,
           185,
           14.5,
           "r",
-          "Il docente chiederà di motivare quale confronto sia utile in ciascuna prova. La"
+          "La seconda settimana affronta Ruptoris minimus, che genera un proiettile"
         ],
         [
           66,
           205,
           14.5,
           "r",
-          "confusione non si valuta come un colore; una fiamma non definisce"
+          "esplosivo. Il lavoro teorico distingue la generazione dell’effetto dagli eventi"
         ],
         [
           66,
           225,
           14.5,
           "r",
-          "automaticamente una traiettoria; il termine 'leggero' non elimina la natura"
+          "successivi e insegna a riferire quali tratti dell’azione siano stati seguiti"
         ],
         [
           66,
           245,
           14.5,
           "r",
-          "esplosiva del colpo. Gli allievi dovranno riferire quali elementi appartengano"
+          "direttamente. La pratica della quarta lezione riprende queste distinzioni e le"
         ],
         [
           66,
           265,
           14.5,
           "r",
-          "alla descrizione e quali siano osservati nella dimostrazione. La pratica seguirà"
+          "confronta con una dimostrazione predisposta dal docente. Gli allievi"
         ],
         [
           66,
           285,
           14.5,
           "r",
-          "questa preparazione, con obiettivi distinti per ciascuna formula. Il traguardo"
+          "conserveranno separate osservazione, testimonianza dei compagni e"
         ],
         [
           66,
           305,
           14.5,
           "r",
-          "dell'anno è la capacità di cambiare domanda senza perdere il rigore del metodo."
+          "valutazione del risultato. Il percorso dell’anno mantiene così due argomenti"
         ],
         [
           66,
-          350,
-          21,
-          "b",
-          "Fragmen"
-        ],
-        [
-          66,
-          387,
-          15.8,
-          "b",
-          "L’effetto studiato"
-        ],
-        [
-          66,
-          412,
+          325,
           14.5,
           "r",
-          "Produce un colpo esplosivo leggero."
-        ],
-        [
-          66,
-          444,
-          15.8,
-          "b",
-          "Il colpo esplosivo leggero"
-        ],
-        [
-          66,
-          469,
-          14.5,
-          "r",
-          "Fragmen produce un colpo esplosivo leggero. L'aggettivo 'leggero' appartiene"
-        ],
-        [
-          66,
-          489,
-          14.5,
-          "r",
-          "alla descrizione relativa dell'effetto e non equivale a un'assenza di"
-        ],
-        [
-          66,
-          509,
-          14.5,
-          "r",
-          "conseguenze. La teoria deve conservare sia la natura esplosiva sia la"
-        ],
-        [
-          66,
-          529,
-          14.5,
-          "r",
-          "qualificazione, senza trasformare quest'ultima in una misura universale. Lo"
-        ],
-        [
-          66,
-          549,
-          14.5,
-          "r",
-          "studente impara così a leggere una descrizione composta: non è sufficiente"
-        ],
-        [
-          66,
-          569,
-          14.5,
-          "r",
-          "riconoscere soltanto il colpo o soltanto l'esplosione. La formula viene studiata"
-        ],
-        [
-          66,
-          589,
-          14.5,
-          "r",
-          "nella sua interezza, con un bersaglio dimostrativo e condizioni definite dal"
-        ],
-        [
-          66,
-          609,
-          14.5,
-          "r",
-          "docente."
-        ],
-        [
-          66,
-          641,
-          15.8,
-          "b",
-          "La scena dell'esplosione"
-        ],
-        [
-          66,
-          666,
-          14.5,
-          "r",
-          "Un fenomeno esplosivo non si comprende considerando soltanto il punto che"
-        ],
-        [
-          66,
-          686,
-          14.5,
-          "r",
-          "attira maggiormente l'attenzione. La disposizione dell'ambiente e di ciò che"
-        ],
-        [
-          66,
-          706,
-          14.5,
-          "r",
-          "circonda la dimostrazione è parte della preparazione. Questo non autorizza a"
-        ],
-        [
-          66,
-          726,
-          14.5,
-          "r",
-          "inventare un'estensione fissa dell'effetto: richiede semplicemente di rendere"
-        ]
-      ],
-      "text": "Anno IV · Lezione 3 · Teoria\nScegliere il criterio pertinente\nIl docente chiederà di motivare quale confronto sia utile in ciascuna prova. La\nconfusione non si valuta come un colore; una fiamma non definisce\nautomaticamente una traiettoria; il termine 'leggero' non elimina la natura\nesplosiva del colpo. Gli allievi dovranno riferire quali elementi appartengano\nalla descrizione e quali siano osservati nella dimostrazione. La pratica seguirà\nquesta preparazione, con obiettivi distinti per ciascuna formula. Il traguardo\ndell'anno è la capacità di cambiare domanda senza perdere il rigore del metodo.\nFragmen\nL’effetto studiato\nProduce un colpo esplosivo leggero.\nIl colpo esplosivo leggero\nFragmen produce un colpo esplosivo leggero. L'aggettivo 'leggero' appartiene\nalla descrizione relativa dell'effetto e non equivale a un'assenza di\nconseguenze. La teoria deve conservare sia la natura esplosiva sia la\nqualificazione, senza trasformare quest'ultima in una misura universale. Lo\nstudente impara così a leggere una descrizione composta: non è sufficiente\nriconoscere soltanto il colpo o soltanto l'esplosione. La formula viene studiata\nnella sua interezza, con un bersaglio dimostrativo e condizioni definite dal\ndocente.\nLa scena dell'esplosione\nUn fenomeno esplosivo non si comprende considerando soltanto il punto che\nattira maggiormente l'attenzione. La disposizione dell'ambiente e di ciò che\ncirconda la dimostrazione è parte della preparazione. Questo non autorizza a\ninventare un'estensione fissa dell'effetto: richiede semplicemente di rendere",
-      "folio": "42"
-    },
-    {
-      "title": "Ruptoris minimus",
-      "kind": "theory",
-      "runs": [
-        [
-          66,
-          123,
-          14.5,
-          "r",
-          "esplicita la zona in cui si svolge la prova. Gli osservatori riferiranno ciò che"
-        ],
-        [
-          66,
-          143,
-          14.5,
-          "r",
-          "hanno riconosciuto senza completare l'evento con particolari non visti. Il"
-        ],
-        [
-          66,
-          163,
-          14.5,
-          "r",
-          "rumore, da solo, non costituisce una descrizione completa del colpo esplosivo e"
-        ],
-        [
-          66,
-          183,
-          14.5,
-          "r",
-          "non misura ogni conseguenza."
-        ],
-        [
-          66,
-          215,
-          15.8,
-          "b",
-          "La leggerezza come termine da spiegare"
-        ],
-        [
-          66,
-          240,
-          14.5,
-          "r",
-          "Se il docente chiede perché il colpo venga definito leggero, l'allievo deve"
-        ],
-        [
-          66,
-          260,
-          14.5,
-          "r",
-          "riferirsi alla descrizione del corso e alle condizioni del confronto"
-        ],
-        [
-          66,
-          280,
-          14.5,
-          "r",
-          "eventualmente mostrato. Non può dedurne che qualunque uso sia innocuo o"
-        ],
-        [
-          66,
-          300,
-          14.5,
-          "r",
-          "che tutti i bersagli reagiscano allo stesso modo. La relazione della pratica"
-        ],
-        [
-          66,
-          320,
-          14.5,
-          "r",
-          "indicherà l'obiettivo iniziale e il risultato riconosciuto, distinguendo le"
-        ],
-        [
-          66,
-          340,
-          14.5,
-          "r",
-          "osservazioni dalle valutazioni comparative. Questo rigore prepara lo studio"
-        ],
-        [
-          66,
-          360,
-          14.5,
-          "r",
-          "successivo dei potenziamenti, nei quali il rapporto fra formule dovrà essere"
-        ],
-        [
-          66,
-          380,
-          14.5,
-          "r",
-          "spiegato senza affidarsi soltanto a parole come 'maggiore' o 'più forte'."
-        ],
-        [
-          66,
-          425,
-          21,
-          "b",
-          "Ruptoris minimus"
-        ],
-        [
-          66,
-          462,
-          15.8,
-          "b",
-          "L’effetto studiato"
-        ],
-        [
-          66,
-          487,
-          14.5,
-          "r",
-          "Genera un proiettile esplosivo."
-        ],
-        [
-          66,
-          519,
-          15.8,
-          "b",
-          "Il proiettile esplosivo"
-        ],
-        [
-          66,
-          544,
-          14.5,
-          "r",
-          "Ruptoris minimus genera un proiettile esplosivo. La descrizione mette al centro"
-        ],
-        [
-          66,
-          564,
-          14.5,
-          "r",
-          "la forma di proiettile e la qualità esplosiva. Per comprenderla occorre"
-        ],
-        [
-          66,
-          584,
-          14.5,
-          "r",
-          "mantenere distinti la generazione dell'effetto e l'esito eventualmente osservato"
-        ],
-        [
-          66,
-          604,
-          14.5,
-          "r",
-          "nella dimostrazione. Il nome non fornisce da solo una distanza, una velocità o"
-        ],
-        [
-          66,
-          624,
-          14.5,
-          "r",
-          "un'estensione dell'esplosione. Il quarto anno affronta quindi un problema di"
-        ],
-        [
-          66,
-          644,
-          14.5,
-          "r",
-          "precisione narrativa: raccontare l'intera azione senza attribuire alla formula ciò"
-        ],
-        [
-          66,
-          664,
-          14.5,
-          "r",
-          "che viene soltanto suggerito dalle parole o dall'aspettativa degli spettatori."
-        ]
-      ],
-      "text": "esplicita la zona in cui si svolge la prova. Gli osservatori riferiranno ciò che\nhanno riconosciuto senza completare l'evento con particolari non visti. Il\nrumore, da solo, non costituisce una descrizione completa del colpo esplosivo e\nnon misura ogni conseguenza.\nLa leggerezza come termine da spiegare\nSe il docente chiede perché il colpo venga definito leggero, l'allievo deve\nriferirsi alla descrizione del corso e alle condizioni del confronto\neventualmente mostrato. Non può dedurne che qualunque uso sia innocuo o\nche tutti i bersagli reagiscano allo stesso modo. La relazione della pratica\nindicherà l'obiettivo iniziale e il risultato riconosciuto, distinguendo le\nosservazioni dalle valutazioni comparative. Questo rigore prepara lo studio\nsuccessivo dei potenziamenti, nei quali il rapporto fra formule dovrà essere\nspiegato senza affidarsi soltanto a parole come 'maggiore' o 'più forte'.\nRuptoris minimus\nL’effetto studiato\nGenera un proiettile esplosivo.\nIl proiettile esplosivo\nRuptoris minimus genera un proiettile esplosivo. La descrizione mette al centro\nla forma di proiettile e la qualità esplosiva. Per comprenderla occorre\nmantenere distinti la generazione dell'effetto e l'esito eventualmente osservato\nnella dimostrazione. Il nome non fornisce da solo una distanza, una velocità o\nun'estensione dell'esplosione. Il quarto anno affronta quindi un problema di\nprecisione narrativa: raccontare l'intera azione senza attribuire alla formula ciò\nche viene soltanto suggerito dalle parole o dall'aspettativa degli spettatori.",
-      "folio": "43"
-    },
-    {
-      "title": "Ruptoris minimus",
-      "kind": "theory",
-      "runs": [
-        [
-          66,
-          123,
-          15.8,
-          "b",
-          "La continuità dell'osservazione"
-        ],
-        [
-          66,
-          148,
-          14.5,
-          "r",
-          "Un proiettile richiede di seguire un'azione nello spazio secondo quanto"
-        ],
-        [
-          66,
-          168,
-          14.5,
-          "r",
-          "predisposto dal docente. Se un tratto non è osservabile dalla propria posizione,"
-        ],
-        [
-          66,
-          188,
-          14.5,
-          "r",
-          "la relazione deve dichiararlo. Il racconto di un compagno può integrare"
-        ],
-        [
-          66,
-          208,
-          14.5,
-          "r",
-          "l'informazione, ma resta una testimonianza distinta. Questa disciplina evita di"
-        ],
-        [
-          66,
-          228,
-          14.5,
-          "r",
-          "presentare come osservazione diretta una ricostruzione. Nella preparazione si"
-        ],
-        [
-          66,
-          248,
-          14.5,
-          "r",
-          "chiariranno il bersaglio dimostrativo, le posizioni dei presenti e l'obiettivo"
-        ],
-        [
-          66,
-          268,
-          14.5,
-          "r",
-          "dell'esercizio, senza cercare un risultato più appariscente di quello necessario a"
-        ],
-        [
-          66,
-          288,
-          14.5,
-          "r",
-          "comprendere l'effetto."
-        ],
-        [
-          66,
-          320,
-          15.8,
-          "b",
-          "Il confronto con Fragmen"
+          "distinti, senza ripetere l’acquisizione delle formule assegnate al corso di"
         ],
         [
           66,
           345,
           14.5,
           "r",
+          "Incantesimi."
+        ],
+        [
+          66,
+          390,
+          21,
+          "b",
+          "Ruptoris minimus"
+        ],
+        [
+          66,
+          427,
+          15.8,
+          "b",
+          "L’effetto studiato"
+        ],
+        [
+          66,
+          452,
+          14.5,
+          "r",
+          "Genera un proiettile esplosivo."
+        ],
+        [
+          66,
+          484,
+          15.8,
+          "b",
+          "Il proiettile esplosivo"
+        ],
+        [
+          66,
+          509,
+          14.5,
+          "r",
+          "Ruptoris minimus genera un proiettile esplosivo. La descrizione mette al centro"
+        ],
+        [
+          66,
+          529,
+          14.5,
+          "r",
+          "la forma di proiettile e la qualità esplosiva. Per comprenderla occorre"
+        ],
+        [
+          66,
+          549,
+          14.5,
+          "r",
+          "mantenere distinti la generazione dell'effetto e l'esito eventualmente osservato"
+        ],
+        [
+          66,
+          569,
+          14.5,
+          "r",
+          "nella dimostrazione. Il nome non fornisce da solo una distanza, una velocità o"
+        ],
+        [
+          66,
+          589,
+          14.5,
+          "r",
+          "un'estensione dell'esplosione. Il quarto anno affronta quindi un problema di"
+        ],
+        [
+          66,
+          609,
+          14.5,
+          "r",
+          "precisione narrativa: raccontare l'intera azione senza attribuire alla formula ciò"
+        ],
+        [
+          66,
+          629,
+          14.5,
+          "r",
+          "che viene soltanto suggerito dalle parole o dall'aspettativa degli spettatori."
+        ],
+        [
+          66,
+          661,
+          15.8,
+          "b",
+          "La continuità dell'osservazione"
+        ],
+        [
+          66,
+          686,
+          14.5,
+          "r",
+          "Un proiettile richiede di seguire un'azione nello spazio secondo quanto"
+        ],
+        [
+          66,
+          706,
+          14.5,
+          "r",
+          "predisposto dal docente. Se un tratto non è osservabile dalla propria posizione,"
+        ],
+        [
+          66,
+          726,
+          14.5,
+          "r",
+          "la relazione deve dichiararlo. Il racconto di un compagno può integrare"
+        ]
+      ],
+      "text": "Anno IV · Lezione 3 · Teoria\nIl proiettile esplosivo\nLa seconda settimana affronta Ruptoris minimus, che genera un proiettile\nesplosivo. Il lavoro teorico distingue la generazione dell’effetto dagli eventi\nsuccessivi e insegna a riferire quali tratti dell’azione siano stati seguiti\ndirettamente. La pratica della quarta lezione riprende queste distinzioni e le\nconfronta con una dimostrazione predisposta dal docente. Gli allievi\nconserveranno separate osservazione, testimonianza dei compagni e\nvalutazione del risultato. Il percorso dell’anno mantiene così due argomenti\ndistinti, senza ripetere l’acquisizione delle formule assegnate al corso di\nIncantesimi.\nRuptoris minimus\nL’effetto studiato\nGenera un proiettile esplosivo.\nIl proiettile esplosivo\nRuptoris minimus genera un proiettile esplosivo. La descrizione mette al centro\nla forma di proiettile e la qualità esplosiva. Per comprenderla occorre\nmantenere distinti la generazione dell'effetto e l'esito eventualmente osservato\nnella dimostrazione. Il nome non fornisce da solo una distanza, una velocità o\nun'estensione dell'esplosione. Il quarto anno affronta quindi un problema di\nprecisione narrativa: raccontare l'intera azione senza attribuire alla formula ciò\nche viene soltanto suggerito dalle parole o dall'aspettativa degli spettatori.\nLa continuità dell'osservazione\nUn proiettile richiede di seguire un'azione nello spazio secondo quanto\npredisposto dal docente. Se un tratto non è osservabile dalla propria posizione,\nla relazione deve dichiararlo. Il racconto di un compagno può integrare",
+      "folio": "39"
+    },
+    {
+      "title": "Ruptoris minimus",
+      "kind": "theory",
+      "runs": [
+        [
+          66,
+          123,
+          14.5,
+          "r",
+          "l'informazione, ma resta una testimonianza distinta. Questa disciplina evita di"
+        ],
+        [
+          66,
+          143,
+          14.5,
+          "r",
+          "presentare come osservazione diretta una ricostruzione. Nella preparazione si"
+        ],
+        [
+          66,
+          163,
+          14.5,
+          "r",
+          "chiariranno il bersaglio dimostrativo, le posizioni dei presenti e l'obiettivo"
+        ],
+        [
+          66,
+          183,
+          14.5,
+          "r",
+          "dell'esercizio, senza cercare un risultato più appariscente di quello necessario a"
+        ],
+        [
+          66,
+          203,
+          14.5,
+          "r",
+          "comprendere l'effetto."
+        ],
+        [
+          66,
+          235,
+          15.8,
+          "b",
+          "Il confronto con Fragmen"
+        ],
+        [
+          66,
+          260,
+          14.5,
+          "r",
           "Fragmen è descritto come colpo esplosivo leggero; Ruptoris minimus come"
         ],
         [
           66,
-          365,
+          280,
           14.5,
           "r",
           "generazione di un proiettile esplosivo. Il confronto deve rendere visibili questi"
         ],
         [
           66,
-          385,
+          300,
           14.5,
           "r",
           "nuclei, non imporre una gerarchia di potenza priva di dati. L'allievo esporrà le"
         ],
         [
           66,
-          405,
+          320,
           14.5,
           "r",
           "due descrizioni e indicherà quali aspetti riconoscerebbe in una dimostrazione di"
         ],
         [
           66,
-          425,
+          340,
           14.5,
           "r",
           "ciascuna. La pratica successiva sarà valutata rispetto all'obiettivo dichiarato. Il"
         ],
         [
           66,
-          445,
+          360,
           14.5,
           "r",
           "quaderno manterrà separati il fenomeno, le condizioni dell'esercizio e il"
         ],
         [
           66,
-          465,
+          380,
           14.5,
           "r",
           "giudizio finale, preparando un metodo che resterà utile quando verranno"
         ],
         [
           66,
-          485,
+          400,
           14.5,
           "r",
           "studiati i potenziamenti assegnati agli anni successivi."
         ]
       ],
-      "text": "La continuità dell'osservazione\nUn proiettile richiede di seguire un'azione nello spazio secondo quanto\npredisposto dal docente. Se un tratto non è osservabile dalla propria posizione,\nla relazione deve dichiararlo. Il racconto di un compagno può integrare\nl'informazione, ma resta una testimonianza distinta. Questa disciplina evita di\npresentare come osservazione diretta una ricostruzione. Nella preparazione si\nchiariranno il bersaglio dimostrativo, le posizioni dei presenti e l'obiettivo\ndell'esercizio, senza cercare un risultato più appariscente di quello necessario a\ncomprendere l'effetto.\nIl confronto con Fragmen\nFragmen è descritto come colpo esplosivo leggero; Ruptoris minimus come\ngenerazione di un proiettile esplosivo. Il confronto deve rendere visibili questi\nnuclei, non imporre una gerarchia di potenza priva di dati. L'allievo esporrà le\ndue descrizioni e indicherà quali aspetti riconoscerebbe in una dimostrazione di\nciascuna. La pratica successiva sarà valutata rispetto all'obiettivo dichiarato. Il\nquaderno manterrà separati il fenomeno, le condizioni dell'esercizio e il\ngiudizio finale, preparando un metodo che resterà utile quando verranno\nstudiati i potenziamenti assegnati agli anni successivi.",
-      "folio": "44"
+      "text": "l'informazione, ma resta una testimonianza distinta. Questa disciplina evita di\npresentare come osservazione diretta una ricostruzione. Nella preparazione si\nchiariranno il bersaglio dimostrativo, le posizioni dei presenti e l'obiettivo\ndell'esercizio, senza cercare un risultato più appariscente di quello necessario a\ncomprendere l'effetto.\nIl confronto con Fragmen\nFragmen è descritto come colpo esplosivo leggero; Ruptoris minimus come\ngenerazione di un proiettile esplosivo. Il confronto deve rendere visibili questi\nnuclei, non imporre una gerarchia di potenza priva di dati. L'allievo esporrà le\ndue descrizioni e indicherà quali aspetti riconoscerebbe in una dimostrazione di\nciascuna. La pratica successiva sarà valutata rispetto all'obiettivo dichiarato. Il\nquaderno manterrà separati il fenomeno, le condizioni dell'esercizio e il\ngiudizio finale, preparando un metodo che resterà utile quando verranno\nstudiati i potenziamenti assegnati agli anni successivi.",
+      "folio": "40"
     },
     {
       "title": "Anno IV · Lezione 4 · Apprendimento",
@@ -6685,201 +5936,165 @@
           185,
           14.5,
           "r",
-          "La seconda lezione della settimana riprende la teoria di Fragmen, Ruptoris"
+          "La seconda lezione della settimana riprende la teoria di Ruptoris minimus. Il"
         ],
         [
           66,
           205,
           14.5,
           "r",
-          "minimus. Il docente presenta le formule una alla volta, richiamandone l’effetto"
+          "docente presenta le formule una alla volta, richiamandone l’effetto e precisando"
         ],
         [
           66,
           225,
           14.5,
           "r",
-          "e precisando le condizioni della dimostrazione. Prima di ogni esecuzione"
+          "le condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone"
         ],
         [
           66,
           245,
           14.5,
           "r",
-          "l’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio"
+          "ciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La"
         ],
         [
           66,
           265,
           14.5,
           "r",
-          "dell’esercizio. La spiegazione precede la prova: se un elemento necessario non"
+          "spiegazione precede la prova: se un elemento necessario non è chiaro, viene"
         ],
         [
           66,
           285,
           14.5,
           "r",
-          "è chiaro, viene discusso prima di procedere. Le formule restano distinte, anche"
+          "discusso prima di procedere. Le formule restano distinte, anche quando sono"
         ],
         [
           66,
           305,
           14.5,
           "r",
-          "quando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non"
+          "studiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a"
         ],
         [
           66,
           325,
           14.5,
           "r",
-          "autorizza a trattarle come esecuzioni intercambiabili."
+          "trattarle come esecuzioni intercambiabili."
         ],
         [
           66,
           357,
           15.8,
           "b",
-          "La prova di Fragmen"
+          "La prova di Ruptoris minimus"
         ],
         [
           66,
           382,
           14.5,
           "r",
-          "Riconosci il colpo esplosivo leggero nella prova predisposta. Spiega perché la"
+          "Distingui la generazione del proiettile esplosivo dagli eventi successivi che"
         ],
         [
           66,
           402,
           14.5,
           "r",
-          "qualificazione non equivalga all’assenza di conseguenze e perché un rumore"
+          "riesci a seguire. Confronta il resoconto con quelli dei compagni e dichiara quali"
         ],
         [
           66,
           422,
           14.5,
           "r",
-          "isolato non costituisca una descrizione completa dell’effetto."
+          "tratti dell’azione non fossero osservabili dalla tua posizione."
         ],
         [
           66,
           454,
           15.8,
           "b",
-          "La prova di Ruptoris minimus"
+          "Il confronto conclusivo"
         ],
         [
           66,
           479,
           14.5,
           "r",
-          "Distingui la generazione del proiettile esplosivo dagli eventi successivi che"
+          "Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la"
         ],
         [
           66,
           499,
           14.5,
           "r",
-          "riesci a seguire. Confronta il resoconto con quelli dei compagni e dichiara quali"
+          "discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito"
         ],
         [
           66,
           519,
           14.5,
           "r",
-          "tratti dell’azione non fossero osservabili dalla tua posizione."
-        ],
-        [
-          66,
-          551,
-          15.8,
-          "b",
-          "Il confronto conclusivo"
-        ],
-        [
-          66,
-          576,
-          14.5,
-          "r",
-          "Dopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la"
-        ],
-        [
-          66,
-          596,
-          14.5,
-          "r",
-          "discussione in una gara di effetti. Ciascuno indica quale parte abbia seguito"
-        ],
-        [
-          66,
-          616,
-          14.5,
-          "r",
           "direttamente e quali informazioni abbia ricevuto dal docente. L’esecutore"
         ],
         [
           66,
-          636,
+          539,
           14.5,
           "r",
           "riprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli"
         ],
         [
           66,
-          656,
+          559,
           14.5,
           "r",
           "abbia permesso di comprendere meglio. Il docente verifica insieme la"
         ],
         [
           66,
-          676,
+          579,
           14.5,
           "r",
           "conoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione"
         ],
         [
           66,
-          696,
+          599,
           14.5,
           "r",
           "imprecisa viene corretta prima di essere usata come riferimento per il lavoro"
         ],
         [
           66,
-          716,
+          619,
           14.5,
           "r",
           "successivo. Il risultato della lezione deve restare leggibile anche a distanza di"
-        ]
-      ],
-      "text": "Anno IV · Lezione 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Fragmen, Ruptoris\nminimus. Il docente presenta le formule una alla volta, richiamandone l’effetto\ne precisando le condizioni della dimostrazione. Prima di ogni esecuzione\nl’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio\ndell’esercizio. La spiegazione precede la prova: se un elemento necessario non\nè chiaro, viene discusso prima di procedere. Le formule restano distinte, anche\nquando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non\nautorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Fragmen\nRiconosci il colpo esplosivo leggero nella prova predisposta. Spiega perché la\nqualificazione non equivalga all’assenza di conseguenze e perché un rumore\nisolato non costituisca una descrizione completa dell’effetto.\nLa prova di Ruptoris minimus\nDistingui la generazione del proiettile esplosivo dagli eventi successivi che\nriesci a seguire. Confronta il resoconto con quelli dei compagni e dichiara quali\ntratti dell’azione non fossero osservabili dalla tua posizione.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di",
-      "folio": "45"
-    },
-    {
-      "title": "Anno IV · Lezione 4 · Apprendimento",
-      "kind": "theory",
-      "runs": [
+        ],
         [
           66,
-          123,
+          639,
           14.5,
           "r",
           "tempo, quando l’impressione immediata della dimostrazione sarà meno"
         ],
         [
           66,
-          143,
+          659,
           14.5,
           "r",
           "presente."
         ]
       ],
-      "text": "tempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
-      "folio": "46"
+      "text": "Anno IV · Lezione 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Ruptoris minimus. Il\ndocente presenta le formule una alla volta, richiamandone l’effetto e precisando\nle condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone\nciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Ruptoris minimus\nDistingui la generazione del proiettile esplosivo dagli eventi successivi che\nriesci a seguire. Confronta il resoconto con quelli dei compagni e dichiara quali\ntratti dell’azione non fossero osservabili dalla tua posizione.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
+      "folio": "41"
     },
     {
       "title": "Anno V",
@@ -6891,7 +6106,7 @@
         "Pyrobonus"
       ],
       "text": "Anno V\nBombarda concactus\nExpeto patronum\nPyrobonus",
-      "folio": "47"
+      "folio": "42"
     },
     {
       "title": "Bombarda concactus",
@@ -7081,7 +6296,7 @@
         ]
       ],
       "text": "Anno V · Lezione 1 · Teoria\nLe varianti e il patronus\nIl quinto anno comprende Bombarda concactus, Expeto patronum e Pyrobonus.\nLa prima settimana affronta la variante potenziata e la generazione del proprio\npatronus; la seconda approfondisce il potenziamento di Fireball. La teoria\nconserva le informazioni disponibili senza completarle con tradizioni esterne.\nDove la definizione richieda ulteriori precisazioni per la pratica, esse saranno\nfornite dal docente. L'allievo deve riconoscere questa necessità e preparare\ndomande pertinenti.\nBombarda concactus\nL’effetto studiato\nÈ descritta come un potenziamento di Bombarda.\nLa conoscenza di una variante potenziata\nBombarda concactus è descritta come una formula potenziata. L'informazione\nstabilisce una relazione di avanzamento, ma non definisce da sola tutti i\nparticolari dell'effetto. La teoria del quinto anno deve riconoscere apertamente\nquesta differenza. Il nome non sarà usato per importare nel corso una\nspiegazione appresa altrove o per insegnare formule prive di assegnazione\nscolastica. Il capitolo affronta il significato del potenziamento come rapporto\nda comprendere attraverso le indicazioni del docente, mantenendo distinti ciò\nche è assegnato allo studio e ciò che richiede precisazioni.\nDomande per una spiegazione completa\nPrima della pratica l'allievo deve conoscere quale risultato sarà mostrato, quale\nbersaglio verrà impiegato e quale confronto renderà leggibile la variante. Sono\ndomande didattiche, non nuove caratteristiche della formula. Se tali elementi\nnon vengono precisati, non è corretto considerare qualunque manifestazione",
-      "folio": "48"
+      "folio": "43"
     },
     {
       "title": "Expeto patronum",
@@ -7271,7 +6486,7 @@
         ]
       ],
       "text": "compatibile con il nome una dimostrazione riuscita. Il docente completerà le\ncondizioni dell'esercizio; lo studente preparerà un linguaggio capace di riferirle\nfedelmente. La teoria insegna così a riconoscere quando una definizione indica\nun argomento senza fornire ancora tutte le istruzioni necessarie all'esecuzione.\nIl rigore del quinto anno\nUna relazione avanzata non deve mascherare le lacune con una descrizione\nspettacolare. Indicherà la definizione studiata, le precisazioni ricevute nella\nlezione e quanto osservato durante la prova. Non si assegneranno misure,\nestensioni o comportamenti sulla base del solo nome. Il valore del capitolo\nconsiste nel rendere affidabile il passaggio dall'informazione breve\nall'insegnamento concreto. L'apprendimento pratico resta legato alle condizioni\nfornite dal docente, mentre il testo conserva una distinzione chiara fra\ndefinizione, confronto e dimostrazione. Questa distinzione permette di\napprofondire il corso senza introdurre arbitrariamente nuove formule.\nExpeto patronum\nL’effetto studiato\nGenera il proprio patronus.\nLa manifestazione del proprio patronus\nExpeto patronum genera il proprio patronus. La descrizione mette in relazione\nl'effetto con l'esecutore e non ne precisa ulteriori qualità. Il libro non attribuisce\nuna forma obbligatoria, un particolare metodo emotivo o un'efficacia contro\nsoggetti non indicati. La teoria si concentra sulla relazione dichiarata: il\nrisultato viene riconosciuto come il proprio patronus. Prima della pratica il\ndocente renderà chiare le caratteristiche che la dimostrazione intende mostrare,\ncosì che lo studente sappia quale osservazione viene richiesta e non sostituisca\nil contenuto del corso con racconti esterni.",
-      "folio": "49"
+      "folio": "44"
     },
     {
       "title": "Expeto patronum",
@@ -7412,7 +6627,7 @@
         ]
       ],
       "text": "Il soggetto e la manifestazione\nUn effetto associato alla persona che lo produce richiede di distinguere\nl'esecutore, la manifestazione e l'interpretazione che gli osservatori ne danno. Il\nfatto che un risultato venga chiamato 'proprio' non spiega automaticamente\nogni rapporto fra esso e il carattere del soggetto. Gli allievi non useranno la\ndimostrazione per formulare giudizi sulla personalità dei compagni. La teoria\nprepara un resoconto sobrio: quale effetto è stato annunciato, che cosa è stato\nriconosciuto e quali informazioni sono state precisate dal docente durante lo\nstudio.\nLa fedeltà all'insegnamento\nIl quinto anno richiede la capacità di distinguere una nozione ricevuta da una\nnozione soltanto ricordata da un altro contesto. Questa disciplina è\nparticolarmente importante quando un nome richiama tradizioni o immagini\nnote. La relazione su Expeto patronum conserverà la denominazione del corso\ne gli elementi effettivamente insegnati. Non si introdurranno capacità difensive\nspecifiche, durata o autonomia non dichiarate. La pratica servirà a collegare la\nspiegazione alla manifestazione osservata, mentre la verifica teorica valuterà la\nprecisione con cui l'allievo distingue il risultato previsto dalle proprietà ancora\nda chiarire.",
-      "folio": "50"
+      "folio": "45"
     },
     {
       "title": "Anno V · Lezione 2 · Apprendimento",
@@ -7609,7 +6824,7 @@
         ]
       ],
       "text": "Anno V · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Bombarda concactus,\nExpeto patronum. Il docente presenta le formule una alla volta, richiamandone\nl’effetto e precisando le condizioni della dimostrazione. Prima di ogni\nesecuzione l’allievo espone ciò che deve essere riconosciuto e identifica il\nbersaglio dell’esercizio. La spiegazione precede la prova: se un elemento\nnecessario non è chiaro, viene discusso prima di procedere. Le formule restano\ndistinte, anche quando sono studiate nello stesso incontro. Una somiglianza fra\ngli effetti non autorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Bombarda concactus\nAnnota le precisazioni con cui il docente definisce il risultato e il confronto\ndella variante potenziata. La prova deve riferirsi a queste indicazioni; non\nricavare dal nome una spiegazione aggiuntiva o nuove formule da insegnare.\nLa prova di Expeto patronum\nDescrivi la manifestazione del proprio patronus secondo le indicazioni\nricevute. Distingui l’esecutore, l’effetto e l’interpretazione degli osservatori,\nevitando di ricavare dalla prova giudizi sulla personalità o proprietà non\ndefinite.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro",
-      "folio": "51"
+      "folio": "46"
     },
     {
       "title": "Anno V · Lezione 2 · Apprendimento",
@@ -7638,7 +6853,7 @@
         ]
       ],
       "text": "successivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
-      "folio": "52"
+      "folio": "47"
     },
     {
       "title": "Pyrobonus",
@@ -7828,7 +7043,7 @@
         ]
       ],
       "text": "Anno V · Lezione 3 · Teoria\nLa relazione di avanzamento\nIl confronto fra formule diventa un argomento esplicito del corso. Un\npotenziamento indica una relazione, ma non stabilisce ogni misura o\nconseguenza. Un effetto personale non permette di dedurre una teoria della\npersonalità del soggetto. Il docente richiederà elaborati che distinguano\ndefinizione, precisazioni ricevute e osservazioni. La pratica verificherà la\ncorrispondenza della prova con l'insegnamento effettivamente svolto. Il quinto\nanno sviluppa così una conoscenza capace di approfondire senza inventare e di\nriconoscere il valore di una domanda ancora aperta.\nPyrobonus\nL’effetto studiato\nÈ un potenziamento di Fireball.\nLa continuità con Fireball\nPyrobonus è un potenziamento di Fireball. La conoscenza della palla di fuoco\ncostituisce quindi il riferimento teorico, ma il rapporto di potenziamento non\nassegna una misura esatta a tutte le differenze possibili. Il quinto anno deve\nrendere esplicito il confronto: quale effetto di base conosciamo e quale\ninformazione nuova riguarda la variante? Lo studente deve rispondere senza\ninventare ulteriori forme, traiettorie o comportamenti. Il nome di una variante\nnon basta a spiegare una dimostrazione, così come una dimostrazione più\nappariscente non basta a descriverne ogni proprietà.\nIl confronto deve avere un riferimento\nPer discutere un potenziamento occorre sapere quali condizioni siano\nconfrontabili. Se cambiano il bersaglio o la disposizione dell'ambiente, l'allievo\ndeve dichiararlo invece di attribuire ogni differenza alla sola formula. Il",
-      "folio": "53"
+      "folio": "48"
     },
     {
       "title": "Pyrobonus",
@@ -7941,7 +7156,7 @@
         ]
       ],
       "text": "docente stabilirà ciò che la prova intende mostrare. Nella preparazione teorica\nsi riprenderà la descrizione di Fireball e si distinguerà la generazione della\npalla di fuoco dalle conseguenze osservate nel caso specifico. Il lavoro non\nconsiste nel cercare un massimo effetto, ma nel rendere comprensibile la\nrelazione studiata.\nLa precisione della relazione avanzata\nIl resoconto di Pyrobonus dovrà separare la definizione di potenziamento dalle\nosservazioni svolte. Lo studente potrà descrivere differenze effettivamente\nmostrate, senza trasformarle in regole universali su durata o intensità. Se un\naspetto non è definito, resterà esplicitamente aperto all'insegnamento del\ndocente. La pratica si svolgerà nelle condizioni predisposte e sarà discussa\nrispetto all'obiettivo iniziale. Questo metodo permette di approfondire una\nfamiglia di formule conservando la precisione di ciascuna: Fireball resta il\nriferimento conosciuto, Pyrobonus la variante assegnata al quinto anno, con il\nproprio percorso di apprendimento.",
-      "folio": "54"
+      "folio": "49"
     },
     {
       "title": "Anno V · Lezione 4 · Apprendimento",
@@ -8124,7 +7339,7 @@
         ]
       ],
       "text": "Anno V · Lezione 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Pyrobonus. Il docente\npresenta le formule una alla volta, richiamandone l’effetto e precisando le\ncondizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone ciò\nche deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Pyrobonus\nRiprendi la palla di fuoco di Fireball come riferimento. Nella dimostrazione\ndella variante dichiara le condizioni confrontabili e separa il rapporto di\npotenziamento dalle differenze effettivamente mostrate.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
-      "folio": "55"
+      "folio": "50"
     },
     {
       "title": "Anno VI",
@@ -8136,7 +7351,7 @@
         "Fiammagemina"
       ],
       "text": "Anno VI\nAegis perennis\nEverte statum\nFiammagemina",
-      "folio": "56"
+      "folio": "51"
     },
     {
       "title": "Aegis perennis",
@@ -8326,7 +7541,7 @@
         ]
       ],
       "text": "Anno VI · Lezione 1 · Teoria\nProtezione avanzata e manifestazione duplice\nIl sesto anno studia Aegis perennis, Everte statum e Fiammagemina. La prima\nsettimana affronta il potenziamento dello scudo e lo schiantesimo; la seconda le\ndue fiamme gemelle. La teoria richiede di riprendere i fondamenti senza\nconsiderarli superati. Una protezione avanzata resta da giudicare in un\ncontesto; una categoria nota non spiega automaticamente ogni nuova formula;\nuna manifestazione duplice non autorizza capacità indipendenti non dichiarate.\nAegis perennis\nL’effetto studiato\nÈ un potenziamento di Protego.\nL'avanzamento della protezione\nAegis perennis è un potenziamento di Protego. Il riferimento rimane lo scudo\nprotettivo e la funzione difensiva che gli allievi hanno studiato fin dal primo\nanno. Il potenziamento non va interpretato come una promessa di\ninvulnerabilità. Il sesto anno deve approfondire proprio il rapporto fra una\nprotezione migliorata e la necessità di giudicarne l'efficacia in condizioni\ndeterminate. Lo studente riprenderà la distinzione fra manifestazione dello\nscudo, svolgimento della prova e risultato, mostrando di saperla applicare\nanche quando il nome della variante suggerisca una maggiore affidabilità.\nLa continuità del giudizio difensivo\nLa conoscenza avanzata non elimina il bisogno di verificare che cosa venga\neffettivamente protetto nell'esercizio. Il docente definirà il confronto e le\ncondizioni della dimostrazione. L'allievo deve saper spiegare quali aspetti\ndipendano dalla descrizione ricevuta e quali siano stati osservati. Non si\ninventano durata permanente o capacità assolute dal nome Aegis perennis. Il",
-      "folio": "57"
+      "folio": "52"
     },
     {
       "title": "Everte statum",
@@ -8502,7 +7717,7 @@
         ]
       ],
       "text": "linguaggio della difesa richiede particolare cautela nelle promesse: attribuire a\nuno scudo più di quanto sia stato insegnato può alterare la decisione con cui\nuna persona affronta una situazione.\nUna protezione e il suo contesto\nLa relazione conclusiva dovrà mostrare la continuità con Protego senza ridurre\nla nuova formula a un semplice aggettivo. Si esporrà la funzione di base, si\nriporteranno le precisazioni del docente sulla variante e si descriverà la prova.\nIl confronto sarà dichiarato, non implicito. Se l'allievo afferma che la\nprotezione è migliore, deve spiegare su quale elemento della dimostrazione\nfondi il giudizio. Questa capacità di motivare le proprie conclusioni costituisce\nuna parte della padronanza difensiva: la fiducia deve restare proporzionata alla\nconoscenza, anche quando lo studio raggiunge formule più avanzate.\nEverte statum\nL’effetto studiato\nÈ uno schiantesimo.\nRitornare allo schiantesimo\nEverte statum è uno schiantesimo assegnato al sesto anno. Il fatto che la\ncategoria sia già nota non rende superflua la nuova lezione. A questo livello lo\nstudente deve saper descrivere con autonomia la situazione iniziale, l'azione e\nle conseguenze osservate, distinguendo sempre la definizione della formula\ndalle condizioni del caso. Non vengono assegnati effetti particolari sulla base\ndel nome. La teoria riprende la nozione di schianto e la usa per verificare la\nmaturità del ragionamento: riconoscere una famiglia non significa conoscere\nautomaticamente ogni formula che vi appartiene.",
-      "folio": "58"
+      "folio": "53"
     },
     {
       "title": "Everte statum",
@@ -8636,7 +7851,7 @@
         ]
       ],
       "text": "La qualità del confronto\nIl docente può far confrontare le relazioni scritte negli anni precedenti con una\nnuova analisi della dimostrazione. L'obiettivo è rendere visibile un\nmiglioramento nella precisione: meno aggettivi generici, più riferimenti alle\nposizioni e agli eventi osservati. Non si stabilisce una gerarchia di potenza fra\ntutti gli schiantesimi soltanto attraverso l'anno in cui vengono insegnati.\nL'assegnazione didattica organizza il percorso, ma non fornisce da sola ogni\ndato sulle capacità della formula. Lo studente deve saper spiegare questa\ndifferenza prima di affrontare la prova pratica.\nL'autonomia della spiegazione\nUna buona relazione di sesto anno permette a un lettore di ricostruire ciò che è\naccaduto e di capire quali conclusioni siano sostenute. L'allievo indicherà\nl'obiettivo annunciato, la disposizione della prova e il risultato riconosciuto. Le\neventuali differenze rispetto ad altri schiantesimi saranno riferite come\nosservazioni del confronto predisposto, evitando generalizzazioni. Il docente\nvaluterà anche la capacità di riconoscere un'informazione mancante e di\nformulare la domanda pertinente. In questo modo l'apprendimento di Everte\nstatum approfondisce il giudizio sull'azione, oltre al riconoscimento dell'effetto.",
-      "folio": "59"
+      "folio": "54"
     },
     {
       "title": "Anno VI · Lezione 2 · Apprendimento",
@@ -8833,7 +8048,7 @@
         ]
       ],
       "text": "Anno VI · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Aegis perennis, Everte\nstatum. Il docente presenta le formule una alla volta, richiamandone l’effetto e\nprecisando le condizioni della dimostrazione. Prima di ogni esecuzione\nl’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio\ndell’esercizio. La spiegazione precede la prova: se un elemento necessario non\nè chiaro, viene discusso prima di procedere. Le formule restano distinte, anche\nquando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non\nautorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Aegis perennis\nConfronta il potenziamento con lo scudo protettivo di Protego secondo le\ncondizioni predisposte. Motiva il giudizio difensivo e non ricavare durata\npermanente o capacità assolute dal nome della formula.\nLa prova di Everte statum\nPrepara una spiegazione autonoma dello schiantesimo e confronta la qualità del\ntuo resoconto con quella delle relazioni precedenti. Mantieni distinto l’anno di\napprendimento da una gerarchia di potenza non definita.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di",
-      "folio": "60"
+      "folio": "55"
     },
     {
       "title": "Anno VI · Lezione 2 · Apprendimento",
@@ -8855,7 +8070,7 @@
         ]
       ],
       "text": "tempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
-      "folio": "61"
+      "folio": "56"
     },
     {
       "title": "Fiammagemina",
@@ -9024,7 +8239,7 @@
         ]
       ],
       "text": "Anno VI · Lezione 3 · Teoria\nL'autonomia del resoconto\nGli allievi dovranno preparare spiegazioni leggibili da altri studenti. Il docente\nvaluterà la coerenza fra l'obiettivo iniziale e il racconto della prova, chiedendo\ndi distinguere osservazioni dirette e testimonianze. La pratica di\nFiammagemina permetterà inoltre di discutere i limiti dell'attenzione quando\nl'effetto comprende più elementi. L'anno approfondisce la capacità di\nconservare un insieme senza fingere di averne seguito ogni dettaglio,\nmantenendo una fiducia nelle conclusioni proporzionata alla conoscenza\neffettiva.\nFiammagemina\nL’effetto studiato\nGenera due fiamme gemelle.\nLa pluralità delle fiamme\nFiammagemina genera due fiamme gemelle. La descrizione richiede di prestare\nattenzione al numero e alla relazione fra le due manifestazioni, senza dedurne\nuna moltiplicazione indefinita. Il termine 'gemelle' non spiega automaticamente\nogni dettaglio del loro comportamento. La teoria insegna a distinguere ciò che\nviene dichiarato — due fiamme — da ciò che dovrà essere osservato nella\ndimostrazione. Non si attribuiscono direzioni indipendenti, inseguimento o\neffetti combinati soltanto perché la manifestazione è duplice. Lo studio\navanzato richiede maggiore precisione proprio quando l'immagine è più\narticolata.",
-      "folio": "62"
+      "folio": "57"
     },
     {
       "title": "Fiammagemina",
@@ -9165,7 +8380,7 @@
         ]
       ],
       "text": "Seguire più elementi\nL'attenzione dell'osservatore può concentrarsi su una sola parte dell'effetto e\ntrascurare l'altra. Per questo il docente può assegnare compiti di osservazione\ndistinti e confrontare poi i resoconti. Una descrizione accurata dovrà mantenere\nil riferimento alle due fiamme senza sostenere di aver seguito entrambe in ogni\nmomento quando ciò non sia avvenuto. La disposizione dell'area e la posizione\ndei compagni vengono definite prima della pratica. Queste condizioni\npermettono di studiare una manifestazione plurale senza trasformare l'esercizio\nin una successione confusa di impressioni.\nL'unità dell'incantesimo\nDue manifestazioni riconoscibili non significano necessariamente due\nesecuzioni separate. La relazione deve raccontare la dimostrazione\neffettivamente predisposta e distinguere l'atto dell'incantatore dagli elementi\ndell'effetto. La teoria di Fiammagemina introduce così un problema utile anche\noltre questo capitolo: come descrivere un risultato composto senza dividerlo\narbitrariamente in formule diverse? Lo studente espone il nucleo della\ndefinizione, riferisce ciò che ha osservato e limita le conclusioni sulle proprietà\ndelle fiamme a quanto sia stato insegnato. La pratica successiva verificherà la\ncoerenza di questa spiegazione con la prova guidata.",
-      "folio": "63"
+      "folio": "58"
     },
     {
       "title": "Anno VI · Lezione 4 · Apprendimento",
@@ -9348,7 +8563,7 @@
         ]
       ],
       "text": "Anno VI · Lezione 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Fiammagemina. Il\ndocente presenta le formule una alla volta, richiamandone l’effetto e precisando\nle condizioni della dimostrazione. Prima di ogni esecuzione l’allievo espone\nciò che deve essere riconosciuto e identifica il bersaglio dell’esercizio. La\nspiegazione precede la prova: se un elemento necessario non è chiaro, viene\ndiscusso prima di procedere. Le formule restano distinte, anche quando sono\nstudiate nello stesso incontro. Una somiglianza fra gli effetti non autorizza a\ntrattarle come esecuzioni intercambiabili.\nLa prova di Fiammagemina\nDescrivi le due fiamme gemelle senza fingere di aver seguito entrambe in ogni\nmomento. Confronta osservazioni distribuite fra i compagni e distingui gli\nelementi dell’effetto dall’atto con cui la formula viene eseguita.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro\nsuccessivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
-      "folio": "64"
+      "folio": "59"
     },
     {
       "title": "Anno VII",
@@ -9361,7 +8576,7 @@
         "Ruptoris"
       ],
       "text": "Anno VII\nCuspis rupturae\nFractura\nFragor geminus\nRuptoris",
-      "folio": "65"
+      "folio": "60"
     },
     {
       "title": "Cuspis rupturae",
@@ -9551,7 +8766,7 @@
         ]
       ],
       "text": "Anno VII · Lezione 1 · Teoria\nGli insiemi e le famiglie di formule\nIl settimo anno comprende Cuspis rupturae, Fractura, Fragor geminus e\nRuptoris. La prima settimana affronta la pioggia di schegge e il potenziamento\ndi Fragmen; la seconda il potenziamento di Fractura e quello di Ruptoris\nminimus. Il programma unisce due problemi avanzati: descrivere un effetto\ncomposto e ricostruire una relazione fra formule. Nessuno dei due viene risolto\naccumulando impressioni sulla potenza.\nCuspis rupturae\nL’effetto studiato\nCrea una pioggia di schegge.\nLa pioggia di schegge\nCuspis rupturae crea una pioggia di schegge. Il risultato è descritto come un\ninsieme, non come una singola manifestazione isolata. La teoria del settimo\nanno deve quindi affrontare la differenza fra riconoscere l'effetto complessivo e\nseguire ciascuno dei suoi elementi. Non si attribuiscono un numero fisso di\nschegge, una materia particolare o una capacità d'inseguimento non indicate.\nLa descrizione conserva la propria specificità senza essere completata con\nimmagini estranee all'insegnamento. Lo studente dovrà saper spiegare perché\nun effetto plurale richieda una preparazione dell'osservazione altrettanto\narticolata.\nL'insieme e il dettaglio\nIn una manifestazione composta l'osservatore può cogliere il fenomeno\ngenerale senza distinguere ogni singola parte. La relazione deve mantenere\nquesta differenza. Dire che si è riconosciuta una pioggia di schegge non\nsignifica aver contato o seguito ciascuna scheggia. Il docente definirà il",
-      "folio": "66"
+      "folio": "61"
     },
     {
       "title": "Fractura",
@@ -9688,60 +8903,60 @@
           564,
           14.5,
           "r",
-          "esplosivo leggero già studiato, mentre la nuova informazione riguarda il"
+          "esplosivo leggero studiato nel quarto anno di Incantesimi, mentre la nuova"
         ],
         [
           66,
           584,
           14.5,
           "r",
-          "rapporto di potenziamento. Non si presume che ogni caratteristica cambi nella"
+          "informazione riguarda il rapporto di potenziamento. Non si presume che ogni"
         ],
         [
           66,
           604,
           14.5,
           "r",
-          "stessa misura, né si inventa una descrizione più precisa soltanto per dare al"
+          "caratteristica cambi nella stessa misura, né si inventa una descrizione più"
         ],
         [
           66,
           624,
           14.5,
           "r",
-          "capitolo un'apparenza di completezza. L'allievo deve riprendere la spiegazione"
+          "precisa soltanto per dare al capitolo un'apparenza di completezza. L'allievo"
         ],
         [
           66,
           644,
           14.5,
           "r",
-          "della formula precedente e distinguere quel nucleo dalla conoscenza della"
+          "deve riprendere la spiegazione della formula precedente e distinguere quel"
         ],
         [
           66,
           664,
           14.5,
           "r",
-          "variante. Questa continuità permette di costruire un apprendimento cumulativo,"
+          "nucleo dalla conoscenza della variante. Questa continuità permette di costruire"
         ],
         [
           66,
           684,
           14.5,
           "r",
-          "nel quale ogni nuova formula conserva un rapporto leggibile con quelle già"
+          "un apprendimento cumulativo, nel quale ogni nuova formula conserva un"
         ],
         [
           66,
           704,
           14.5,
           "r",
-          "apprese."
+          "rapporto leggibile con quelle già apprese."
         ]
       ],
-      "text": "bersaglio dimostrativo e l'area della prova, assegnando ai compagni punti di\nosservazione adeguati. Il lavoro teorico consiste nel rendere esplicito che cosa\nciascuno debba riferire e quali conclusioni non possano essere sostenute dalla\npropria posizione.\nUna descrizione proporzionata alla conoscenza\nIl settimo anno richiede di rinunciare alla pretesa di raccontare tutto quando\nl'osservazione è stata parziale. Gli allievi confronteranno i resoconti,\ndistinguendo gli elementi condivisi dalle differenze. Non si ricaverà\nun'estensione universale della formula da una sola dimostrazione. La pratica\nsarà discussa rispetto all'obiettivo iniziale e alle condizioni stabilite dal\ndocente. Il capitolo insegna così una forma di precisione adatta agli effetti\ncomplessi: conservare il fenomeno d'insieme, indicare i dettagli effettivamente\nseguiti e dichiarare con chiarezza ciò che non è stato osservato.\nFractura\nL’effetto studiato\nÈ un potenziamento di Fragmen.\nIl rapporto con Fragmen\nFractura è un potenziamento di Fragmen. Il riferimento teorico è quindi il colpo\nesplosivo leggero già studiato, mentre la nuova informazione riguarda il\nrapporto di potenziamento. Non si presume che ogni caratteristica cambi nella\nstessa misura, né si inventa una descrizione più precisa soltanto per dare al\ncapitolo un'apparenza di completezza. L'allievo deve riprendere la spiegazione\ndella formula precedente e distinguere quel nucleo dalla conoscenza della\nvariante. Questa continuità permette di costruire un apprendimento cumulativo,\nnel quale ogni nuova formula conserva un rapporto leggibile con quelle già\napprese.",
-      "folio": "67"
+      "text": "bersaglio dimostrativo e l'area della prova, assegnando ai compagni punti di\nosservazione adeguati. Il lavoro teorico consiste nel rendere esplicito che cosa\nciascuno debba riferire e quali conclusioni non possano essere sostenute dalla\npropria posizione.\nUna descrizione proporzionata alla conoscenza\nIl settimo anno richiede di rinunciare alla pretesa di raccontare tutto quando\nl'osservazione è stata parziale. Gli allievi confronteranno i resoconti,\ndistinguendo gli elementi condivisi dalle differenze. Non si ricaverà\nun'estensione universale della formula da una sola dimostrazione. La pratica\nsarà discussa rispetto all'obiettivo iniziale e alle condizioni stabilite dal\ndocente. Il capitolo insegna così una forma di precisione adatta agli effetti\ncomplessi: conservare il fenomeno d'insieme, indicare i dettagli effettivamente\nseguiti e dichiarare con chiarezza ciò che non è stato osservato.\nFractura\nL’effetto studiato\nÈ un potenziamento di Fragmen.\nIl rapporto con Fragmen\nFractura è un potenziamento di Fragmen. Il riferimento teorico è quindi il colpo\nesplosivo leggero studiato nel quarto anno di Incantesimi, mentre la nuova\ninformazione riguarda il rapporto di potenziamento. Non si presume che ogni\ncaratteristica cambi nella stessa misura, né si inventa una descrizione più\nprecisa soltanto per dare al capitolo un'apparenza di completezza. L'allievo\ndeve riprendere la spiegazione della formula precedente e distinguere quel\nnucleo dalla conoscenza della variante. Questa continuità permette di costruire\nun apprendimento cumulativo, nel quale ogni nuova formula conserva un\nrapporto leggibile con quelle già apprese.",
+      "folio": "62"
     },
     {
       "title": "Fractura",
@@ -9882,7 +9097,7 @@
         ]
       ],
       "text": "La preparazione del confronto\nUn confronto richiede condizioni dichiarate e un obiettivo preciso. Il docente\nstabilirà quali aspetti della dimostrazione debbano rendere riconoscibile la\nvariante. Gli allievi non cercheranno un'esplosione più appariscente come\nprova sufficiente di comprensione. Un cambiamento dell'ambiente o del\nbersaglio può rendere meno chiaro ciò che si sta confrontando e deve essere\nriferito. La teoria prepara a discutere queste condizioni prima della pratica, così\nche il giudizio successivo non venga costruito a partire dalla sola impressione\nprodotta dall'esercizio.\nIl significato dell'avanzamento\nNel quaderno si distingueranno la definizione studiata, le precisazioni ricevute\ne le osservazioni effettive. L'allievo potrà motivare un confronto soltanto\nrispetto agli elementi disponibili. La relazione di Fractura servirà poi come\nriferimento per lo studio di Fragor geminus, senza attribuire in anticipo alla\nformula successiva caratteristiche dedotte dal suo nome. L'avanzamento non\nconsiste nell'accumulare aggettivi di potenza, ma nel conservare una\ndescrizione sempre più affidabile delle relazioni fra gli incantesimi. Il docente\nvaluterà questa capacità insieme alla corrispondenza dell'effetto nella prova\npratica predisposta.",
-      "folio": "68"
+      "folio": "63"
     },
     {
       "title": "Anno VII · Lezione 2 · Apprendimento",
@@ -10079,7 +9294,7 @@
         ]
       ],
       "text": "Anno VII · Lezione 2 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Cuspis rupturae,\nFractura. Il docente presenta le formule una alla volta, richiamandone l’effetto\ne precisando le condizioni della dimostrazione. Prima di ogni esecuzione\nl’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio\ndell’esercizio. La spiegazione precede la prova: se un elemento necessario non\nè chiaro, viene discusso prima di procedere. Le formule restano distinte, anche\nquando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non\nautorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Cuspis rupturae\nRiconosci la pioggia di schegge come insieme e indica quali dettagli siano stati\neffettivamente osservati. Non trasformare il riconoscimento del fenomeno\ncomplessivo nell’affermazione di aver contato o seguito ogni elemento.\nLa prova di Fractura\nRicostruisci il rapporto con Fragmen e riferisci le precisazioni della variante.\nNel confronto dichiarato distingui la definizione di potenziamento dalle\nosservazioni del caso, conservando un riferimento utilizzabile per lo studio\nsuccessivo.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro",
-      "folio": "69"
+      "folio": "64"
     },
     {
       "title": "Anno VII · Lezione 2 · Apprendimento",
@@ -10108,7 +9323,7 @@
         ]
       ],
       "text": "successivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
-      "folio": "70"
+      "folio": "65"
     },
     {
       "title": "Fragor geminus",
@@ -10298,7 +9513,7 @@
         ]
       ],
       "text": "Anno VII · Lezione 3 · Teoria\nLa conclusione del percorso\nL'allievo dovrà saper distinguere il fenomeno d'insieme dai dettagli osservati e\nuna relazione dichiarata dalle proprietà ancora da precisare. Il docente\nrichiederà una sintesi estesa e una pratica guidata coerente con essa. La\nrelazione finale dovrà poter essere discussa da un lettore che non abbia assistito\nalla prova. Il traguardo consiste in un giudizio affidabile: riconoscere ciò che si\nsa, motivare le conclusioni e conservare il limite delle proprie osservazioni\nanche davanti agli effetti più complessi.\nFragor geminus\nL’effetto studiato\nÈ un potenziamento di Fractura.\nUna seconda relazione di potenziamento\nFragor geminus è un potenziamento di Fractura. Il suo studio si colloca quindi\nin una sequenza che richiede memoria delle descrizioni precedenti. L'allievo\ndeve saper ricostruire il rapporto con Fractura senza saltare direttamente a\nun'immagine suggerita dal nome. In particolare, la denominazione non basta a\nstabilire che ogni manifestazione debba essere doppia o che possieda\ncomportamenti non dichiarati. La teoria del settimo anno insegna a distinguere\nil significato di una relazione assegnata dal significato che si potrebbe attribuire\nliberamente alle parole della formula.\nConfrontare senza sommare supposizioni\nQuando una variante potenzia una formula già a sua volta avanzata, aumenta la\ntentazione di moltiplicare ipotesi. Il metodo scolastico procede invece per\nriferimenti: che cosa sappiamo della formula precedente, che cosa viene\ndichiarato della nuova e quali precisazioni fornisce il docente? Questo ordine",
-      "folio": "71"
+      "folio": "66"
     },
     {
       "title": "Ruptoris",
@@ -10488,7 +9703,7 @@
         ]
       ],
       "text": "evita che un'informazione breve diventi una catena di conclusioni non\ndimostrate. La pratica sarà preparata indicando quale confronto intenda\nmostrare. Lo studente dovrà poter spiegare il progetto prima di eseguire e non\nsoltanto giustificare il risultato dopo averlo visto.\nLa relazione lungo una famiglia\nL'elaborato conclusivo ricostruirà la sequenza studiata mantenendo una voce\ndistinta per ciascuna formula. Le somiglianze non cancellano i nomi né\nsostituiscono le osservazioni. Non verranno assegnati valori di intensità,\nestensioni o tempi universali. Il docente potrà chiedere di riconoscere quali\nfrasi appartengano alle descrizioni e quali siano giudizi derivati da un\nconfronto specifico. La capacità di rispondere mostra una padronanza teorica\npiù solida della semplice enumerazione dei potenziamenti. Fragor geminus\nviene così appreso nel proprio contesto, con una spiegazione che conserva sia\nla continuità sia i limiti dell'informazione disponibile.\nRuptoris\nL’effetto studiato\nÈ un potenziamento di Ruptoris minimus.\nLa continuità con Ruptoris minimus\nRuptoris è un potenziamento di Ruptoris minimus. Il riferimento iniziale è la\ngenerazione del proiettile esplosivo studiata al quarto anno. La nuova\nassegnazione richiede di riprendere quella descrizione e di distinguere\nl'informazione di potenziamento dalle caratteristiche che non sono state\ndefinite. Il nome più breve non implica un effetto meno articolato né permette\ndi ricavare misure precise. Il settimo anno affronta il rapporto fra formule come\nparte della teoria, evitando che la familiarità del nome faccia saltare il lavoro di\nspiegazione.",
-      "folio": "72"
+      "folio": "67"
     },
     {
       "title": "Ruptoris",
@@ -10629,7 +9844,7 @@
         ]
       ],
       "text": "Il ritorno a un'osservazione rigorosa\nIl docente farà ricostruire la preparazione di una prova sul proiettile esplosivo:\nquale sia il bersaglio dimostrativo, quale tratto dell'azione venga osservato e\nquali elementi debbano essere riferiti. Questo richiamo non aggiunge proprietà\nalla variante; conserva la qualità del metodo. Un confronto privo di condizioni\ndichiarate non consente di assegnare ogni differenza al potenziamento. Gli\nallievi devono quindi saper riconoscere il limite di un resoconto parziale e la\ndifferenza fra osservazione diretta e ricostruzione basata sulla testimonianza di\nun compagno.\nLa conclusione del percorso difensivo\nNella relazione finale Ruptoris avrà una descrizione autonoma, collegata\nesplicitamente al proprio riferimento precedente. Lo studente indicherà le\nprecisazioni ricevute nella lezione e limiterà le conclusioni a ciò che la\ndimostrazione permette di sostenere. Il percorso si conclude su un principio che\naccompagna tutte le formule avanzate: la conoscenza non cresce quando si\nmoltiplicano le promesse, ma quando diventa più chiaro il rapporto fra\ndefinizione, osservazione e giudizio. L'esecuzione pratica resta guidata dal\ndocente; il compito del volume è rendere lo studente capace di comprenderla,\nraccontarla e valutarla con rigore.",
-      "folio": "73"
+      "folio": "68"
     },
     {
       "title": "Anno VII · Lezione 4 · Apprendimento",
@@ -10826,7 +10041,7 @@
         ]
       ],
       "text": "Anno VII · Lezione 4 · Apprendimento\nDalla spiegazione alla dimostrazione\nLa seconda lezione della settimana riprende la teoria di Fragor geminus,\nRuptoris. Il docente presenta le formule una alla volta, richiamandone l’effetto\ne precisando le condizioni della dimostrazione. Prima di ogni esecuzione\nl’allievo espone ciò che deve essere riconosciuto e identifica il bersaglio\ndell’esercizio. La spiegazione precede la prova: se un elemento necessario non\nè chiaro, viene discusso prima di procedere. Le formule restano distinte, anche\nquando sono studiate nello stesso incontro. Una somiglianza fra gli effetti non\nautorizza a trattarle come esecuzioni intercambiabili.\nLa prova di Fragor geminus\nEsponi il rapporto con Fractura senza sommare proprietà immaginate lungo la\nsequenza. Non dedurre una manifestazione doppia dal solo nome: riporta ciò\nche il docente ha precisato e ciò che la prova ha mostrato.\nLa prova di Ruptoris\nRiprendi il proiettile esplosivo di Ruptoris minimus come riferimento del\npotenziamento. Confronta le condizioni dichiarate e conserva nella relazione la\ndifferenza fra osservazione diretta, testimonianza dei compagni e giudizio\nfinale.\nIl confronto conclusivo\nDopo le esecuzioni gli osservatori confrontano i resoconti senza trasformare la\ndiscussione in una gara di effetti. Ciascuno indica quale parte abbia seguito\ndirettamente e quali informazioni abbia ricevuto dal docente. L’esecutore\nriprende poi la propria spiegazione iniziale e chiarisce che cosa la prova gli\nabbia permesso di comprendere meglio. Il docente verifica insieme la\nconoscenza teorica e l’esecuzione richiesta per l’apprendimento. Una relazione\nimprecisa viene corretta prima di essere usata come riferimento per il lavoro",
-      "folio": "74"
+      "folio": "69"
     },
     {
       "title": "Anno VII · Lezione 4 · Apprendimento",
@@ -10855,7 +10070,7 @@
         ]
       ],
       "text": "successivo. Il risultato della lezione deve restare leggibile anche a distanza di\ntempo, quando l’impressione immediata della dimostrazione sarà meno\npresente.",
-      "folio": "75"
+      "folio": "70"
     },
     {
       "title": "Conclusione · La conoscenza che resta",
@@ -10989,7 +10204,7 @@
         ]
       ],
       "text": "Conclusione · La conoscenza che resta\nRitornare alle proprie spiegazioni\nUn trattato viene compreso quando il lettore sa usarne le distinzioni anche\nsenza ripeterne le parole. Al termine degli studi, l’allievo riprende una\nrelazione del primo anno e la confronta con una recente. Cerca ciò che ora sa\ndescrivere con maggiore precisione: il bersaglio, la condizione iniziale, il\nrapporto con il risultato, il limite dell’osservazione. Il progresso non consiste\nsoltanto nel numero delle formule conosciute. Si riconosce nella capacità di\ncomprendere un problema prima di agire e di raccontare un’esperienza senza\nattribuirle ciò che non è stato insegnato o verificato.\nUn insegnamento da trasmettere\nChi spiega a un altro studente assume la responsabilità delle proprie parole.\nUna definizione deve restare fedele all’effetto; un esempio deve dichiarare il\ncontesto; un confronto deve indicare il criterio. Le condizioni della pratica\nsaranno sempre distinte dalle proprietà generali della formula. Questa abitudine\nconsente di conservare un sapere condivisibile e correggibile. Il libro termina,\nma il metodo continua nel quaderno, nelle domande rivolte al docente e nella\ncura con cui ciascuno riferisce ciò che ha imparato.",
-      "folio": "76"
+      "folio": "71"
     }
   ],
   "chapters": [
@@ -11110,136 +10325,124 @@
       "page": 36
     },
     {
-      "title": "Confundo",
-      "page": 37
-    },
-    {
-      "title": "Favilla",
+      "title": "Anno IV · Lezione 2 · Apprendimento",
       "page": 38
     },
     {
-      "title": "Anno IV · Lezione 2 · Apprendimento",
-      "page": 40
-    },
-    {
       "title": "Anno IV · Lezione 3 · Teoria",
-      "page": 42
-    },
-    {
-      "title": "Fragmen",
-      "page": 42
+      "page": 39
     },
     {
       "title": "Ruptoris minimus",
-      "page": 43
+      "page": 39
     },
     {
       "title": "Anno IV · Lezione 4 · Apprendimento",
-      "page": 45
+      "page": 41
     },
     {
       "title": "Anno V",
-      "page": 47
+      "page": 42
     },
     {
       "title": "Anno V · Lezione 1 · Teoria",
-      "page": 48
+      "page": 43
     },
     {
       "title": "Bombarda concactus",
-      "page": 48
+      "page": 43
     },
     {
       "title": "Expeto patronum",
-      "page": 49
+      "page": 44
     },
     {
       "title": "Anno V · Lezione 2 · Apprendimento",
-      "page": 51
+      "page": 46
     },
     {
       "title": "Anno V · Lezione 3 · Teoria",
-      "page": 53
+      "page": 48
     },
     {
       "title": "Pyrobonus",
-      "page": 53
+      "page": 48
     },
     {
       "title": "Anno V · Lezione 4 · Apprendimento",
-      "page": 55
+      "page": 50
     },
     {
       "title": "Anno VI",
-      "page": 56
+      "page": 51
     },
     {
       "title": "Anno VI · Lezione 1 · Teoria",
-      "page": 57
+      "page": 52
     },
     {
       "title": "Aegis perennis",
-      "page": 57
+      "page": 52
     },
     {
       "title": "Everte statum",
-      "page": 58
+      "page": 53
     },
     {
       "title": "Anno VI · Lezione 2 · Apprendimento",
-      "page": 60
+      "page": 55
     },
     {
       "title": "Anno VI · Lezione 3 · Teoria",
-      "page": 62
+      "page": 57
     },
     {
       "title": "Fiammagemina",
-      "page": 62
+      "page": 57
     },
     {
       "title": "Anno VI · Lezione 4 · Apprendimento",
-      "page": 64
+      "page": 59
     },
     {
       "title": "Anno VII",
-      "page": 65
+      "page": 60
     },
     {
       "title": "Anno VII · Lezione 1 · Teoria",
-      "page": 66
+      "page": 61
     },
     {
       "title": "Cuspis rupturae",
-      "page": 66
+      "page": 61
     },
     {
       "title": "Fractura",
-      "page": 67
+      "page": 62
     },
     {
       "title": "Anno VII · Lezione 2 · Apprendimento",
-      "page": 69
+      "page": 64
     },
     {
       "title": "Anno VII · Lezione 3 · Teoria",
-      "page": 71
+      "page": 66
     },
     {
       "title": "Fragor geminus",
-      "page": 71
+      "page": 66
     },
     {
       "title": "Ruptoris",
-      "page": 72
+      "page": 67
     },
     {
       "title": "Anno VII · Lezione 4 · Apprendimento",
-      "page": 74
+      "page": 69
     },
     {
       "title": "Conclusione · La conoscenza che resta",
-      "page": 76
+      "page": 71
     }
   ],
   "sections": [
@@ -11265,15 +10468,15 @@
     ],
     [
       "V",
-      46
+      41
     ],
     [
       "VI",
-      55
+      50
     ],
     [
       "VII",
-      64
+      59
     ]
   ],
   "edition": "2026-12-07",
