@@ -1,6 +1,6 @@
 # Difesa contro le Arti Oscure
 
-Edizione del 7 dicembre 2026: trattato in sette anni, con quattro lezioni per annualità. Ogni settimana comprende teoria e pratica.
+Edizione del 7 dicembre 2026: trattato in sette anni, con quattro lezioni per annualità. Il Semestre 1 (Settimana 1) comprende le lezioni 1 e 2. Il Semestre 2 (Settimana 2) comprende le lezioni 3 e 4.
 
 Il sito è contenuto interamente in `index.html`; immagini delle pagine, stili e lettore sono incorporati. Non richiede servizi esterni per leggere il volume.
 

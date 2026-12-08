@@ -15,7 +15,7 @@ La Difesa contro le Arti Oscure richiede un linguaggio capace di distinguere pro
 
 ### Il percorso annuale
 
-Ogni anno comprende due semestri, ciascuna formata da una lezione teorica e da una pratica. La teoria occupa la prima lezione del semestre e prepara il lavoro sulle formule assegnate. La seconda comprende la dimostrazione guidata, l'esercitazione e l'apprendimento degli incantesimi previsti. Il libro conserva una trattazione da studiare oltre l'incontro in aula: descrizioni, confronti e ragionamenti permettono di ritornare su ciò che la pratica ha mostrato. Le formule sono raggruppate per organizzare le lezioni, senza ridurre ciascuna a un nome in un elenco.
+Ogni anno comprende due semestri, ciascuno formato da una lezione teorica e da una pratica. La teoria occupa la prima lezione del semestre e prepara il lavoro sulle formule assegnate. La seconda comprende la dimostrazione guidata, l'esercitazione e l'apprendimento degli incantesimi previsti. Il libro conserva una trattazione da studiare oltre l'incontro in aula: descrizioni, confronti e ragionamenti permettono di ritornare su ciò che la pratica ha mostrato. Le formule sono raggruppate per organizzare le lezioni, senza ridurre ciascuna a un nome in un elenco.
 
 
 ### La responsabilità della precisione
