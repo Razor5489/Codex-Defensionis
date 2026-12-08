@@ -159,8 +159,10 @@
       "type": "teoria",
       "spells": [
         "Protego",
-        "Rictusempra"
-      ]
+        "Rictusempra",
+        "Verdimilius"
+      ],
+      "semester": 1
     },
     {
       "year": 1,
@@ -169,15 +171,21 @@
       "type": "pratica",
       "spells": [
         "Protego",
-        "Rictusempra"
-      ]
+        "Rictusempra",
+        "Verdimilius"
+      ],
+      "semester": 1
     },
     {
       "year": 1,
       "week": 2,
       "number": 3,
       "type": "teoria",
-      "spells": [
+      "spells": [],
+      "semester": 2,
+      "ripasso": [
+        "Protego",
+        "Rictusempra",
         "Verdimilius"
       ]
     },
@@ -186,7 +194,11 @@
       "week": 2,
       "number": 4,
       "type": "pratica",
-      "spells": [
+      "spells": [],
+      "semester": 2,
+      "ripasso": [
+        "Protego",
+        "Rictusempra",
         "Verdimilius"
       ]
     },
@@ -198,7 +210,8 @@
       "spells": [
         "Flipendo",
         "Puncek"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 2,
@@ -208,7 +221,8 @@
       "spells": [
         "Flipendo",
         "Puncek"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 2,
@@ -218,7 +232,8 @@
       "spells": [
         "Riddikulus",
         "Taranta allegra"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 2,
@@ -228,7 +243,8 @@
       "spells": [
         "Riddikulus",
         "Taranta allegra"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 3,
@@ -237,7 +253,8 @@
       "type": "teoria",
       "spells": [
         "Confringo"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 3,
@@ -246,7 +263,8 @@
       "type": "pratica",
       "spells": [
         "Confringo"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 3,
@@ -255,7 +273,8 @@
       "type": "teoria",
       "spells": [
         "Fireball"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 3,
@@ -264,7 +283,8 @@
       "type": "pratica",
       "spells": [
         "Fireball"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 4,
@@ -273,7 +293,8 @@
       "type": "teoria",
       "spells": [
         "Aculeus"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 4,
@@ -282,7 +303,8 @@
       "type": "pratica",
       "spells": [
         "Aculeus"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 4,
@@ -291,7 +313,8 @@
       "type": "teoria",
       "spells": [
         "Ruptoris minimus"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 4,
@@ -300,7 +323,8 @@
       "type": "pratica",
       "spells": [
         "Ruptoris minimus"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 5,
@@ -310,7 +334,8 @@
       "spells": [
         "Bombarda concactus",
         "Expeto patronum"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 5,
@@ -320,7 +345,8 @@
       "spells": [
         "Bombarda concactus",
         "Expeto patronum"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 5,
@@ -329,7 +355,8 @@
       "type": "teoria",
       "spells": [
         "Pyrobonus"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 5,
@@ -338,7 +365,8 @@
       "type": "pratica",
       "spells": [
         "Pyrobonus"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 6,
@@ -348,7 +376,8 @@
       "spells": [
         "Aegis perennis",
         "Everte statum"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 6,
@@ -358,7 +387,8 @@
       "spells": [
         "Aegis perennis",
         "Everte statum"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 6,
@@ -367,7 +397,8 @@
       "type": "teoria",
       "spells": [
         "Fiammagemina"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 6,
@@ -376,7 +407,8 @@
       "type": "pratica",
       "spells": [
         "Fiammagemina"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 7,
@@ -386,7 +418,8 @@
       "spells": [
         "Cuspis rupturae",
         "Fractura"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 7,
@@ -396,7 +429,8 @@
       "spells": [
         "Cuspis rupturae",
         "Fractura"
-      ]
+      ],
+      "semester": 1
     },
     {
       "year": 7,
@@ -406,7 +440,8 @@
       "spells": [
         "Fragor geminus",
         "Ruptoris"
-      ]
+      ],
+      "semester": 2
     },
     {
       "year": 7,
@@ -416,7 +451,8 @@
       "spells": [
         "Fragor geminus",
         "Ruptoris"
-      ]
+      ],
+      "semester": 2
     }
   ]
 }
